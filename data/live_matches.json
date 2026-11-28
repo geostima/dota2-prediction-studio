@@ -1,6 +1,6 @@
 {
-  "generated_at": 1795899164,
-  "generated_at_iso": "2026-11-28T20:52:45.379835+00:00",
+  "generated_at": 1795899930,
+  "generated_at_iso": "2026-11-28T21:05:30.822696+00:00",
   "matches": [
     {
       "match_id": 1834997,
@@ -16,39 +16,39 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2006,
+      "live_seconds": 2772,
       "live_map_number": 2,
       "start_time": 1795893300,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "77",
-        "CoYoT\u00e3o",
-        "Mr.Jeans",
-        "Y",
-        "maybe"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "ambreaker",
-        "armagegod",
-        "asthenia",
-        "nn_",
-        "nonchalant"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Disruptor",
-        "Hoodwink",
-        "Puck",
-        "Timbersaw",
-        "Omniknight"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Abaddon",
-        "Windranger",
-        "Monkey King",
-        "Dragon Knight",
-        "Chen"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/epc_en",
       "games": [
