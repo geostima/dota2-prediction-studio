@@ -1,6 +1,6 @@
 {
-  "generated_at": 1795961156,
-  "generated_at_iso": "2026-11-29T14:05:56.890251+00:00",
+  "generated_at": 1795961694,
+  "generated_at_iso": "2026-11-29T14:14:55.336119+00:00",
   "matches": [
     {
       "match_id": 1816501,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134536/800px_1win_team_2024_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1068,
+      "live_seconds": 1606,
       "live_map_number": 3,
       "start_time": 1795946400,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "; ]",
+        "Ame",
+        "Blade of Miquella",
+        "CHIRA_JUNIOR",
+        "skiter mindset"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Arianka",
+        "NongMon",
+        "downtown",
+        "n374ny46k4",
+        "not human (\u0436\u0438\u0432\u043e\u0442\u043d\u043e\u0435)"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Enchantress",
+        "Viper",
+        "Batrider",
+        "Storm Spirit",
+        "Bounty Hunter"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Windranger",
+        "Warlock",
+        "Anti-Mage",
+        "Tiny",
+        "Beastmaster"
       ],
       "match_url": "https://www.twitch.tv/BLASTDota",
       "games": [
@@ -285,7 +285,7 @@
     "running_count": 1,
     "upcoming_count": 42,
     "past_count": 30,
-    "citoapi_calls_this_month": 204,
+    "citoapi_calls_this_month": 206,
     "errors": []
   }
 }
