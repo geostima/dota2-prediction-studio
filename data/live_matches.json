@@ -1,6 +1,6 @@
 {
-  "generated_at": 1795976299,
-  "generated_at_iso": "2026-11-29T18:18:21.608423+00:00",
+  "generated_at": 1795976898,
+  "generated_at_iso": "2026-11-29T18:28:18.577692+00:00",
   "matches": [
     {
       "match_id": 1816502,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137073/249px_team_yandex_allmode.png",
       "radiant_score": 2,
       "dire_score": 0,
-      "live_seconds": 520,
+      "live_seconds": 1119,
       "live_map_number": 3,
       "start_time": 1795965600,
       "series_type": 2,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Bc",
-        "Boxi",
-        "tOfu",
-        "yondaime",
-        "\u0411\u0443\u0441\u044c\u043a\u0430"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "; ]",
-        "Ame",
-        "Blade of Miquella",
-        "CHIRA_JUNIOR",
-        "skiter mindset"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Largo",
-        "Shadow Demon",
-        "Witch Doctor",
-        "Kez",
-        "Sand King"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Ancient Apparition",
-        "Pangolier",
-        "Lycan",
-        "Earthshaker",
-        "Windranger"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/BLASTDota",
       "games": [
@@ -82,7 +82,7 @@
     {
       "match_id": 1835000,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 4 2026",
       "league_id": 5576,
       "radiant_team": "Hokori",
@@ -93,8 +93,8 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 592,
+      "live_map_number": 1,
       "start_time": 1795976100,
       "series_type": 1,
       "known_picks": 0,
@@ -131,7 +131,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -148,8 +148,8 @@
     }
   ],
   "meta": {
-    "running_count": 1,
-    "upcoming_count": 40,
+    "running_count": 2,
+    "upcoming_count": 39,
     "past_count": 30,
     "citoapi_calls_this_month": 208,
     "errors": []
