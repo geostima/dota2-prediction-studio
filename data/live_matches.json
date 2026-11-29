@@ -1,87 +1,9 @@
 {
-  "generated_at": 1795990991,
-  "generated_at_iso": "2026-11-29T22:23:12.570841+00:00",
-  "matches": [
-    {
-      "match_id": 1816502,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "BLAST Slam - Season 9 2026",
-      "league_id": 5319,
-      "radiant_team": "Team Liquid",
-      "dire_team": "Team Yandex",
-      "radiant_team_id": 1647,
-      "dire_team_id": 137073,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1647/527px_team_liquid_2023_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137073/249px_team_yandex_allmode.png",
-      "radiant_score": 2,
-      "dire_score": 2,
-      "live_seconds": 3235,
-      "live_map_number": 5,
-      "start_time": 1795965600,
-      "series_type": 2,
-      "known_picks": 10,
-      "lineup_available": true,
-      "radiant_players": [
-        "Bc",
-        "Boxi",
-        "tOfu",
-        "yondaime",
-        "\u0411\u0443\u0441\u044c\u043a\u0430"
-      ],
-      "dire_players": [
-        "; ]",
-        "Ame",
-        "Blade of Miquella",
-        "CHIRA_JUNIOR",
-        "skiter mindset"
-      ],
-      "radiant_heroes": [
-        "Dark Seer",
-        "Weaver",
-        "Witch Doctor",
-        "Bristleback",
-        "Huskar"
-      ],
-      "dire_heroes": [
-        "Shadow Demon",
-        "Mars",
-        "Batrider",
-        "Storm Spirit",
-        "Monkey King"
-      ],
-      "match_url": "https://www.twitch.tv/BLASTDota",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 1647
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 1647
-        },
-        {
-          "position": 3,
-          "status": "finished",
-          "winner_id": 137073
-        },
-        {
-          "position": 4,
-          "status": "finished",
-          "winner_id": 137073
-        },
-        {
-          "position": 5,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    }
-  ],
+  "generated_at": 1795991617,
+  "generated_at_iso": "2026-11-29T22:33:37.082656+00:00",
+  "matches": [],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 39,
     "past_count": 30,
     "citoapi_calls_this_month": 210,
