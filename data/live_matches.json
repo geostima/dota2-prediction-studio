@@ -1,74 +1,7 @@
 {
-  "generated_at": 1795971152,
-  "generated_at_iso": "2026-11-29T16:52:32.121139+00:00",
+  "generated_at": 1795971910,
+  "generated_at_iso": "2026-11-29T17:05:10.805949+00:00",
   "matches": [
-    {
-      "match_id": 1834999,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "Legends Gaming",
-      "dire_team": "Red John",
-      "radiant_team_id": 139664,
-      "dire_team_id": 139600,
-      "radiant_logo_url": "",
-      "dire_logo_url": "",
-      "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 2496,
-      "live_map_number": 2,
-      "start_time": 1795965000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139664
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1816502,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137073/249px_team_yandex_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 696,
+      "live_seconds": 1454,
       "live_map_number": 2,
       "start_time": 1795965600,
       "series_type": 2,
@@ -215,7 +148,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 1,
     "upcoming_count": 40,
     "past_count": 30,
     "citoapi_calls_this_month": 206,
