@@ -1,6 +1,6 @@
 {
-  "generated_at": 1795950855,
-  "generated_at_iso": "2026-11-29T11:14:15.188369+00:00",
+  "generated_at": 1795951401,
+  "generated_at_iso": "2026-11-29T11:23:21.118942+00:00",
   "matches": [
     {
       "match_id": 1816501,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134536/800px_1win_team_2024_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 4453,
+      "live_seconds": 4999,
       "live_map_number": 1,
       "start_time": 1795946400,
       "series_type": 1,
