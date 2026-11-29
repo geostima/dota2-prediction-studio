@@ -1,6 +1,6 @@
 {
-  "generated_at": 1795942359,
-  "generated_at_iso": "2026-11-29T08:52:39.536294+00:00",
+  "generated_at": 1795943227,
+  "generated_at_iso": "2026-11-29T09:07:07.650520+00:00",
   "matches": [
     {
       "match_id": 1816501,
@@ -147,22 +147,22 @@
       ]
     },
     {
-      "match_id": 1834998,
+      "match_id": 1834999,
       "source": "pandascore",
-      "status": "ended",
+      "status": "upcoming",
       "league_name": "Esports Pro Circuit - Season 4 2026",
       "league_id": 5576,
-      "radiant_team": "Red John",
-      "dire_team": "Ryvex Esports",
-      "radiant_team_id": 139600,
-      "dire_team_id": 139605,
+      "radiant_team": "Legends Gaming",
+      "dire_team": "Red John",
+      "radiant_team_id": 139664,
+      "dire_team_id": 139600,
       "radiant_logo_url": "",
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1795942800,
+      "start_time": 1795964400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -216,7 +216,7 @@
   ],
   "meta": {
     "running_count": 0,
-    "upcoming_count": 44,
+    "upcoming_count": 43,
     "past_count": 30,
     "citoapi_calls_this_month": 202,
     "errors": []
