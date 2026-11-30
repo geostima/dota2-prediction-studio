@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796053360,
-  "generated_at_iso": "2026-11-30T15:42:40.892917+00:00",
+  "generated_at": 1796053964,
+  "generated_at_iso": "2026-11-30T15:52:44.768866+00:00",
   "matches": [
     {
       "match_id": 1835001,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1739,
+      "live_seconds": 2343,
       "live_map_number": 2,
       "start_time": 1796046300,
       "series_type": 1,
@@ -85,7 +85,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1796054400,
+      "start_time": 1796056200,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -152,7 +152,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1796061600,
+      "start_time": 1796065200,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
