@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796037962,
-  "generated_at_iso": "2026-11-30T11:26:02.572916+00:00",
+  "generated_at": 1796038502,
+  "generated_at_iso": "2026-11-30T11:35:02.686777+00:00",
   "matches": [
     {
       "match_id": 1835003,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1866,
+      "live_seconds": 2406,
       "live_map_number": 2,
       "start_time": 1796030400,
       "series_type": 1,
