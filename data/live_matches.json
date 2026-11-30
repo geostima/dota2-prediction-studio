@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796030651,
-  "generated_at_iso": "2026-11-30T09:24:12.155117+00:00",
+  "generated_at": 1796031395,
+  "generated_at_iso": "2026-11-30T09:36:35.547464+00:00",
   "matches": [
     {
       "match_id": 1835003,
@@ -16,25 +16,25 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 127,
+      "live_seconds": 871,
       "live_map_number": 1,
       "start_time": 1796030400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "Jane",
-        "pro",
-        "gtr",
-        "Anas\u00fbrimbor",
-        "I'll become better"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        ".",
-        "Safe`Me",
-        "\u042e\u0440\u0435\u0446",
-        "fame",
-        "\u0417\u0410\u0414\u0420\u041e\u0422"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
         "",
