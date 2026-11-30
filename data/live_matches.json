@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796044758,
-  "generated_at_iso": "2026-11-30T13:19:18.187679+00:00",
+  "generated_at": 1796045323,
+  "generated_at_iso": "2026-11-30T13:28:43.505264+00:00",
   "matches": [
-    {
-      "match_id": 1835003,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "Red John",
-      "dire_team": "old blood",
-      "radiant_team_id": 139600,
-      "dire_team_id": 139389,
-      "radiant_logo_url": "",
-      "dire_logo_url": "",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 3598,
-      "live_map_number": 3,
-      "start_time": 1796030400,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139389
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 139600
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1835001,
       "source": "pandascore",
@@ -85,7 +18,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1796044500,
+      "start_time": 1796046300,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -339,7 +272,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 38,
     "past_count": 30,
     "citoapi_calls_this_month": 212,
