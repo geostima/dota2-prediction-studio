@@ -1,11 +1,11 @@
 {
-  "generated_at": 1796116221,
-  "generated_at_iso": "2026-12-01T09:10:21.122619+00:00",
+  "generated_at": 1796117584,
+  "generated_at_iso": "2026-12-01T09:33:06.246138+00:00",
   "matches": [
     {
       "match_id": 1835004,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 4 2026",
       "league_id": 5576,
       "radiant_team": "Red John",
@@ -16,45 +16,45 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1796116200,
+      "live_seconds": 849,
+      "live_map_number": 1,
+      "start_time": 1796116800,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "pro",
+        "gtr",
+        "training",
+        "Jane",
+        "Anas\u00fbrimbor"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "we are all trash",
+        "smertin",
+        "SEA SHEPHERD",
+        "\u0439\u043e\u0443",
+        "\u0433\u043d\u0438\u0434\u044b\u0447"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Dazzle",
+        "Magnus",
+        "Kez",
+        "Beastmaster",
+        "Dark Willow"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Techies",
+        "Silencer",
+        "Clinkz",
+        "Slardar",
+        "Abaddon"
       ],
       "match_url": "https://www.twitch.tv/epc_en",
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -205,10 +205,10 @@
     }
   ],
   "meta": {
-    "running_count": 0,
-    "upcoming_count": 34,
+    "running_count": 1,
+    "upcoming_count": 33,
     "past_count": 30,
-    "citoapi_calls_this_month": 0,
+    "citoapi_calls_this_month": 2,
     "errors": []
   }
 }
