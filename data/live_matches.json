@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796117584,
-  "generated_at_iso": "2026-12-01T09:33:06.246138+00:00",
+  "generated_at": 1796118452,
+  "generated_at_iso": "2026-12-01T09:47:32.839251+00:00",
   "matches": [
     {
       "match_id": 1835004,
@@ -16,39 +16,39 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 849,
+      "live_seconds": 1717,
       "live_map_number": 1,
       "start_time": 1796116800,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "pro",
-        "gtr",
-        "training",
-        "Jane",
-        "Anas\u00fbrimbor"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "we are all trash",
-        "smertin",
-        "SEA SHEPHERD",
-        "\u0439\u043e\u0443",
-        "\u0433\u043d\u0438\u0434\u044b\u0447"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Dazzle",
-        "Magnus",
-        "Kez",
-        "Beastmaster",
-        "Dark Willow"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Techies",
-        "Silencer",
-        "Clinkz",
-        "Slardar",
-        "Abaddon"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/epc_en",
       "games": [
