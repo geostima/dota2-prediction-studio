@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796152474,
-  "generated_at_iso": "2026-12-01T19:14:34.924159+00:00",
+  "generated_at": 1796153268,
+  "generated_at_iso": "2026-12-01T19:27:50.465910+00:00",
   "matches": [
     {
       "match_id": 1835007,
@@ -16,39 +16,39 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1093,
+      "live_seconds": 1887,
       "live_map_number": 1,
       "start_time": 1796150700,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Gard\u03b9ck \u9b3c",
+        "Lumi\u00e8re",
+        "Mr.Jeans",
+        "MontHy",
+        "Vitaly \u8a87\u308a"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "pro",
+        "Jane",
+        "training",
+        "Anas\u00fbrimbor",
+        "sz"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Witch Doctor",
+        "Void Spirit",
+        "Shadow Fiend",
+        "Techies",
+        "Lycan"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Windranger",
+        "Monkey King",
+        "Kez",
+        "Shadow Demon",
+        "Magnus"
       ],
       "match_url": "https://www.twitch.tv/epc_en",
       "games": [
@@ -74,7 +74,7 @@
     "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 4,
+    "citoapi_calls_this_month": 6,
     "errors": []
   }
 }
