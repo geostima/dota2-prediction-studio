@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796154508,
-  "generated_at_iso": "2026-12-01T19:48:28.231010+00:00",
+  "generated_at": 1796154968,
+  "generated_at_iso": "2026-12-01T19:56:08.052024+00:00",
   "matches": [
     {
       "match_id": 1835007,
@@ -15,9 +15,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/127965/hokori_2021_allmode.png",
       "dire_logo_url": "",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 3127,
-      "live_map_number": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1796150700,
       "series_type": 1,
       "known_picks": 0,
@@ -54,8 +54,8 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139600
         },
         {
           "position": 2,
