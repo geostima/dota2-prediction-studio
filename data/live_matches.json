@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796126077,
-  "generated_at_iso": "2026-12-01T11:54:37.733861+00:00",
+  "generated_at": 1796127184,
+  "generated_at_iso": "2026-12-01T12:13:04.766300+00:00",
   "matches": [
     {
       "match_id": 1835004,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1144,
+      "live_seconds": 2251,
       "live_map_number": 3,
       "start_time": 1796116800,
       "series_type": 1,
@@ -137,22 +137,22 @@
       ]
     },
     {
-      "match_id": 1835005,
+      "match_id": 1835007,
       "source": "pandascore",
-      "status": "ended",
+      "status": "upcoming",
       "league_name": "Esports Pro Circuit - Season 4 2026",
       "league_id": 5576,
-      "radiant_team": "Ryvex Esports",
-      "dire_team": "Legends Gaming",
-      "radiant_team_id": 139605,
-      "dire_team_id": 139664,
-      "radiant_logo_url": "",
+      "radiant_team": "Hokori",
+      "dire_team": "Red John",
+      "radiant_team_id": 127965,
+      "dire_team_id": 139600,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/127965/hokori_2021_allmode.png",
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1796126400,
+      "start_time": 1796148000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -206,7 +206,7 @@
   ],
   "meta": {
     "running_count": 1,
-    "upcoming_count": 33,
+    "upcoming_count": 32,
     "past_count": 30,
     "citoapi_calls_this_month": 2,
     "errors": []
