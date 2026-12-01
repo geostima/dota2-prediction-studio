@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796104584,
-  "generated_at_iso": "2026-12-01T05:56:24.350364+00:00",
+  "generated_at": 1796106253,
+  "generated_at_iso": "2026-12-01T06:24:13.777413+00:00",
   "matches": [
     {
       "match_id": 1835004,
@@ -19,6 +19,73 @@
       "live_seconds": 0,
       "live_map_number": 0,
       "start_time": 1796115600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1835005,
+      "source": "pandascore",
+      "status": "ended",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "Ryvex Esports",
+      "dire_team": "Legends Gaming",
+      "radiant_team_id": 139605,
+      "dire_team_id": 139664,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1796126400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
