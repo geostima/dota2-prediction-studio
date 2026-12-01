@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796124069,
-  "generated_at_iso": "2026-12-01T11:21:09.098292+00:00",
+  "generated_at": 1796125076,
+  "generated_at_iso": "2026-12-01T11:37:56.430774+00:00",
   "matches": [
     {
       "match_id": 1835004,
@@ -14,10 +14,10 @@
       "dire_team_id": 139663,
       "radiant_logo_url": "",
       "dire_logo_url": "",
-      "radiant_score": 0,
+      "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 3144,
-      "live_map_number": 2,
+      "live_seconds": 143,
+      "live_map_number": 3,
       "start_time": 1796116800,
       "series_type": 1,
       "known_picks": 0,
@@ -59,12 +59,12 @@
         },
         {
           "position": 2,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139600
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
