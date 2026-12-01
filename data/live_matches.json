@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796127184,
-  "generated_at_iso": "2026-12-01T12:13:04.766300+00:00",
+  "generated_at": 1796128789,
+  "generated_at_iso": "2026-12-01T12:39:49.705668+00:00",
   "matches": [
-    {
-      "match_id": 1835004,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "Red John",
-      "dire_team": "Troll Division",
-      "radiant_team_id": 139600,
-      "dire_team_id": 139663,
-      "radiant_logo_url": "",
-      "dire_logo_url": "",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 2251,
-      "live_map_number": 3,
-      "start_time": 1796116800,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139663
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 139600
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1835006,
       "source": "pandascore",
@@ -205,7 +138,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 32,
     "past_count": 30,
     "citoapi_calls_this_month": 2,
