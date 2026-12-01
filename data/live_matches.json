@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796129781,
-  "generated_at_iso": "2026-12-01T12:56:21.393580+00:00",
+  "generated_at": 1796130861,
+  "generated_at_iso": "2026-12-01T13:14:21.673445+00:00",
   "matches": [
     {
       "match_id": 1835006,
@@ -139,7 +139,7 @@
   ],
   "meta": {
     "running_count": 0,
-    "upcoming_count": 32,
+    "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 2,
     "errors": []
