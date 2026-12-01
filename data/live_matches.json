@@ -1,11 +1,11 @@
 {
-  "generated_at": 1796137686,
-  "generated_at_iso": "2026-12-01T15:08:06.604581+00:00",
+  "generated_at": 1796138486,
+  "generated_at_iso": "2026-12-01T15:21:28.349763+00:00",
   "matches": [
     {
       "match_id": 1835006,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 4 2026",
       "league_id": 5576,
       "radiant_team": "Troll Division",
@@ -16,25 +16,25 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 652,
+      "live_map_number": 1,
       "start_time": 1796137800,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "SEA SHEPHERD",
+        "we are all trash",
+        "\u0439\u043e\u0443",
+        "smertin",
+        "\u0433\u043d\u0438\u0434\u044b\u0447"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        ".",
+        "\u042e\u0440\u0435\u0446",
+        "fame",
+        "\u043c\u0443\u0441\u043e\u0440",
+        "Safe`Me"
       ],
       "radiant_heroes": [
         "",
@@ -54,7 +54,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -138,10 +138,10 @@
     }
   ],
   "meta": {
-    "running_count": 0,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 2,
+    "citoapi_calls_this_month": 4,
     "errors": []
   }
 }
