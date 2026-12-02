@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796233500,
-  "generated_at_iso": "2026-12-02T17:45:00.698909+00:00",
+  "generated_at": 1796233970,
+  "generated_at_iso": "2026-12-02T17:52:51.589307+00:00",
   "matches": [
     {
       "match_id": 1847847,
@@ -16,39 +16,39 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 3721,
+      "live_seconds": 4191,
       "live_map_number": 2,
       "start_time": 1796221800,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Aura",
+        "Saberlight",
+        "gh",
+        "humble god",
+        "vanka"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "NongMon",
+        "downtown",
+        "mr primal otp",
+        "n374ny46k4",
+        "not human (\u0436\u0438\u0432\u043e\u0442\u043d\u043e\u0435)"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Earthshaker",
+        "Mars",
+        "Winter Wyvern",
+        "Windranger",
+        "Anti-Mage"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Ring Master",
+        "Tiny",
+        "Grimstroke",
+        "Batrider",
+        "Largo"
       ],
       "match_url": "https://www.twitch.tv/esl_dota2earth",
       "games": [
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 2645,
+      "live_seconds": 3115,
       "live_map_number": 3,
       "start_time": 1796221800,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "))",
+        "Speeed",
+        "Yuma",
+        "myaso",
+        "oops"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Yu",
+        "lavie",
+        "weeeeeeeee",
+        "\u0431\u0440\u0443\u0441\u0441\u043a\u0438\u0439",
+        "\u9b3c"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Sand King",
+        "Warlock",
+        "Kez",
+        "Timbersaw",
+        "Rubick"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Dawnbreaker",
+        "Techies",
+        "Tusk",
+        "Earthshaker",
+        "Chaos Knight"
       ],
       "match_url": "https://www.twitch.tv/esl_dota2ember",
       "games": [
@@ -476,7 +476,7 @@
     "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 11,
+    "citoapi_calls_this_month": 14,
     "errors": []
   }
 }
