@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796213620,
-  "generated_at_iso": "2026-12-02T12:13:40.031609+00:00",
+  "generated_at": 1796215197,
+  "generated_at_iso": "2026-12-02T12:39:57.079288+00:00",
   "matches": [
     {
       "match_id": 1847842,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 710,
+      "live_seconds": 2287,
       "live_map_number": 2,
       "start_time": 1796209200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 395,
+      "live_seconds": 1972,
       "live_map_number": 2,
       "start_time": 1796209200,
       "series_type": 1,
@@ -137,22 +137,22 @@
       ]
     },
     {
-      "match_id": 1847840,
+      "match_id": 1835008,
       "source": "pandascore",
       "status": "live",
-      "league_name": "DreamLeague - Season 30 2026",
-      "league_id": 4125,
-      "radiant_team": "Xtreme Gaming",
-      "dire_team": "Team Nemesis",
-      "radiant_team_id": 128329,
-      "dire_team_id": 136650,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136650/159px_team_nem_lightmode.png",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "old blood",
+      "dire_team": "Legends Gaming",
+      "radiant_team_id": 139389,
+      "dire_team_id": 139664,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
       "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1796209200,
+      "dire_score": 0,
+      "live_seconds": 1297,
+      "live_map_number": 1,
+      "start_time": 1796213700,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -184,12 +184,12 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/esl_dota2",
+      "match_url": "https://www.twitch.tv/epc_en",
       "games": [
         {
           "position": 1,
-          "status": "finished",
-          "winner_id": 136650
+          "status": "running",
+          "winner_id": null
         },
         {
           "position": 2,
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 1039,
+      "live_map_number": 2,
       "start_time": 1796209200,
       "series_type": 1,
       "known_picks": 0,
@@ -260,7 +260,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -271,22 +271,22 @@
       ]
     },
     {
-      "match_id": 1835008,
+      "match_id": 1847840,
       "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "old blood",
-      "dire_team": "Legends Gaming",
-      "radiant_team_id": 139389,
-      "dire_team_id": 139664,
-      "radiant_logo_url": "",
-      "dire_logo_url": "",
+      "status": "live",
+      "league_name": "DreamLeague - Season 30 2026",
+      "league_id": 4125,
+      "radiant_team": "Xtreme Gaming",
+      "dire_team": "Team Nemesis",
+      "radiant_team_id": 128329,
+      "dire_team_id": 136650,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136650/159px_team_nem_lightmode.png",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1796212800,
+      "dire_score": 1,
+      "live_seconds": 916,
+      "live_map_number": 2,
+      "start_time": 1796209200,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -318,16 +318,16 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/epc_en",
+      "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
         {
           "position": 1,
-          "status": "not_started",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 136650
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -942,7 +942,7 @@
     }
   ],
   "meta": {
-    "running_count": 4,
+    "running_count": 5,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 8,
