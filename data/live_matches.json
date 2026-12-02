@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796231246,
-  "generated_at_iso": "2026-12-02T17:07:26.146917+00:00",
+  "generated_at": 1796232004,
+  "generated_at_iso": "2026-12-02T17:20:04.937590+00:00",
   "matches": [
     {
       "match_id": 1847847,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1467,
+      "live_seconds": 2225,
       "live_map_number": 2,
       "start_time": 1796221800,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 391,
+      "live_seconds": 1149,
       "live_map_number": 3,
       "start_time": 1796221800,
       "series_type": 1,
