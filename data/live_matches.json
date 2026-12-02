@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796218234,
-  "generated_at_iso": "2026-12-02T13:30:34.547886+00:00",
+  "generated_at": 1796219152,
+  "generated_at_iso": "2026-12-02T13:45:56.140257+00:00",
   "matches": [
     {
       "match_id": 1847843,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 4076,
+      "live_seconds": 4994,
       "live_map_number": 2,
       "start_time": 1796209200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1701,
+      "live_seconds": 2619,
       "live_map_number": 2,
       "start_time": 1796213700,
       "series_type": 1,
@@ -150,25 +150,25 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 649,
+      "live_seconds": 1567,
       "live_map_number": 3,
       "start_time": 1796209200,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Sneyking",
+        "SumaiL-",
+        "Davai",
+        "Thiolicor",
+        "Wits"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "YSR-04E",
+        "Echozz",
+        "niu",
+        "TK",
+        "zzq"
       ],
       "radiant_heroes": [
         "",
@@ -217,25 +217,25 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136650/159px_team_nem_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 294,
+      "live_map_number": 3,
       "start_time": 1796209200,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "XinQ",
+        "Xm",
+        "Ame",
+        "BoBoKa",
+        "zeal"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "NARMAN",
+        "Ken",
+        "Jhocam",
+        "JACKBOYS",
+        "J"
       ],
       "radiant_heroes": [
         "",
@@ -265,7 +265,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
@@ -878,7 +878,7 @@
     "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 8,
+    "citoapi_calls_this_month": 11,
     "errors": []
   }
 }
