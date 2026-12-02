@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796220578,
-  "generated_at_iso": "2026-12-02T14:09:38.814193+00:00",
+  "generated_at": 1796221516,
+  "generated_at_iso": "2026-12-02T14:25:16.261775+00:00",
   "matches": [
-    {
-      "match_id": 1847842,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "DreamLeague - Season 30 2026",
-      "league_id": 4125,
-      "radiant_team": "LGD Gaming",
-      "dire_team": "Team Resilience",
-      "radiant_team_id": 1657,
-      "dire_team_id": 138494,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 2993,
-      "live_map_number": 3,
-      "start_time": 1796209200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/esl_dota2storm",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 1657
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 138494
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1847840,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136650/159px_team_nem_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1720,
+      "live_seconds": 2658,
       "live_map_number": 3,
       "start_time": 1796209200,
       "series_type": 1,
@@ -150,8 +83,8 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 804,
+      "live_map_number": 3,
       "start_time": 1796213700,
       "series_type": 1,
       "known_picks": 0,
@@ -198,7 +131,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
@@ -420,7 +353,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1796221800,
+      "start_time": 1796223600,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -808,7 +741,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 11,
