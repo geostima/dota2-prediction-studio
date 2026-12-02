@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796248074,
-  "generated_at_iso": "2026-12-02T21:47:54.335098+00:00",
+  "generated_at": 1796248539,
+  "generated_at_iso": "2026-12-02T21:55:42.245704+00:00",
   "matches": [
     {
       "match_id": 1847851,
@@ -14,10 +14,10 @@
       "dire_team_id": 137885,
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133882/600px_aurora_gaming_2025_allmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137885/585px_play_time_allmode.png",
-      "radiant_score": 0,
+      "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 3082,
-      "live_map_number": 2,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1796239200,
       "series_type": 1,
       "known_picks": 0,
@@ -59,8 +59,8 @@
         },
         {
           "position": 2,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 133882
         },
         {
           "position": 3,
@@ -74,7 +74,7 @@
     "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 14,
+    "citoapi_calls_this_month": 16,
     "errors": []
   }
 }
