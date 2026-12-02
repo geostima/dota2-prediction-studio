@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796204064,
-  "generated_at_iso": "2026-12-02T09:34:25.109533+00:00",
+  "generated_at": 1796204869,
+  "generated_at_iso": "2026-12-02T09:47:49.200258+00:00",
   "matches": [
     {
       "match_id": 1834989,
@@ -16,25 +16,25 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 938,
+      "live_seconds": 1743,
       "live_map_number": 1,
       "start_time": 1796202900,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "nemo",
-        "onebadbish",
-        "Yona",
-        "Just keep running",
-        "attack hero"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "tv/otakerdota",
-        "all alone all my own",
-        "\u064a\u0627 \u0625\u0644\u0647\u064a!",
-        "\u043b\u0430\u0439\u0432 \u0440\u0435\u0439\u0432 \u043f\u043e\u0434 \u043c\u043e\u0441\u0442\u043e\u043c",
-        "worst ai patch ever"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
         "",
