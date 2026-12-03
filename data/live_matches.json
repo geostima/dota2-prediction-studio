@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796295457,
-  "generated_at_iso": "2026-12-03T10:57:41.220455+00:00",
+  "generated_at": 1796296531,
+  "generated_at_iso": "2026-12-03T11:15:31.514595+00:00",
   "matches": [
     {
       "match_id": 1847879,
@@ -16,25 +16,25 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 95,
+      "live_seconds": 1169,
       "live_map_number": 1,
       "start_time": 1796295600,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "Dukalis",
-        "No[o]ne-",
-        "Noticed",
-        "Satanic",
-        "9Class"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Ghost",
-        "xNova",
-        "TIMS",
-        "MidOne",
-        "wota2"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
         "",
@@ -83,25 +83,25 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136650/159px_team_nem_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 85,
+      "live_seconds": 1159,
       "live_map_number": 1,
       "start_time": 1796295600,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "Larl",
-        "rue",
-        "Yatoro",
-        "not_me",
-        "Batyuk"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "J",
-        "NARMAN",
-        "Jhocam",
-        "Ken",
-        "JACKBOYS"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
         "",
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 50,
+      "live_seconds": 1124,
       "live_map_number": 1,
       "start_time": 1796295600,
       "series_type": 1,
@@ -206,7 +206,7 @@
     {
       "match_id": 1847878,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
       "radiant_team": "Xtreme Gaming",
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 1047,
+      "live_map_number": 1,
       "start_time": 1796295600,
       "series_type": 1,
       "known_picks": 0,
@@ -255,7 +255,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -674,7 +674,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 19,
