@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796321487,
-  "generated_at_iso": "2026-12-03T18:11:27.179057+00:00",
+  "generated_at": 1796322805,
+  "generated_at_iso": "2026-12-03T18:33:25.126975+00:00",
   "matches": [
     {
       "match_id": 1847887,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 952,
+      "live_seconds": 2270,
       "live_map_number": 1,
       "start_time": 1796320800,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 801,
+      "live_seconds": 2119,
       "live_map_number": 1,
       "start_time": 1796320800,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 164,
+      "live_seconds": 1482,
       "live_map_number": 1,
       "start_time": 1796321400,
       "series_type": 1,
@@ -206,7 +206,7 @@
     {
       "match_id": 1835009,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 4 2026",
       "league_id": 5576,
       "radiant_team": "Hokori",
@@ -217,9 +217,9 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1796320800,
+      "live_seconds": 584,
+      "live_map_number": 1,
+      "start_time": 1796321700,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -255,7 +255,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -339,7 +339,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 22,
