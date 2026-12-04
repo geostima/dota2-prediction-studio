@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796402651,
-  "generated_at_iso": "2026-12-04T16:44:12.077552+00:00",
+  "generated_at": 1796403171,
+  "generated_at_iso": "2026-12-04T16:52:51.447811+00:00",
   "matches": [
-    {
-      "match_id": 1847892,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "DreamLeague - Season 30 2026",
-      "league_id": 4125,
-      "radiant_team": "PlayTime",
-      "dire_team": "GamerLegion",
-      "radiant_team_id": 137885,
-      "dire_team_id": 137588,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137885/585px_play_time_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137588/591px_gamer_legion_2026_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 3029,
-      "live_map_number": 2,
-      "start_time": 1796395200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/esl_dota2storm",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 137885
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1847893,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1654/438px_og_2026_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2644,
+      "live_seconds": 3164,
       "live_map_number": 2,
       "start_time": 1796394600,
       "series_type": 1,
@@ -406,7 +339,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 31,
