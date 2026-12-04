@@ -1,11 +1,11 @@
 {
-  "generated_at": 1796381572,
-  "generated_at_iso": "2026-12-04T10:52:52.310289+00:00",
+  "generated_at": 1796382369,
+  "generated_at_iso": "2026-12-04T11:06:18.534483+00:00",
   "matches": [
     {
       "match_id": 1847891,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
       "radiant_team": "RISE",
@@ -16,25 +16,25 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133882/600px_aurora_gaming_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 622,
+      "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Ghost",
+        "xNova",
+        "TIMS",
+        "wota2",
+        "MidOne"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "skiter",
+        "kaori",
+        "Ws`",
+        "Mikoto",
+        "Mira"
       ],
       "radiant_heroes": [
         "",
@@ -54,7 +54,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -70,38 +70,38 @@
       ]
     },
     {
-      "match_id": 1847890,
+      "match_id": 1847888,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
-      "radiant_team": "DO KONCA",
-      "dire_team": "Xtreme Gaming",
-      "radiant_team_id": 139547,
-      "dire_team_id": 128329,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
+      "radiant_team": "Team Lynx",
+      "dire_team": "HULIGANI",
+      "radiant_team_id": 136531,
+      "dire_team_id": 138842,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 591,
+      "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "mellojul",
+        "v1olent\u2013",
+        "kreker",
+        "htiviy_vladik",
+        "QBFY"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Mirage`\u96e8",
+        "elmo^^",
+        "Rein",
+        "naive-",
+        "queezy"
       ],
       "radiant_heroes": [
         "",
@@ -117,11 +117,11 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/esl_dota2ember",
+      "match_url": "https://www.twitch.tv/esl_dota2earth",
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -139,7 +139,7 @@
     {
       "match_id": 1847889,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
       "radiant_team": "Natus Vincere",
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 454,
+      "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
       "known_picks": 0,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -204,21 +204,21 @@
       ]
     },
     {
-      "match_id": 1847888,
+      "match_id": 1847890,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
-      "radiant_team": "Team Lynx",
-      "dire_team": "HULIGANI",
-      "radiant_team_id": 136531,
-      "dire_team_id": 138842,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
+      "radiant_team": "DO KONCA",
+      "dire_team": "Xtreme Gaming",
+      "radiant_team_id": 139547,
+      "dire_team_id": 128329,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 440,
+      "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
       "known_picks": 0,
@@ -251,11 +251,11 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/esl_dota2earth",
+      "match_url": "https://www.twitch.tv/esl_dota2ember",
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -540,10 +540,10 @@
     }
   ],
   "meta": {
-    "running_count": 0,
+    "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 25,
+    "citoapi_calls_this_month": 28,
     "errors": []
   }
 }
