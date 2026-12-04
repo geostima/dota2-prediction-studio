@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796408366,
-  "generated_at_iso": "2026-12-04T18:19:26.353866+00:00",
+  "generated_at": 1796409063,
+  "generated_at_iso": "2026-12-04T18:31:03.358498+00:00",
   "matches": [
     {
       "match_id": 1847898,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1428,
+      "live_seconds": 2125,
       "live_map_number": 1,
       "start_time": 1796407200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1397,
+      "live_seconds": 2094,
       "live_map_number": 1,
       "start_time": 1796407200,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1314,
+      "live_seconds": 2011,
       "live_map_number": 1,
       "start_time": 1796407200,
       "series_type": 1,
@@ -206,7 +206,7 @@
     {
       "match_id": 1847899,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
       "radiant_team": "Team Yandex",
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135712/250px_parivision_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 49,
+      "live_map_number": 1,
       "start_time": 1796409000,
       "series_type": 1,
       "known_picks": 0,
@@ -255,7 +255,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -272,7 +272,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 31,
