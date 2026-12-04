@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796384046,
-  "generated_at_iso": "2026-12-04T11:34:06.195897+00:00",
+  "generated_at": 1796384565,
+  "generated_at_iso": "2026-12-04T11:42:45.904700+00:00",
   "matches": [
     {
       "match_id": 1847891,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133882/600px_aurora_gaming_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2299,
+      "live_seconds": 2818,
       "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2268,
+      "live_seconds": 2787,
       "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2131,
+      "live_seconds": 2650,
       "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
@@ -216,9 +216,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2117,
-      "live_map_number": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1796382000,
       "series_type": 1,
       "known_picks": 0,
@@ -255,8 +255,8 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 128329
         },
         {
           "position": 2,
