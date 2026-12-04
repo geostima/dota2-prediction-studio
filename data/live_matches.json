@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796382369,
-  "generated_at_iso": "2026-12-04T11:06:18.534483+00:00",
+  "generated_at": 1796382929,
+  "generated_at_iso": "2026-12-04T11:15:29.697242+00:00",
   "matches": [
     {
       "match_id": 1847891,
@@ -16,25 +16,25 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133882/600px_aurora_gaming_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 622,
+      "live_seconds": 1182,
       "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "Ghost",
-        "xNova",
-        "TIMS",
-        "wota2",
-        "MidOne"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "skiter",
-        "kaori",
-        "Ws`",
-        "Mikoto",
-        "Mira"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
         "",
@@ -83,25 +83,25 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 591,
+      "live_seconds": 1151,
       "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "mellojul",
-        "v1olent\u2013",
-        "kreker",
-        "htiviy_vladik",
-        "QBFY"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Mirage`\u96e8",
-        "elmo^^",
-        "Rein",
-        "naive-",
-        "queezy"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
         "",
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 454,
+      "live_seconds": 1014,
       "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
@@ -217,7 +217,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 440,
+      "live_seconds": 1000,
       "live_map_number": 1,
       "start_time": 1796382000,
       "series_type": 1,
