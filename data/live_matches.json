@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796396820,
-  "generated_at_iso": "2026-12-04T15:07:09.204266+00:00",
+  "generated_at": 1796397415,
+  "generated_at_iso": "2026-12-04T15:16:55.980684+00:00",
   "matches": [
     {
       "match_id": 1847893,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1654/438px_og_2026_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2467,
+      "live_seconds": 3062,
       "live_map_number": 1,
       "start_time": 1796394600,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "tOfu",
-        "Malr1ne",
-        "Wisper",
-        "Boxi",
-        "m1CKe"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Topson",
-        "SSS",
-        "OneJey ",
-        "skem",
-        "Natsumi"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Dazzle",
-        "Primal Beast",
-        "Centaur Warrunner",
-        "Batrider",
-        "Kez"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Earth Spirit",
-        "Doom",
-        "Shadow Demon",
-        "Warlock",
-        "Windranger"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2452,
+      "live_seconds": 3047,
       "live_map_number": 1,
       "start_time": 1796394600,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "J",
-        "Ken",
-        "JACKBOYS",
-        "Jhocam",
-        "NARMAN"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Darklord,,`",
-        "Malik",
-        "Copy",
-        "KG_Zayac",
-        "Xakoda"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Magnus",
-        "Earthshaker",
-        "Tiny",
-        "Bounty Hunter",
-        "Ring Master"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Sven",
-        "Brewmaster",
-        "Sand King",
-        "Windranger",
-        "Warlock"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/esl_dota2ember",
       "games": [
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2398,
+      "live_seconds": 2993,
       "live_map_number": 1,
       "start_time": 1796394600,
       "series_type": 1,
@@ -217,7 +217,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137588/591px_gamer_legion_2026_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1641,
+      "live_seconds": 2236,
       "live_map_number": 1,
       "start_time": 1796395200,
       "series_type": 1,
