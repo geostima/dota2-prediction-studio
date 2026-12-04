@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796411624,
-  "generated_at_iso": "2026-12-04T19:13:47.333222+00:00",
+  "generated_at": 1796412198,
+  "generated_at_iso": "2026-12-04T19:23:18.961076+00:00",
   "matches": [
     {
       "match_id": 1847899,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135712/250px_parivision_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2610,
+      "live_seconds": 3184,
       "live_map_number": 1,
       "start_time": 1796409000,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1023,
+      "live_seconds": 1597,
       "live_map_number": 2,
       "start_time": 1796407200,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "3",
-        "Imailisa",
-        "Neil",
-        "NothingToSay",
-        "\u5b87\u5b99\u306b\u304d\u3089\u3081\u304f \u30a8\u30e1\u30e9\u30eb\u30c9"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Aura",
-        "Saberlight",
-        "gh",
-        "humble god",
-        "vanka"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Brewmaster",
-        "Lone Druid",
-        "Windranger",
-        "Sand King",
-        "Winter Wyvern"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Magnus",
-        "Timbersaw",
-        "Shadow Demon",
-        "Grimstroke",
-        "Monkey King"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/esl_dota2storm",
       "games": [
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 841,
+      "live_seconds": 1415,
       "live_map_number": 2,
       "start_time": 1796407200,
       "series_type": 1,
@@ -217,39 +217,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 192,
+      "live_map_number": 2,
       "start_time": 1796407200,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        ".",
-        "Greenfield expert",
-        "rin",
-        "\u043c\u0435\u043d\u044f \u043d\u0435 \u0432\u044b\u0435\u0431\u0443\u0442",
-        "\u707d\u798d~"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        ")",
-        "High And Dry",
-        "Sneyking",
-        "krikor mekhitarian",
-        "\u0410\u043b\u0442\u0430\u043d \u041d\u0430\u043c\u0430\u0440"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Hoodwink",
-        "Storm Spirit",
-        "Dragon Knight",
-        "Largo",
-        "Shadow Demon"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Kez",
-        "Earthshaker",
-        "Witch Doctor",
-        "Windranger",
-        "Primal Beast"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/esl_dota2ember",
       "games": [
@@ -260,7 +260,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
