@@ -1,11 +1,11 @@
 {
-  "generated_at": 1796467947,
-  "generated_at_iso": "2026-12-05T10:52:27.586564+00:00",
+  "generated_at": 1796468719,
+  "generated_at_iso": "2026-12-05T11:05:20.687094+00:00",
   "matches": [
     {
       "match_id": 1847903,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
       "radiant_team": "RISE",
@@ -16,25 +16,25 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 585,
+      "live_map_number": 1,
       "start_time": 1796468400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "xNova",
+        "wota2",
+        "Ghost",
+        "TIMS",
+        "MidOne"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Mirage`\u96e8",
+        "elmo^^",
+        "queezy",
+        "Rein",
+        "naive-"
       ],
       "radiant_heroes": [
         "",
@@ -54,7 +54,74 @@
       "games": [
         {
           "position": 1,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 2,
           "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1847901,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "DreamLeague - Season 30 2026",
+      "league_id": 4125,
+      "radiant_team": "OG",
+      "dire_team": "Aurora",
+      "radiant_team_id": 1654,
+      "dire_team_id": 133882,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1654/438px_og_2026_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133882/600px_aurora_gaming_2025_allmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 576,
+      "live_map_number": 1,
+      "start_time": 1796468400,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "something wrong",
+        "OneJey ",
+        "TOPSON",
+        "skem",
+        "Natsumi"
+      ],
+      "dire_players": [
+        "skiter",
+        "kaori",
+        "Mira",
+        "Ws`",
+        "Mikoto"
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/esl_dota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "running",
           "winner_id": null
         },
         {
@@ -72,7 +139,7 @@
     {
       "match_id": 1847902,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
       "radiant_team": "Team Liquid",
@@ -83,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 487,
+      "live_map_number": 1,
       "start_time": 1796468400,
       "series_type": 1,
       "known_picks": 0,
@@ -121,74 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1847901,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "DreamLeague - Season 30 2026",
-      "league_id": 4125,
-      "radiant_team": "OG",
-      "dire_team": "Aurora",
-      "radiant_team_id": 1654,
-      "dire_team_id": 133882,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1654/438px_og_2026_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133882/600px_aurora_gaming_2025_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1796468400,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/esl_dota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -206,7 +206,7 @@
     {
       "match_id": 1847900,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
       "radiant_team": "PlayTime",
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 473,
+      "live_map_number": 1,
       "start_time": 1796468400,
       "series_type": 1,
       "known_picks": 0,
@@ -255,7 +255,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -540,10 +540,10 @@
     }
   ],
   "meta": {
-    "running_count": 0,
+    "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 34,
+    "citoapi_calls_this_month": 37,
     "errors": []
   }
 }
