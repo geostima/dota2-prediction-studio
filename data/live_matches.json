@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796497506,
-  "generated_at_iso": "2026-12-05T19:05:06.895458+00:00",
+  "generated_at": 1796497942,
+  "generated_at_iso": "2026-12-05T19:12:23.712818+00:00",
   "matches": [
     {
       "match_id": 1847911,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3316,
+      "live_seconds": 3752,
       "live_map_number": 1,
       "start_time": 1796494200,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 311,
+      "live_map_number": 2,
       "start_time": 1796493600,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Riot",
+        "Witchcraft",
+        "east atlanta",
+        "kiyotaka",
+        "miraclematumba"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "$3232",
+        "i'm so sick",
+        "self sabotage",
+        "senim",
+        "wwwwwwwww"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Brewmaster",
+        "Ring Master",
+        "Warlock",
+        "Magnus",
+        "Juggernaut"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Ancient Apparition",
+        "Dragon Knight",
+        "Dark Willow",
+        "Sand King",
+        "Sven"
       ],
       "match_url": "https://www.twitch.tv/esl_dota2ember",
       "games": [
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -150,39 +150,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 45,
+      "live_map_number": 2,
       "start_time": 1796493600,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Greenfield expert",
+        "mrls",
+        "rin",
+        "\u043c\u0435\u043d\u044f \u043d\u0435 \u0432\u044b\u0435\u0431\u0443\u0442",
+        "\u707d\u798d~"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "bb3px",
+        "but im prolly better off alone",
+        "strong",
+        "zombie",
+        "\u041c\u0435\u0447\u0442\u0430."
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Pudge",
+        "Windranger",
+        "Lone Druid",
+        "Doom",
+        "Dazzle"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Abaddon",
+        "Shadow Demon",
+        "Luna",
+        "Batrider",
+        "Witch Doctor"
       ],
       "match_url": "https://www.twitch.tv/esl_dota2storm",
       "games": [
@@ -193,7 +193,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -275,7 +275,7 @@
     "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 40,
+    "citoapi_calls_this_month": 43,
     "errors": []
   }
 }
