@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796487389,
-  "generated_at_iso": "2026-12-05T16:16:29.163817+00:00",
+  "generated_at": 1796487838,
+  "generated_at_iso": "2026-12-05T16:23:58.170068+00:00",
   "matches": [
     {
       "match_id": 1847905,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2771,
+      "live_seconds": 3220,
       "live_map_number": 2,
       "start_time": 1796481000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1978,
+      "live_seconds": 2427,
       "live_map_number": 2,
       "start_time": 1796481000,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1797,
+      "live_seconds": 2246,
       "live_map_number": 2,
       "start_time": 1796481000,
       "series_type": 1,
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 182,
+      "live_map_number": 2,
       "start_time": 1796481000,
       "series_type": 1,
       "known_picks": 0,
@@ -260,7 +260,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
