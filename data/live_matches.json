@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796572350,
-  "generated_at_iso": "2026-12-06T15:52:30.514454+00:00",
+  "generated_at": 1796573171,
+  "generated_at_iso": "2026-12-06T16:06:11.116565+00:00",
   "matches": [
     {
       "match_id": 1847917,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134536/800px_1win_team_2024_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 608,
+      "live_seconds": 1429,
       "live_map_number": 2,
       "start_time": 1796567400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 408,
+      "live_seconds": 1229,
       "live_map_number": 2,
       "start_time": 1796568000,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133882/600px_aurora_gaming_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 281,
+      "live_seconds": 1102,
       "live_map_number": 2,
       "start_time": 1796567400,
       "series_type": 1,
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 103,
+      "live_map_number": 2,
       "start_time": 1796567400,
       "series_type": 1,
       "known_picks": 0,
@@ -260,7 +260,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
