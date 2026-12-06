@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796583905,
-  "generated_at_iso": "2026-12-06T19:05:05.883108+00:00",
+  "generated_at": 1796584372,
+  "generated_at_iso": "2026-12-06T19:12:53.821569+00:00",
   "matches": [
-    {
-      "match_id": 1847922,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "DreamLeague - Season 30 2026",
-      "league_id": 4125,
-      "radiant_team": "GamerLegion",
-      "dire_team": "Inner Circle x Insanity",
-      "radiant_team_id": 137588,
-      "dire_team_id": 137417,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137588/591px_gamer_legion_2026_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 4175,
-      "live_map_number": 1,
-      "start_time": 1796580000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/esl_dota2storm",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1847921,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3139,
+      "live_seconds": 3606,
       "live_map_number": 1,
       "start_time": 1796581200,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 221,
+      "live_seconds": 688,
       "live_map_number": 1,
       "start_time": 1796583600,
       "series_type": 1,
@@ -217,39 +150,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 157,
+      "live_seconds": 624,
       "live_map_number": 2,
       "start_time": 1796580000,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "123",
+        "DOLBAEB!",
+        "GAMBOT-PARIS",
+        "IYI",
+        "Lari"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Just keep running",
+        "Xakoda",
+        "weaky",
+        "win or die",
+        "ww_zayac"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Techies",
+        "Sand King",
+        "Omniknight",
+        "Phantom Lancer",
+        "Windranger"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Void Spirit",
+        "Ancient Apparition",
+        "Enigma",
+        "Kez",
+        "Nyx Assassin"
       ],
       "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
@@ -269,13 +202,80 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1847922,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "DreamLeague - Season 30 2026",
+      "league_id": 4125,
+      "radiant_team": "GamerLegion",
+      "dire_team": "Inner Circle x Insanity",
+      "radiant_team_id": 137588,
+      "dire_team_id": 137417,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137588/591px_gamer_legion_2026_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1796580000,
+      "series_type": 1,
+      "known_picks": 10,
+      "lineup_available": true,
+      "radiant_players": [
+        "RCY",
+        "Speeed",
+        "Yuma",
+        "myaso",
+        "oops"
+      ],
+      "dire_players": [
+        "$3232",
+        "i'm so sick",
+        "self sabotage",
+        "senim",
+        "wwwwwwwww"
+      ],
+      "radiant_heroes": [
+        "Primal Beast",
+        "Grimstroke",
+        "Kez",
+        "Brewmaster",
+        "Bounty Hunter"
+      ],
+      "dire_heroes": [
+        "Shadow Demon",
+        "Tidehunter",
+        "Dark Willow",
+        "Sand King",
+        "Weaver"
+      ],
+      "match_url": "https://www.twitch.tv/esl_dota2storm",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 137588
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
     "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 49,
+    "citoapi_calls_this_month": 52,
     "errors": []
   }
 }
