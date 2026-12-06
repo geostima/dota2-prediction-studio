@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796584965,
-  "generated_at_iso": "2026-12-06T19:22:45.063431+00:00",
+  "generated_at": 1796585601,
+  "generated_at_iso": "2026-12-06T19:33:21.120467+00:00",
   "matches": [
-    {
-      "match_id": 1847921,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "DreamLeague - Season 30 2026",
-      "league_id": 4125,
-      "radiant_team": "LGD Gaming",
-      "dire_team": "CyberHero",
-      "radiant_team_id": 1657,
-      "dire_team_id": 139339,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 4199,
-      "live_map_number": 1,
-      "start_time": 1796581200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/esl_dota2ember",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1847923,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1281,
+      "live_seconds": 1917,
       "live_map_number": 1,
       "start_time": 1796583600,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1217,
+      "live_seconds": 1853,
       "live_map_number": 2,
       "start_time": 1796580000,
       "series_type": 1,
@@ -217,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 65,
+      "live_seconds": 701,
       "live_map_number": 2,
       "start_time": 1796580000,
       "series_type": 1,
@@ -261,6 +194,73 @@
         {
           "position": 2,
           "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1847921,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "DreamLeague - Season 30 2026",
+      "league_id": 4125,
+      "radiant_team": "LGD Gaming",
+      "dire_team": "CyberHero",
+      "radiant_team_id": 1657,
+      "dire_team_id": 139339,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1796581200,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/esl_dota2ember",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 139339
+        },
+        {
+          "position": 2,
+          "status": "not_started",
           "winner_id": null
         },
         {
