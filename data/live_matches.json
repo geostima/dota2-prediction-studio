@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796659631,
-  "generated_at_iso": "2026-12-07T16:07:11.043263+00:00",
+  "generated_at": 1796660298,
+  "generated_at_iso": "2026-12-07T16:18:18.405793+00:00",
   "matches": [
-    {
-      "match_id": 1835012,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "4ikibamboni",
-      "dire_team": "old blood",
-      "radiant_team_id": 138761,
-      "dire_team_id": 139389,
-      "radiant_logo_url": "",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2942,
-      "live_map_number": 1,
-      "start_time": 1796656800,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1847931,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1656,
+      "live_seconds": 2323,
       "live_map_number": 2,
       "start_time": 1796653800,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1392,
+      "live_seconds": 2059,
       "live_map_number": 2,
       "start_time": 1796653800,
       "series_type": 1,
@@ -217,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1297,
+      "live_seconds": 1964,
       "live_map_number": 2,
       "start_time": 1796653800,
       "series_type": 1,
@@ -284,7 +217,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136650/159px_team_nem_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 900,
+      "live_seconds": 1567,
       "live_map_number": 2,
       "start_time": 1796653800,
       "series_type": 1,
@@ -328,6 +261,73 @@
         {
           "position": 2,
           "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1835012,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "4ikibamboni",
+      "dire_team": "old blood",
+      "radiant_team_id": 138761,
+      "dire_team_id": 139389,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1796656800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 138761
+        },
+        {
+          "position": 2,
+          "status": "not_started",
           "winner_id": null
         },
         {
