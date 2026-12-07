@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796672293,
-  "generated_at_iso": "2026-12-07T19:38:14.767333+00:00",
+  "generated_at": 1796672873,
+  "generated_at_iso": "2026-12-07T19:47:53.959788+00:00",
   "matches": [
     {
       "match_id": 1847935,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1873,
+      "live_seconds": 2453,
       "live_map_number": 2,
       "start_time": 1796666400,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Dukalis",
-        "Have fun",
-        "huskar jungle",
-        "perfection",
-        "\u0439\u043e\u0443"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "High And Dry",
-        "Sneyking",
-        "Wits",
-        "krikor mekhitarian",
-        "\u0410\u043b\u0442\u0430\u043d \u041d\u0430\u043c\u0430\u0440"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Ancient Apparition",
-        "Sand King",
-        "Mars",
-        "Kez",
-        "Arc Warden"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Beastmaster",
-        "Enchantress",
-        "Luna",
-        "Dark Willow",
-        "Timbersaw"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1432,
+      "live_seconds": 2012,
       "live_map_number": 2,
       "start_time": 1796667000,
       "series_type": 1,
@@ -150,39 +150,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 862,
+      "live_seconds": 1442,
       "live_map_number": 2,
       "start_time": 1796666400,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "1nonly",
-        "M",
-        "Rein",
-        "wect'",
-        "\u043c\u0443\u0441\u043e\u0440"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Xakoda",
-        "cant hit once",
-        "weaky",
-        "win or die",
-        "ww_zayac"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Kez",
-        "Invoker",
-        "Techies",
-        "Batrider",
-        "Dark Willow"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Witch Doctor",
-        "Earth Spirit",
-        "Largo",
-        "Slark",
-        "Rubick"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/esl_dota2storm",
       "games": [
@@ -217,7 +217,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 187,
+      "live_seconds": 767,
       "live_map_number": 2,
       "start_time": 1796667900,
       "series_type": 1,
