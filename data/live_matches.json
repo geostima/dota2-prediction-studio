@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796651560,
-  "generated_at_iso": "2026-12-07T13:52:40.656427+00:00",
+  "generated_at": 1796652437,
+  "generated_at_iso": "2026-12-07T14:07:17.814101+00:00",
   "matches": [
     {
       "match_id": 1835011,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127965/hokori_2021_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1802,
+      "live_seconds": 2679,
       "live_map_number": 2,
       "start_time": 1796645400,
       "series_type": 1,
