@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796657722,
-  "generated_at_iso": "2026-12-07T15:35:22.176777+00:00",
+  "generated_at": 1796658160,
+  "generated_at_iso": "2026-12-07T15:42:40.640901+00:00",
   "matches": [
-    {
-      "match_id": 1847928,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "DreamLeague - Season 30 2026",
-      "league_id": 4125,
-      "radiant_team": "GamerLegion",
-      "dire_team": "Team Nemesis",
-      "radiant_team_id": 137588,
-      "dire_team_id": 136650,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137588/591px_gamer_legion_2026_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136650/159px_team_nem_lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 4171,
-      "live_map_number": 1,
-      "start_time": 1796653800,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/esl_dota2ember",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1835012,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1033,
+      "live_seconds": 1471,
       "live_map_number": 1,
       "start_time": 1796656800,
       "series_type": 1,
@@ -127,6 +60,73 @@
         {
           "position": 2,
           "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1847931,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "DreamLeague - Season 30 2026",
+      "league_id": 4125,
+      "radiant_team": "OG",
+      "dire_team": "Team Spirit",
+      "radiant_team_id": 1654,
+      "dire_team_id": 1669,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1654/438px_og_2026_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 185,
+      "live_map_number": 2,
+      "start_time": 1796653800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/esl_dota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 1669
+        },
+        {
+          "position": 2,
+          "status": "running",
           "winner_id": null
         },
         {
@@ -204,17 +204,17 @@
       ]
     },
     {
-      "match_id": 1847931,
+      "match_id": 1847928,
       "source": "pandascore",
       "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
-      "radiant_team": "OG",
-      "dire_team": "Team Spirit",
-      "radiant_team_id": 1654,
-      "dire_team_id": 1669,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1654/438px_og_2026_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
+      "radiant_team": "GamerLegion",
+      "dire_team": "Team Nemesis",
+      "radiant_team_id": 137588,
+      "dire_team_id": 136650,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137588/591px_gamer_legion_2026_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136650/159px_team_nem_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
       "live_seconds": 0,
@@ -251,12 +251,12 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/esl_dota2",
+      "match_url": "https://www.twitch.tv/esl_dota2ember",
       "games": [
         {
           "position": 1,
           "status": "finished",
-          "winner_id": 1669
+          "winner_id": 136650
         },
         {
           "position": 2,
