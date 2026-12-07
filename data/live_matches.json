@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796667574,
-  "generated_at_iso": "2026-12-07T18:19:34.316321+00:00",
+  "generated_at": 1796668263,
+  "generated_at_iso": "2026-12-07T18:31:03.245721+00:00",
   "matches": [
     {
       "match_id": 1847935,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1319,
+      "live_seconds": 2008,
       "live_map_number": 1,
       "start_time": 1796666400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1286,
+      "live_seconds": 1975,
       "live_map_number": 1,
       "start_time": 1796666400,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 114,
+      "live_seconds": 803,
       "live_map_number": 1,
       "start_time": 1796667000,
       "series_type": 1,
@@ -217,8 +217,8 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 679,
+      "live_map_number": 3,
       "start_time": 1796656800,
       "series_type": 1,
       "known_picks": 0,
@@ -265,7 +265,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
@@ -273,7 +273,7 @@
     {
       "match_id": 1847932,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
       "radiant_team": "Xtreme Gaming",
@@ -284,9 +284,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1796667300,
+      "live_seconds": 486,
+      "live_map_number": 1,
+      "start_time": 1796667900,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -322,7 +322,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -406,7 +406,7 @@
     }
   ],
   "meta": {
-    "running_count": 4,
+    "running_count": 5,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 58,
