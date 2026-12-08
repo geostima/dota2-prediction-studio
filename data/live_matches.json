@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796765616,
-  "generated_at_iso": "2026-12-08T21:33:36.630122+00:00",
+  "generated_at": 1796766167,
+  "generated_at_iso": "2026-12-08T21:42:47.631581+00:00",
   "matches": [
     {
       "match_id": 1835017,
@@ -16,39 +16,39 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 641,
+      "live_seconds": 1192,
       "live_map_number": 2,
       "start_time": 1796761200,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Night",
+        "Panda",
+        "PiPi",
+        "mockingbird",
+        "\u9811\u5f35\u3063\u3066"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Otaker",
+        "Player 169516760",
+        "all alone all my own",
+        "ftshsm",
+        "kolya_kaban68"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Dark Willow",
+        "Dazzle",
+        "Sand King",
+        "Dragon Knight",
+        "Timbersaw"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Windranger",
+        "Ring Master",
+        "Void Spirit",
+        "Techies",
+        "Axe"
       ],
       "match_url": "https://www.twitch.tv/epc_en",
       "games": [
@@ -74,7 +74,7 @@
     "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 69,
+    "citoapi_calls_this_month": 71,
     "errors": []
   }
 }
