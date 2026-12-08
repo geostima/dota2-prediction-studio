@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796725021,
-  "generated_at_iso": "2026-12-08T10:17:01.171000+00:00",
+  "generated_at": 1796725556,
+  "generated_at_iso": "2026-12-08T10:25:56.241233+00:00",
   "matches": [
     {
       "match_id": 1859677,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 11,
+      "live_seconds": 546,
       "live_map_number": 1,
       "start_time": 1796724000,
       "series_type": 1,
