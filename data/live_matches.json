@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796736364,
-  "generated_at_iso": "2026-12-08T13:26:07.236227+00:00",
+  "generated_at": 1796736895,
+  "generated_at_iso": "2026-12-08T13:34:55.329615+00:00",
   "matches": [
     {
       "match_id": 1859678,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 944,
+      "live_seconds": 1475,
       "live_map_number": 1,
       "start_time": 1796734800,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 332,
+      "live_map_number": 2,
       "start_time": 1796731800,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Player 1703674584",
-        "fame",
-        "\u0422\u0440\u0430\u0432\u0430",
-        "\u042e\u0440\u0435\u0446",
-        "\u042e\u0440\u0435\u0446 (351259823)"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "SEA SHEPHERD",
-        "smertin",
-        "we are all trash",
-        "\u0413\u043d\u0438\u0434\u044b\u0447",
-        "\u0439\u043e\u0443"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Necrophos",
-        "Earthshaker",
-        "Skywrath Mage",
-        "Bane",
-        "Tidehunter"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Luna",
-        "Disruptor",
-        "Windranger",
-        "Timbersaw",
-        "Sand King"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/epc_en",
       "games": [
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
