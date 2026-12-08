@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796735806,
-  "generated_at_iso": "2026-12-08T13:16:46.748954+00:00",
+  "generated_at": 1796736364,
+  "generated_at_iso": "2026-12-08T13:26:07.236227+00:00",
   "matches": [
-    {
-      "match_id": 1835015,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "old blood",
-      "dire_team": "Troll Division",
-      "radiant_team_id": 139389,
-      "dire_team_id": 139663,
-      "radiant_logo_url": "",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 3934,
-      "live_map_number": 1,
-      "start_time": 1796731800,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1859678,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 386,
+      "live_seconds": 944,
       "live_map_number": 1,
       "start_time": 1796734800,
       "series_type": 1,
@@ -123,6 +56,73 @@
           "position": 1,
           "status": "running",
           "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1835015,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "old blood",
+      "dire_team": "Troll Division",
+      "radiant_team_id": 139389,
+      "dire_team_id": 139663,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1796731800,
+      "series_type": 1,
+      "known_picks": 10,
+      "lineup_available": true,
+      "radiant_players": [
+        "Player 1703674584",
+        "fame",
+        "\u0422\u0440\u0430\u0432\u0430",
+        "\u042e\u0440\u0435\u0446",
+        "\u042e\u0440\u0435\u0446 (351259823)"
+      ],
+      "dire_players": [
+        "SEA SHEPHERD",
+        "smertin",
+        "we are all trash",
+        "\u0413\u043d\u0438\u0434\u044b\u0447",
+        "\u0439\u043e\u0443"
+      ],
+      "radiant_heroes": [
+        "Necrophos",
+        "Earthshaker",
+        "Skywrath Mage",
+        "Bane",
+        "Tidehunter"
+      ],
+      "dire_heroes": [
+        "Luna",
+        "Disruptor",
+        "Windranger",
+        "Timbersaw",
+        "Sand King"
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 139663
         },
         {
           "position": 2,
@@ -409,7 +409,7 @@
     "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 63,
+    "citoapi_calls_this_month": 66,
     "errors": []
   }
 }
