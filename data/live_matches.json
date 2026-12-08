@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796753277,
-  "generated_at_iso": "2026-12-08T18:07:57.533201+00:00",
+  "generated_at": 1796754008,
+  "generated_at_iso": "2026-12-08T18:20:08.682693+00:00",
   "matches": [
     {
       "match_id": 1835016,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2491,
+      "live_seconds": 3222,
       "live_map_number": 2,
       "start_time": 1796745600,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 370,
+      "live_map_number": 3,
       "start_time": 1796745600,
       "series_type": 1,
       "known_picks": 0,
@@ -131,7 +131,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
@@ -184,7 +184,7 @@
         "",
         ""
       ],
-      "match_url": "",
+      "match_url": "https://kick.com/epldota_en2",
       "games": [
         {
           "position": 1,
