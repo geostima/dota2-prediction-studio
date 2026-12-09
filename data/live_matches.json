@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796850401,
-  "generated_at_iso": "2026-12-09T21:06:41.685867+00:00",
+  "generated_at": 1796851036,
+  "generated_at_iso": "2026-12-09T21:17:16.535553+00:00",
   "matches": [
     {
       "match_id": 1859681,
@@ -15,9 +15,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 5268,
-      "live_map_number": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1796844600,
       "series_type": 1,
       "known_picks": 0,
@@ -54,8 +54,8 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139124
         },
         {
           "position": 2,
