@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796849239,
-  "generated_at_iso": "2026-12-09T20:47:19.723222+00:00",
+  "generated_at": 1796849683,
+  "generated_at_iso": "2026-12-09T20:54:43.670960+00:00",
   "matches": [
     {
       "match_id": 1859681,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 4106,
+      "live_seconds": 4550,
       "live_map_number": 1,
       "start_time": 1796844600,
       "series_type": 1,
