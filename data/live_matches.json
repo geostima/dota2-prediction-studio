@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796837852,
-  "generated_at_iso": "2026-12-09T17:37:32.776696+00:00",
+  "generated_at": 1796838303,
+  "generated_at_iso": "2026-12-09T17:45:03.040412+00:00",
   "matches": [
     {
       "match_id": 1859680,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2114,
+      "live_seconds": 2565,
       "live_map_number": 1,
       "start_time": 1796835600,
       "series_type": 1,
