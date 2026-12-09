@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796829607,
-  "generated_at_iso": "2026-12-09T15:20:07.756545+00:00",
+  "generated_at": 1796830317,
+  "generated_at_iso": "2026-12-09T15:31:57.373585+00:00",
   "matches": [
     {
       "match_id": 1847937,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2940,
+      "live_seconds": 3650,
       "live_map_number": 1,
       "start_time": 1796826600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2488,
+      "live_seconds": 3198,
       "live_map_number": 2,
       "start_time": 1796821200,
       "series_type": 1,
@@ -139,7 +139,7 @@
     {
       "match_id": 1835019,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 4 2026",
       "league_id": 5576,
       "radiant_team": "4ikibamboni",
@@ -150,9 +150,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127965/hokori_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1796828400,
+      "live_seconds": 490,
+      "live_map_number": 1,
+      "start_time": 1796829600,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -473,8 +473,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 50,
+    "running_count": 3,
+    "upcoming_count": 49,
     "past_count": 30,
     "citoapi_calls_this_month": 73,
     "errors": []
