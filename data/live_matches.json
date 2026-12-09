@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796852598,
-  "generated_at_iso": "2026-12-09T21:43:19.188210+00:00",
+  "generated_at": 1796853173,
+  "generated_at_iso": "2026-12-09T21:52:53.729926+00:00",
   "matches": [
     {
       "match_id": 1859681,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1225,
+      "live_seconds": 1800,
       "live_map_number": 2,
       "start_time": 1796844600,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Hellscream",
-        "donk",
-        "sustain",
-        "worlds away",
-        "\u0441\u043f\u043e\u0440\u0442\u0438\u043a"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Daniel",
-        "Jeezy",
-        "Stoic",
-        "punpun",
-        "rubikon155"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Earthshaker",
-        "Magnus",
-        "Dazzle",
-        "Largo",
-        "Viper"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Queen of Pain",
-        "Nyx Assassin",
-        "Clockwerk",
-        "Brewmaster",
-        "Clinkz"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
