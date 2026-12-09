@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796831572,
-  "generated_at_iso": "2026-12-09T15:52:52.099496+00:00",
+  "generated_at": 1796832530,
+  "generated_at_iso": "2026-12-09T16:08:50.118838+00:00",
   "matches": [
     {
       "match_id": 1835019,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127965/hokori_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1745,
+      "live_seconds": 2703,
       "live_map_number": 1,
       "start_time": 1796829600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 185,
+      "live_seconds": 1143,
       "live_map_number": 3,
       "start_time": 1796821200,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 115,
+      "live_seconds": 1073,
       "live_map_number": 2,
       "start_time": 1796826600,
       "series_type": 1,
