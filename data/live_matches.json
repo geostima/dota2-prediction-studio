@@ -1,74 +1,7 @@
 {
-  "generated_at": 1796924605,
-  "generated_at_iso": "2026-12-10T17:43:26.741254+00:00",
+  "generated_at": 1796925162,
+  "generated_at_iso": "2026-12-10T17:52:42.466193+00:00",
   "matches": [
-    {
-      "match_id": 1835024,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "Amaru Gaming",
-      "dire_team": "Troll Division",
-      "radiant_team_id": 137685,
-      "dire_team_id": 139663,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137685/181px_amaru_gaming_allmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 4255,
-      "live_map_number": 2,
-      "start_time": 1796916600,
-      "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
-      "radiant_players": [
-        "'.'",
-        ".",
-        "???????????????????????????",
-        "Night",
-        "mockingbird"
-      ],
-      "dire_players": [
-        "SEA SHEPHERD",
-        "smertin",
-        "we are all trash",
-        "\u0413\u043d\u0438\u0434\u044b\u0447",
-        "\u0439\u043e\u0443"
-      ],
-      "radiant_heroes": [
-        "Witch Doctor",
-        "Sand King",
-        "Void Spirit",
-        "Rubick",
-        "Windranger"
-      ],
-      "dire_heroes": [
-        "Anti-Mage",
-        "Grimstroke",
-        "Techies",
-        "Dawnbreaker",
-        "Abaddon"
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 137685
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1859683,
       "source": "pandascore",
@@ -83,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1991,
+      "live_seconds": 2548,
       "live_map_number": 2,
       "start_time": 1796918400,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Aidar",
-        "I S SF 46",
-        "inori",
-        "options",
-        "\u4eba\u9593\u306f\u30af\u30ba\u3060\u3002"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "El Glace Frosse",
-        "dota maniac",
-        "nefrit",
-        "\u043a\u0440\u0435\u043a\u0435\u0440",
-        "\u0445\u0443\u0435\u043a"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Shadow Demon",
-        "Kez",
-        "Witch Doctor",
-        "Axe",
-        "Earthshaker"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Rubick",
-        "Queen of Pain",
-        "Doom",
-        "Techies",
-        "Lone Druid"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -128,6 +61,73 @@
           "position": 2,
           "status": "running",
           "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1835024,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "Amaru Gaming",
+      "dire_team": "Troll Division",
+      "radiant_team_id": 137685,
+      "dire_team_id": 139663,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137685/181px_amaru_gaming_allmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1796916600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 137685
+        },
+        {
+          "position": 2,
+          "status": "finished",
+          "winner_id": 139663
         },
         {
           "position": 3,
