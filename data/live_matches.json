@@ -1,7 +1,75 @@
 {
-  "generated_at": 1796871385,
-  "generated_at_iso": "2026-12-10T02:56:25.133257+00:00",
-  "matches": [],
+  "generated_at": 1796872538,
+  "generated_at_iso": "2026-12-10T03:15:38.712399+00:00",
+  "matches": [
+    {
+      "match_id": 1835022,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "4ikibamboni",
+      "dire_team": "Troll Division",
+      "radiant_team_id": 138761,
+      "dire_team_id": 139663,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1796893200,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    }
+  ],
   "meta": {
     "running_count": 0,
     "upcoming_count": 45,
