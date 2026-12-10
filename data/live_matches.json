@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796902992,
-  "generated_at_iso": "2026-12-10T11:43:12.634028+00:00",
+  "generated_at": 1796903568,
+  "generated_at_iso": "2026-12-10T11:52:48.449837+00:00",
   "matches": [
     {
       "match_id": 1847939,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2436,
+      "live_seconds": 3012,
       "live_map_number": 1,
       "start_time": 1796900400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1793,
+      "live_seconds": 2369,
       "live_map_number": 2,
       "start_time": 1796897400,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 346,
+      "live_seconds": 922,
       "live_map_number": 3,
       "start_time": 1796893800,
       "series_type": 1,
