@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796918108,
-  "generated_at_iso": "2026-12-10T15:55:08.059555+00:00",
+  "generated_at": 1796918918,
+  "generated_at_iso": "2026-12-10T16:08:38.140657+00:00",
   "matches": [
     {
       "match_id": 1835024,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1573,
+      "live_seconds": 2383,
       "live_map_number": 1,
       "start_time": 1796916600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134536/800px_1win_team_2024_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1106,
+      "live_seconds": 1916,
       "live_map_number": 2,
       "start_time": 1796913000,
       "series_type": 1,
@@ -139,7 +139,7 @@
     {
       "match_id": 1859683,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "EPL Masters - Play-In season 4 2026",
       "league_id": 5544,
       "radiant_team": "Spirit Academy",
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 114,
+      "live_map_number": 1,
       "start_time": 1796918400,
       "series_type": 1,
       "known_picks": 0,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -406,8 +406,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 38,
+    "running_count": 3,
+    "upcoming_count": 37,
     "past_count": 30,
     "citoapi_calls_this_month": 81,
     "errors": []
