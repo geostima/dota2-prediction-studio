@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796930220,
-  "generated_at_iso": "2026-12-10T19:17:00.324421+00:00",
+  "generated_at": 1796930850,
+  "generated_at_iso": "2026-12-10T19:27:31.018481+00:00",
   "matches": [
     {
       "match_id": 1847941,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1647/527px_team_liquid_2023_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 518,
+      "live_seconds": 1148,
       "live_map_number": 2,
       "start_time": 1796925600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 312,
+      "live_seconds": 943,
       "live_map_number": 1,
       "start_time": 1796929800,
       "series_type": 1,
@@ -139,7 +139,7 @@
     {
       "match_id": 1835025,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 4 2026",
       "league_id": 5576,
       "radiant_team": "Amaru Gaming",
@@ -150,9 +150,9 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1796931600,
+      "live_seconds": 383,
+      "live_map_number": 1,
+      "start_time": 1796930400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -205,8 +205,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 35,
+    "running_count": 3,
+    "upcoming_count": 34,
     "past_count": 30,
     "citoapi_calls_this_month": 84,
     "errors": []
