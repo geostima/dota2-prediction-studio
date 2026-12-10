@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796898752,
-  "generated_at_iso": "2026-12-10T10:32:32.885863+00:00",
+  "generated_at": 1796899474,
+  "generated_at_iso": "2026-12-10T10:44:34.848934+00:00",
   "matches": [
     {
       "match_id": 1859698,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1470,
+      "live_seconds": 2192,
       "live_map_number": 1,
       "start_time": 1796897400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 756,
+      "live_seconds": 1478,
       "live_map_number": 2,
       "start_time": 1796893800,
       "series_type": 1,
