@@ -1,77 +1,9 @@
 {
-  "generated_at": 1796939135,
-  "generated_at_iso": "2026-12-10T21:45:36.236404+00:00",
-  "matches": [
-    {
-      "match_id": 1835025,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "Amaru Gaming",
-      "dire_team": "old blood",
-      "radiant_team_id": 137685,
-      "dire_team_id": 139389,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137685/181px_amaru_gaming_allmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2694,
-      "live_map_number": 2,
-      "start_time": 1796930400,
-      "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
-      "radiant_players": [
-        "Night",
-        "Panda",
-        "PiPi",
-        "mockingbird",
-        "\u9811\u5f35\u3063\u3066"
-      ],
-      "dire_players": [
-        ".okupas yurets",
-        "Yurecnumber1",
-        "fame",
-        "\u042e\u0440\u0435\u0446",
-        "\u042e\u0440\u0435\u0446 (340701445)"
-      ],
-      "radiant_heroes": [
-        "Rubick",
-        "Enchantress",
-        "Pangolier",
-        "Monkey King",
-        "Brewmaster"
-      ],
-      "dire_heroes": [
-        "Beastmaster",
-        "Dark Willow",
-        "Storm Spirit",
-        "Dawnbreaker",
-        "Ancient Apparition"
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139389
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    }
-  ],
+  "generated_at": 1796939592,
+  "generated_at_iso": "2026-12-10T21:53:12.624110+00:00",
+  "matches": [],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 34,
     "past_count": 30,
     "citoapi_calls_this_month": 86,
