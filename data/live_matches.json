@@ -1,78 +1,11 @@
 {
-  "generated_at": 1796986347,
-  "generated_at_iso": "2026-12-11T10:52:27.416019+00:00",
+  "generated_at": 1796987254,
+  "generated_at_iso": "2026-12-11T11:07:34.468411+00:00",
   "matches": [
-    {
-      "match_id": 1859684,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "EPL Masters - Play-In season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "Team Lynx",
-      "dire_team": "MODUS",
-      "radiant_team_id": 136531,
-      "dire_team_id": 138442,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 3092,
-      "live_map_number": 1,
-      "start_time": 1796983200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1847942,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "DreamLeague - Season 30 2026",
       "league_id": 4125,
       "radiant_team": "DO KONCA",
@@ -83,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 382,
+      "live_map_number": 1,
       "start_time": 1796986800,
       "series_type": 1,
       "known_picks": 0,
@@ -121,8 +54,75 @@
       "games": [
         {
           "position": 1,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 2,
           "status": "not_started",
           "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1859684,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "EPL Masters - Play-In season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "Team Lynx",
+      "dire_team": "MODUS",
+      "radiant_team_id": 136531,
+      "dire_team_id": 138442,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1796983200,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 138442
         },
         {
           "position": 2,
@@ -473,8 +473,8 @@
     }
   ],
   "meta": {
-    "running_count": 1,
-    "upcoming_count": 42,
+    "running_count": 2,
+    "upcoming_count": 41,
     "past_count": 30,
     "citoapi_calls_this_month": 88,
     "errors": []
