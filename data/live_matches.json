@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797017775,
-  "generated_at_iso": "2026-12-11T19:36:15.746458+00:00",
+  "generated_at": 1797018223,
+  "generated_at_iso": "2026-12-11T19:43:43.121631+00:00",
   "matches": [
-    {
-      "match_id": 1847944,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "DreamLeague - Season 30 2026",
-      "league_id": 4125,
-      "radiant_team": "Natus Vincere",
-      "dire_team": "DO KONCA",
-      "radiant_team_id": 1699,
-      "dire_team_id": 139547,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 3651,
-      "live_map_number": 1,
-      "start_time": 1797013800,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/esl_dota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1859685,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2619,
+      "live_seconds": 3067,
       "live_map_number": 2,
       "start_time": 1797010800,
       "series_type": 1,
@@ -127,6 +60,73 @@
         {
           "position": 2,
           "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1847944,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "DreamLeague - Season 30 2026",
+      "league_id": 4125,
+      "radiant_team": "Natus Vincere",
+      "dire_team": "DO KONCA",
+      "radiant_team_id": 1699,
+      "dire_team_id": 139547,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797013800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/esl_dota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 139547
+        },
+        {
+          "position": 2,
+          "status": "not_started",
           "winner_id": null
         },
         {
