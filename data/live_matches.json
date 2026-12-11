@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797010106,
-  "generated_at_iso": "2026-12-11T17:28:26.675064+00:00",
+  "generated_at": 1797010689,
+  "generated_at_iso": "2026-12-11T17:38:09.631634+00:00",
   "matches": [
     {
       "match_id": 1847943,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1090,
+      "live_seconds": 1673,
       "live_map_number": 3,
       "start_time": 1796999400,
       "series_type": 1,
@@ -72,7 +72,7 @@
     {
       "match_id": 1859685,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "EPL Masters - Play-In season 4 2026",
       "league_id": 5544,
       "radiant_team": "Team Synapse",
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 530,
+      "live_map_number": 1,
       "start_time": 1797010800,
       "series_type": 1,
       "known_picks": 0,
@@ -121,7 +121,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -339,8 +339,8 @@
     }
   ],
   "meta": {
-    "running_count": 1,
-    "upcoming_count": 37,
+    "running_count": 2,
+    "upcoming_count": 36,
     "past_count": 30,
     "citoapi_calls_this_month": 90,
     "errors": []
