@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797018223,
-  "generated_at_iso": "2026-12-11T19:43:43.121631+00:00",
+  "generated_at": 1797018761,
+  "generated_at_iso": "2026-12-11T19:52:41.417671+00:00",
   "matches": [
     {
       "match_id": 1859685,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 3067,
+      "live_seconds": 3605,
       "live_map_number": 2,
       "start_time": 1797010800,
       "series_type": 1,
