@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796964983,
-  "generated_at_iso": "2026-12-11T04:56:23.519736+00:00",
+  "generated_at": 1796966007,
+  "generated_at_iso": "2026-12-11T05:13:27.798373+00:00",
   "matches": [
     {
       "match_id": 1859684,
@@ -51,6 +51,73 @@
         ""
       ],
       "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1847942,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "DreamLeague - Season 30 2026",
+      "league_id": 4125,
+      "radiant_team": "DO KONCA",
+      "dire_team": "Xtreme Gaming",
+      "radiant_team_id": 139547,
+      "dire_team_id": 128329,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1796986800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
         {
           "position": 1,
