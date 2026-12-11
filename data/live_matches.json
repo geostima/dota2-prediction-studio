@@ -1,6 +1,6 @@
 {
-  "generated_at": 1796990088,
-  "generated_at_iso": "2026-12-11T11:54:48.180563+00:00",
+  "generated_at": 1796991054,
+  "generated_at_iso": "2026-12-11T12:10:54.694878+00:00",
   "matches": [
     {
       "match_id": 1847942,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3216,
+      "live_seconds": 4182,
       "live_map_number": 1,
       "start_time": 1796986800,
       "series_type": 1,
@@ -81,10 +81,10 @@
       "dire_team_id": 138442,
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
-      "radiant_score": 0,
+      "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 2425,
-      "live_map_number": 2,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1796983200,
       "series_type": 1,
       "known_picks": 0,
@@ -126,8 +126,8 @@
         },
         {
           "position": 2,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 136531
         },
         {
           "position": 3,
@@ -152,7 +152,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1796994000,
+      "start_time": 1796995800,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -338,22 +338,22 @@
       ]
     },
     {
-      "match_id": 1835027,
+      "match_id": 1847944,
       "source": "pandascore",
-      "status": "ended",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "TBD",
+      "status": "upcoming",
+      "league_name": "DreamLeague - Season 30 2026",
+      "league_id": 4125,
+      "radiant_team": "Natus Vincere",
       "dire_team": "TBD",
-      "radiant_team_id": null,
+      "radiant_team_id": 1699,
       "dire_team_id": null,
-      "radiant_logo_url": "",
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "dire_logo_url": "",
-      "radiant_score": null,
+      "radiant_score": 0,
       "dire_score": null,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1796990400,
+      "start_time": 1797012000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -385,7 +385,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/epc_en",
+      "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
         {
           "position": 1,
@@ -470,11 +470,78 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1835029,
+      "source": "pandascore",
+      "status": "ended",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "TBD",
+      "dire_team": "TBD",
+      "radiant_team_id": null,
+      "dire_team_id": null,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": null,
+      "dire_score": null,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797012000,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
     "running_count": 2,
-    "upcoming_count": 41,
+    "upcoming_count": 40,
     "past_count": 30,
     "citoapi_calls_this_month": 88,
     "errors": []
