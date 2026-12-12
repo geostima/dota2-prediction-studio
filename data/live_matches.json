@@ -1,77 +1,9 @@
 {
-  "generated_at": 1797109553,
-  "generated_at_iso": "2026-12-12T21:05:53.682133+00:00",
-  "matches": [
-    {
-      "match_id": 1859687,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "EPL Masters - Play-In season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "Team Synapse",
-      "dire_team": "PuckChamp",
-      "radiant_team_id": 139124,
-      "dire_team_id": 128357,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
-      "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 2262,
-      "live_map_number": 2,
-      "start_time": 1797103500,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139124
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    }
-  ],
+  "generated_at": 1797110193,
+  "generated_at_iso": "2026-12-12T21:16:33.151274+00:00",
+  "matches": [],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 22,
     "past_count": 30,
     "citoapi_calls_this_month": 101,
