@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797084391,
-  "generated_at_iso": "2026-12-12T14:06:31.419065+00:00",
+  "generated_at": 1797085061,
+  "generated_at_iso": "2026-12-12T14:17:42.959417+00:00",
   "matches": [
     {
       "match_id": 1847945,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1338,
+      "live_seconds": 2008,
       "live_map_number": 3,
       "start_time": 1797074100,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "NongMon",
+        "not human (\u0436\u0438\u0432\u043e\u0442\u043d\u043e\u0435)",
+        "pain",
+        "rock thrower",
+        "unreasonable doubt"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "123",
+        "GAMBOT-PARIS",
+        "Lari",
+        "Mark Lerman",
+        "disown"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Ring Master",
+        "Abaddon",
+        "Tiny",
+        "Keeper of the Light",
+        "Primal Beast"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Techies",
+        "Pangolier",
+        "Batrider",
+        "Kunkka",
+        "Phantom Lancer"
       ],
       "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 589,
+      "live_map_number": 2,
       "start_time": 1797080400,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "$3732",
+        "can die cant break",
+        "self sabotage",
+        "senim",
+        "wwwwwwwww"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "-",
+        "destroyed",
+        "pray",
+        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+        "\u0e47"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Chen",
+        "Dazzle",
+        "Shadow Demon",
+        "Kunkka",
+        "Monkey King"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Warlock",
+        "Primal Beast",
+        "Luna",
+        "Nyx Assassin",
+        "Beastmaster"
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -543,7 +543,7 @@
     "running_count": 2,
     "upcoming_count": 28,
     "past_count": 30,
-    "citoapi_calls_this_month": 96,
+    "citoapi_calls_this_month": 99,
     "errors": []
   }
 }
