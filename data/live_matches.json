@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797075223,
-  "generated_at_iso": "2026-12-12T11:33:43.408586+00:00",
+  "generated_at": 1797075778,
+  "generated_at_iso": "2026-12-12T11:42:58.414095+00:00",
   "matches": [
     {
       "match_id": 1859686,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2119,
+      "live_seconds": 2674,
       "live_map_number": 2,
       "start_time": 1797069600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1196,
+      "live_seconds": 1751,
       "live_map_number": 1,
       "start_time": 1797074100,
       "series_type": 1,
