@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797071809,
-  "generated_at_iso": "2026-12-12T10:36:49.108244+00:00",
+  "generated_at": 1797072274,
+  "generated_at_iso": "2026-12-12T10:44:34.930339+00:00",
   "matches": [
     {
       "match_id": 1859686,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1604,
+      "live_seconds": 2069,
       "live_map_number": 1,
       "start_time": 1797069600,
       "series_type": 1,
@@ -137,17 +137,17 @@
       ]
     },
     {
-      "match_id": 1859702,
+      "match_id": 1859704,
       "source": "pandascore",
       "status": "upcoming",
       "league_name": "EPL Masters - Play-In season 4 2026",
       "league_id": 5544,
-      "radiant_team": "InterActive Philippines",
-      "dire_team": "Inner Circle x Insanity",
-      "radiant_team_id": 129891,
-      "dire_team_id": 137417,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/129891/161px_inter_active_philippines_202309_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
+      "radiant_team": "Inner Circle x Insanity",
+      "dire_team": "Zero Tenacity",
+      "radiant_team_id": 137417,
+      "dire_team_id": 135854,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
       "live_seconds": 0,
@@ -184,7 +184,7 @@
         "",
         ""
       ],
-      "match_url": "https://kick.com/epldota_en2",
+      "match_url": "",
       "games": [
         {
           "position": 1,
