@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797093775,
-  "generated_at_iso": "2026-12-12T16:42:55.042223+00:00",
+  "generated_at": 1797094350,
+  "generated_at_iso": "2026-12-12T16:52:30.204944+00:00",
   "matches": [
     {
       "match_id": 1859703,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1066,
+      "live_seconds": 1641,
       "live_map_number": 1,
       "start_time": 1797093000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1647/527px_team_liquid_2023_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 495,
+      "live_seconds": 1070,
       "live_map_number": 2,
       "start_time": 1797088200,
       "series_type": 1,
