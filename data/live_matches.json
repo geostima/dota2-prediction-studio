@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797107861,
-  "generated_at_iso": "2026-12-12T20:37:41.195550+00:00",
+  "generated_at": 1797108292,
+  "generated_at_iso": "2026-12-12T20:44:52.436018+00:00",
   "matches": [
     {
       "match_id": 1847947,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134536/800px_1win_team_2024_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2376,
+      "live_seconds": 2807,
       "live_map_number": 2,
       "start_time": 1797099600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 570,
+      "live_seconds": 1001,
       "live_map_number": 2,
       "start_time": 1797103500,
       "series_type": 1,
