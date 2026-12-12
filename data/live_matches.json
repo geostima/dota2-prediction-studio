@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797076357,
-  "generated_at_iso": "2026-12-12T11:52:37.632359+00:00",
+  "generated_at": 1797077442,
+  "generated_at_iso": "2026-12-12T12:10:42.125993+00:00",
   "matches": [
     {
       "match_id": 1847945,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2330,
+      "live_seconds": 3415,
       "live_map_number": 1,
       "start_time": 1797074100,
       "series_type": 1,
@@ -271,22 +271,22 @@
       ]
     },
     {
-      "match_id": 1835031,
+      "match_id": 1847947,
       "source": "pandascore",
-      "status": "ended",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "TBD",
+      "status": "upcoming",
+      "league_name": "DreamLeague - Season 30 2026",
+      "league_id": 4125,
+      "radiant_team": "DO KONCA",
       "dire_team": "TBD",
-      "radiant_team_id": null,
+      "radiant_team_id": 139547,
       "dire_team_id": null,
-      "radiant_logo_url": "",
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
       "dire_logo_url": "",
-      "radiant_score": null,
+      "radiant_score": 0,
       "dire_score": null,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797076800,
+      "start_time": 1797098400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -318,7 +318,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/epc_en",
+      "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
         {
           "position": 1,
@@ -403,11 +403,78 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1835033,
+      "source": "pandascore",
+      "status": "ended",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "TBD",
+      "dire_team": "TBD",
+      "radiant_team_id": null,
+      "dire_team_id": null,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": null,
+      "dire_score": null,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797098400,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
     "running_count": 1,
-    "upcoming_count": 30,
+    "upcoming_count": 29,
     "past_count": 30,
     "citoapi_calls_this_month": 96,
     "errors": []
