@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797090189,
-  "generated_at_iso": "2026-12-12T15:43:09.899640+00:00",
+  "generated_at": 1797090777,
+  "generated_at_iso": "2026-12-12T15:52:57.073067+00:00",
   "matches": [
     {
       "match_id": 1847946,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1647/527px_team_liquid_2023_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1857,
+      "live_seconds": 2445,
       "live_map_number": 1,
       "start_time": 1797088200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1782,
+      "live_seconds": 2370,
       "live_map_number": 3,
       "start_time": 1797080400,
       "series_type": 1,
@@ -152,7 +152,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797091200,
+      "start_time": 1797093000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
