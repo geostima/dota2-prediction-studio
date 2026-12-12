@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797098895,
-  "generated_at_iso": "2026-12-12T18:08:15.828940+00:00",
+  "generated_at": 1797099686,
+  "generated_at_iso": "2026-12-12T18:21:27.862874+00:00",
   "matches": [
     {
       "match_id": 1859703,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1013,
+      "live_seconds": 1804,
       "live_map_number": 2,
       "start_time": 1797093000,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "-",
+        "destroyed",
+        "pray",
+        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+        "\u0e47"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "GOD bless me",
+        "RESPECT",
+        "Unknown Player",
+        "k",
+        "\u0447\u0443\u043f\u0438\u043a"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Phoenix",
+        "Slardar",
+        "Kez",
+        "Techies",
+        "Beastmaster"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Puck",
+        "Warlock",
+        "Clinkz",
+        "Rubick",
+        "Monkey King"
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -208,7 +208,7 @@
     "running_count": 1,
     "upcoming_count": 24,
     "past_count": 30,
-    "citoapi_calls_this_month": 99,
+    "citoapi_calls_this_month": 101,
     "errors": []
   }
 }
