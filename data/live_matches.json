@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797065674,
-  "generated_at_iso": "2026-12-12T08:54:34.584306+00:00",
+  "generated_at": 1797066474,
+  "generated_at_iso": "2026-12-12T09:07:54.597158+00:00",
   "matches": [
     {
       "match_id": 1859686,
@@ -271,73 +271,6 @@
       ]
     },
     {
-      "match_id": 1835030,
-      "source": "pandascore",
-      "status": "ended",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "TBD",
-      "dire_team": "TBD",
-      "radiant_team_id": null,
-      "dire_team_id": null,
-      "radiant_logo_url": "",
-      "dire_logo_url": "",
-      "radiant_score": null,
-      "dire_score": null,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797066000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
       "match_id": 1835031,
       "source": "pandascore",
       "status": "ended",
@@ -403,11 +336,78 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1835032,
+      "source": "pandascore",
+      "status": "ended",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "TBD",
+      "dire_team": "TBD",
+      "radiant_team_id": null,
+      "dire_team_id": null,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": null,
+      "dire_score": null,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797087600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
     "running_count": 0,
-    "upcoming_count": 33,
+    "upcoming_count": 32,
     "past_count": 30,
     "citoapi_calls_this_month": 94,
     "errors": []
