@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797171467,
-  "generated_at_iso": "2026-12-13T14:17:49.257858+00:00",
+  "generated_at": 1797172060,
+  "generated_at_iso": "2026-12-13T14:27:40.677235+00:00",
   "matches": [
     {
       "match_id": 1867089,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 3754,
+      "live_seconds": 4347,
       "live_map_number": 2,
       "start_time": 1797163800,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134536/800px_1win_team_2024_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 768,
+      "live_seconds": 1361,
       "live_map_number": 3,
       "start_time": 1797159600,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Bc",
-        "Boxi",
-        "tOfu",
-        "yondaime",
-        "\u0411\u0443\u0441\u044c\u043a\u0430"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "NongMon",
-        "haunt u",
-        "not human (\u0436\u0438\u0432\u043e\u0442\u043d\u043e\u0435)",
-        "rock thrower",
-        "unreasonable doubt"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Dark Seer",
-        "Weaver",
-        "Witch Doctor",
-        "Monkey King",
-        "Beastmaster"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Techies",
-        "Alchemist",
-        "Largo",
-        "Shadow Demon",
-        "Puck"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
@@ -484,7 +484,7 @@
   ],
   "meta": {
     "running_count": 2,
-    "upcoming_count": 18,
+    "upcoming_count": 32,
     "past_count": 30,
     "citoapi_calls_this_month": 106,
     "errors": []
