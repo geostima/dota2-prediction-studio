@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797182736,
-  "generated_at_iso": "2026-12-13T17:25:36.521543+00:00",
+  "generated_at": 1797183275,
+  "generated_at_iso": "2026-12-13T17:34:35.313738+00:00",
   "matches": [
     {
       "match_id": 1847966,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1647/527px_team_liquid_2023_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1786,
+      "live_seconds": 2325,
       "live_map_number": 2,
       "start_time": 1797176400,
       "series_type": 2,
@@ -93,7 +93,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 53,
+      "live_seconds": 592,
       "live_map_number": 2,
       "start_time": 1797178200,
       "series_type": 1,
@@ -160,8 +160,8 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 401,
+      "live_map_number": 2,
       "start_time": 1797178500,
       "series_type": 1,
       "known_picks": 0,
@@ -203,7 +203,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
