@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797178762,
-  "generated_at_iso": "2026-12-13T16:19:22.535697+00:00",
+  "generated_at": 1797179435,
+  "generated_at_iso": "2026-12-13T16:30:35.050729+00:00",
   "matches": [
     {
       "match_id": 1847966,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1647/527px_team_liquid_2023_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2289,
+      "live_seconds": 2962,
       "live_map_number": 1,
       "start_time": 1797176400,
       "series_type": 2,
@@ -93,7 +93,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 467,
+      "live_seconds": 1140,
       "live_map_number": 1,
       "start_time": 1797178200,
       "series_type": 1,
@@ -160,7 +160,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 163,
+      "live_seconds": 836,
       "live_map_number": 1,
       "start_time": 1797178500,
       "series_type": 1,
