@@ -1,141 +1,7 @@
 {
-  "generated_at": 1797185308,
-  "generated_at_iso": "2026-12-13T18:08:28.118858+00:00",
+  "generated_at": 1797186092,
+  "generated_at_iso": "2026-12-13T18:21:33.921594+00:00",
   "matches": [
-    {
-      "match_id": 1859689,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "EPL Masters - Play-In season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "MODUS",
-      "dire_team": "PuckChamp",
-      "radiant_team_id": 138442,
-      "dire_team_id": 128357,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
-      "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 2625,
-      "live_map_number": 2,
-      "start_time": 1797178200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 138442
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1867088,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "Zero Tenacity",
-      "dire_team": "Red John",
-      "radiant_team_id": 135854,
-      "dire_team_id": 139600,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2434,
-      "live_map_number": 2,
-      "start_time": 1797178500,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139600
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1847966,
       "source": "pandascore",
@@ -154,35 +20,35 @@
       "live_map_number": 0,
       "start_time": 1797176400,
       "series_type": 2,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Ame",
+        "Blade of Miquella",
+        "CHIRA_JUNIOR",
+        "Maladych",
+        "skiter mindset"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Bc",
+        "Boxi",
+        "tOfu",
+        "yondaime",
+        "\u0411\u0443\u0441\u044c\u043a\u0430"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Timbersaw",
+        "Magnus",
+        "Monkey King",
+        "Warlock",
+        "Nyx Assassin"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Doom",
+        "Shadow Demon",
+        "Witch Doctor",
+        "Void Spirit",
+        "Sand King"
       ],
       "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
@@ -208,6 +74,73 @@
         },
         {
           "position": 5,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1867088,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "Zero Tenacity",
+      "dire_team": "Red John",
+      "radiant_team_id": 135854,
+      "dire_team_id": 139600,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797178500,
+      "series_type": 1,
+      "known_picks": 10,
+      "lineup_available": true,
+      "radiant_players": [
+        "-",
+        "destroyed",
+        "pray",
+        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+        "\u0e47"
+      ],
+      "dire_players": [
+        "Anas\u00fbrimbor",
+        "Jane",
+        "a",
+        "johnnupro",
+        "training"
+      ],
+      "radiant_heroes": [
+        "Grimstroke",
+        "Beastmaster",
+        "Dragon Knight",
+        "Windranger",
+        "Earthshaker"
+      ],
+      "dire_heroes": [
+        "Techies",
+        "Storm Spirit",
+        "Abaddon",
+        "Dazzle",
+        "Kez"
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 139600
+        },
+        {
+          "position": 2,
+          "status": "finished",
+          "winner_id": 135854
+        },
+        {
+          "position": 3,
           "status": "not_started",
           "winner_id": null
         }
@@ -349,10 +282,10 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 106,
+    "citoapi_calls_this_month": 109,
     "errors": []
   }
 }
