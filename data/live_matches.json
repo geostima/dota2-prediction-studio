@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797170785,
-  "generated_at_iso": "2026-12-13T14:06:25.166021+00:00",
+  "generated_at": 1797171467,
+  "generated_at_iso": "2026-12-13T14:17:49.257858+00:00",
   "matches": [
     {
       "match_id": 1867089,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 3072,
+      "live_seconds": 3754,
       "live_map_number": 2,
       "start_time": 1797163800,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134536/800px_1win_team_2024_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 86,
+      "live_seconds": 768,
       "live_map_number": 3,
       "start_time": 1797159600,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Bc",
+        "Boxi",
+        "tOfu",
+        "yondaime",
+        "\u0411\u0443\u0441\u044c\u043a\u0430"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "NongMon",
+        "haunt u",
+        "not human (\u0436\u0438\u0432\u043e\u0442\u043d\u043e\u0435)",
+        "rock thrower",
+        "unreasonable doubt"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Dark Seer",
+        "Weaver",
+        "Witch Doctor",
+        "Monkey King",
+        "Beastmaster"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Techies",
+        "Alchemist",
+        "Largo",
+        "Shadow Demon",
+        "Puck"
       ],
       "match_url": "https://www.twitch.tv/esl_dota2",
       "games": [
@@ -219,7 +219,7 @@
       "dire_score": null,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797174000,
+      "start_time": 1797175800,
       "series_type": 2,
       "known_picks": 0,
       "lineup_available": false,
@@ -486,7 +486,7 @@
     "running_count": 2,
     "upcoming_count": 18,
     "past_count": 30,
-    "citoapi_calls_this_month": 103,
+    "citoapi_calls_this_month": 106,
     "errors": []
   }
 }
