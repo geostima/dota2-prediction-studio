@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797285181,
-  "generated_at_iso": "2026-12-14T21:53:01.182351+00:00",
+  "generated_at": 1797285986,
+  "generated_at_iso": "2026-12-14T22:06:27.083567+00:00",
   "matches": [
     {
       "match_id": 1867094,
@@ -15,9 +15,9 @@
       "radiant_logo_url": "",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138761/706px_4ikibamboni_allmode.png",
       "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 4996,
-      "live_map_number": 2,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1797274800,
       "series_type": 1,
       "known_picks": 0,
@@ -59,8 +59,8 @@
         },
         {
           "position": 2,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 138761
         },
         {
           "position": 3,
