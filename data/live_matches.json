@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797245586,
-  "generated_at_iso": "2026-12-14T10:53:06.789413+00:00",
+  "generated_at": 1797246489,
+  "generated_at_iso": "2026-12-14T11:08:09.100935+00:00",
   "matches": [
     {
       "match_id": 1859706,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2613,
+      "live_seconds": 3516,
       "live_map_number": 1,
       "start_time": 1797243000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1481,
+      "live_seconds": 2384,
       "live_map_number": 3,
       "start_time": 1797236700,
       "series_type": 1,
@@ -520,6 +520,73 @@
         ""
       ],
       "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872321,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "7Hope eSports",
+      "dire_team": "Level UP",
+      "radiant_team_id": 139755,
+      "dire_team_id": 1948,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797267600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
         {
           "position": 1,
