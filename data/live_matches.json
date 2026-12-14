@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797256422,
-  "generated_at_iso": "2026-12-14T13:53:42.252642+00:00",
+  "generated_at": 1797257307,
+  "generated_at_iso": "2026-12-14T14:08:27.687009+00:00",
   "matches": [
-    {
-      "match_id": 1872319,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "Level UP",
-      "dire_team": "4Pirates",
-      "radiant_team_id": 1948,
-      "dire_team_id": 135855,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 3196,
-      "live_map_number": 2,
-      "start_time": 1797249600,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/cisdota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 135855
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1859690,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2106,
+      "live_seconds": 2991,
       "live_map_number": 1,
       "start_time": 1797253800,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1273,
+      "live_seconds": 2158,
       "live_map_number": 2,
       "start_time": 1797250200,
       "series_type": 1,
@@ -219,7 +152,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797256800,
+      "start_time": 1797257700,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -607,7 +540,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 114,
