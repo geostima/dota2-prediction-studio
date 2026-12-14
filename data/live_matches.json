@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797275163,
-  "generated_at_iso": "2026-12-14T19:06:03.674778+00:00",
+  "generated_at": 1797275759,
+  "generated_at_iso": "2026-12-14T19:15:59.875641+00:00",
   "matches": [
     {
       "match_id": 1867094,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138761/706px_4ikibamboni_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 877,
+      "live_seconds": 1473,
       "live_map_number": 1,
       "start_time": 1797274800,
       "series_type": 1,
@@ -72,7 +72,7 @@
     {
       "match_id": 1859691,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "EPL Masters - Play-In season 4 2026",
       "league_id": 5544,
       "radiant_team": "Spirit Academy",
@@ -83,9 +83,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797274800,
+      "live_seconds": 390,
+      "live_map_number": 1,
+      "start_time": 1797275400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -121,7 +121,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -138,7 +138,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 116,
