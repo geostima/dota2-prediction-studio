@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797288367,
-  "generated_at_iso": "2026-12-14T22:46:07.935487+00:00",
+  "generated_at": 1797288796,
+  "generated_at_iso": "2026-12-14T22:53:16.881754+00:00",
   "matches": [
     {
       "match_id": 1867094,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138761/706px_4ikibamboni_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1592,
+      "live_seconds": 2021,
       "live_map_number": 3,
       "start_time": 1797274800,
       "series_type": 1,
