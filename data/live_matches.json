@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797227699,
-  "generated_at_iso": "2026-12-14T05:54:59.825332+00:00",
+  "generated_at": 1797229074,
+  "generated_at_iso": "2026-12-14T06:17:54.262955+00:00",
   "matches": [
     {
       "match_id": 1872318,
@@ -185,6 +185,73 @@
         ""
       ],
       "match_url": "https://www.twitch.tv/cisdota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1867092,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "4ikibamboni",
+      "dire_team": "old blood",
+      "radiant_team_id": 138761,
+      "dire_team_id": 139389,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138761/706px_4ikibamboni_allmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797249600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
       "games": [
         {
           "position": 1,
