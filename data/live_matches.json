@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797266640,
-  "generated_at_iso": "2026-12-14T16:44:04.498287+00:00",
+  "generated_at": 1797267187,
+  "generated_at_iso": "2026-12-14T16:53:07.163216+00:00",
   "matches": [
     {
       "match_id": 1867093,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1402,
+      "live_seconds": 1949,
       "live_map_number": 2,
       "start_time": 1797261000,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Anas\u00fbrimbor",
-        "Jane",
-        "a",
-        "johnnupro",
-        "training"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Daniel",
-        "Jeezy",
-        "Stoic",
-        "punpun",
-        "rubikon155"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Shadow Demon",
-        "Sand King",
-        "Omniknight",
-        "Io",
-        "Windranger"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Marci",
-        "Hoodwink",
-        "Disruptor",
-        "Magnus",
-        "Tiny"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/epc_en",
       "games": [
