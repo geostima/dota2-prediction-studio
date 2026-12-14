@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797239546,
-  "generated_at_iso": "2026-12-14T09:12:26.859096+00:00",
+  "generated_at": 1797240801,
+  "generated_at_iso": "2026-12-14T09:33:21.326993+00:00",
   "matches": [
     {
       "match_id": 1872318,
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 484,
+      "live_map_number": 2,
       "start_time": 1797236700,
       "series_type": 1,
       "known_picks": 0,
@@ -59,7 +59,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
