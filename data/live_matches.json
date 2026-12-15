@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797342887,
-  "generated_at_iso": "2026-12-15T13:54:47.986430+00:00",
+  "generated_at": 1797343675,
+  "generated_at_iso": "2026-12-15T14:07:55.387429+00:00",
   "matches": [
     {
       "match_id": 1867090,
@@ -15,9 +15,9 @@
       "radiant_logo_url": "",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2732,
-      "live_map_number": 1,
+      "dire_score": 1,
+      "live_seconds": 659,
+      "live_map_number": 2,
       "start_time": 1797339600,
       "series_type": 1,
       "known_picks": 0,
@@ -54,12 +54,12 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 135854
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
