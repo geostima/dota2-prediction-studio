@@ -1,64 +1,7 @@
 {
-  "generated_at": 1797395626,
-  "generated_at_iso": "2026-12-16T04:33:46.980509+00:00",
+  "generated_at": 1797396161,
+  "generated_at_iso": "2026-12-16T04:42:41.865290+00:00",
   "matches": [
-    {
-      "match_id": 1876400,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Kazakhstan",
-      "dire_team": "Egypt",
-      "radiant_team_id": 2590,
-      "dire_team_id": 133550,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/2590/9FA256A399B6B1E02D7C9318AC0B11F7585DD8B7.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133550/285px_flag_of_egypt_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 3687,
-      "live_map_number": 1,
-      "start_time": 1797391800,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876401,
       "source": "pandascore",
@@ -73,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135312/67px_flag_of_venezuela_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2398,
+      "live_seconds": 2933,
       "live_map_number": 1,
       "start_time": 1797393300,
       "series_type": 0,
@@ -765,7 +708,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 128,
