@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797425553,
-  "generated_at_iso": "2026-12-16T12:52:33.969434+00:00",
+  "generated_at": 1797426362,
+  "generated_at_iso": "2026-12-16T13:06:02.899013+00:00",
   "matches": [
     {
       "match_id": 1867096,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2042,
+      "live_seconds": 2851,
       "live_map_number": 1,
       "start_time": 1797423300,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1723,
+      "live_seconds": 2532,
       "live_map_number": 2,
       "start_time": 1797419400,
       "series_type": 1,
@@ -396,6 +396,73 @@
         ""
       ],
       "match_url": "https://www.twitch.tv/cisdota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1876588,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "EPL Masters - Season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "Dawn Bulls",
+      "dire_team": "MODUS",
+      "radiant_team_id": 139238,
+      "dire_team_id": 138442,
+      "radiant_logo_url": "",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797447600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epldota_en2",
       "games": [
         {
           "position": 1,
