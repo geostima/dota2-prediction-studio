@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797385966,
-  "generated_at_iso": "2026-12-16T01:52:46.277094+00:00",
+  "generated_at": 1797386883,
+  "generated_at_iso": "2026-12-16T02:08:03.878577+00:00",
   "matches": [
     {
       "match_id": 1876401,
@@ -681,6 +681,73 @@
       "games": [
         {
           "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872326,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "Spirit Academy",
+      "dire_team": "Monaspa",
+      "radiant_team_id": 137540,
+      "dire_team_id": 129880,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797408000,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/cisdota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
           "status": "not_started",
           "winner_id": null
         }
