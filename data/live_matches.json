@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797393151,
-  "generated_at_iso": "2026-12-16T03:52:31.840558+00:00",
+  "generated_at": 1797394007,
+  "generated_at_iso": "2026-12-16T04:06:47.100431+00:00",
   "matches": [
     {
       "match_id": 1876399,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1215,
+      "live_seconds": 2071,
       "live_map_number": 1,
       "start_time": 1797391800,
       "series_type": 0,
@@ -73,7 +73,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133550/285px_flag_of_egypt_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1212,
+      "live_seconds": 2068,
       "live_map_number": 1,
       "start_time": 1797391800,
       "series_type": 0,
@@ -119,7 +119,7 @@
     {
       "match_id": 1876401,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "IESF World Championship - 2026",
       "league_id": 4652,
       "radiant_team": "North Macedonia",
@@ -130,9 +130,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135312/67px_flag_of_venezuela_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797392700,
+      "live_seconds": 779,
+      "live_map_number": 1,
+      "start_time": 1797393300,
       "series_type": 0,
       "known_picks": 0,
       "lineup_available": false,
@@ -168,7 +168,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
@@ -752,10 +752,77 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1876571,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "EPL Masters - Season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "HULIGANI",
+      "dire_team": "Team Synapse",
+      "radiant_team_id": 138842,
+      "dire_team_id": 139124,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797415200,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 128,
