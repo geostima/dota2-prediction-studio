@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797435779,
-  "generated_at_iso": "2026-12-16T15:43:00.665633+00:00",
+  "generated_at": 1797436355,
+  "generated_at_iso": "2026-12-16T15:52:35.895469+00:00",
   "matches": [
     {
       "match_id": 1867096,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 3683,
+      "live_seconds": 4259,
       "live_map_number": 3,
       "start_time": 1797423300,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Till The End",
-        "bullet",
-        "destroyed",
-        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
-        "\u0e47"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Daniel",
-        "Jeezy",
-        "Stoic",
-        "punpun",
-        "rubikon155"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Jakiro",
-        "Void Spirit",
-        "Beastmaster",
-        "Shadow Demon",
-        "Magnus"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Sand King",
-        "Weaver",
-        "Witch Doctor",
-        "Largo",
-        "Tiny"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/epc_en",
       "games": [
