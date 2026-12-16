@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797450776,
-  "generated_at_iso": "2026-12-16T19:52:58.715948+00:00",
+  "generated_at": 1797451528,
+  "generated_at_iso": "2026-12-16T20:05:28.380128+00:00",
   "matches": [
     {
       "match_id": 1876581,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2180,
+      "live_seconds": 2932,
       "live_map_number": 2,
       "start_time": 1797443100,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Daniel",
-        "Jeezy",
-        "Stoic",
-        "punpun",
-        "rubikon155"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "El Glace Frosse",
-        "dota maniac",
-        "professional excuse maker",
-        "\u043a\u0440\u0435\u043a\u0435\u0440",
-        "\u0445\u0443\u0435\u043a"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Windranger",
-        "Invoker",
-        "Ring Master",
-        "Brewmaster",
-        "Clinkz"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Techies",
-        "Slardar",
-        "Dawnbreaker",
-        "Warlock",
-        "Doom"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 2,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 329,
+      "live_map_number": 4,
       "start_time": 1797439800,
       "series_type": 2,
       "known_picks": 0,
@@ -136,7 +136,7 @@
         },
         {
           "position": 4,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
