@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797441158,
-  "generated_at_iso": "2026-12-16T17:12:38.571795+00:00",
+  "generated_at": 1797441774,
+  "generated_at_iso": "2026-12-16T17:22:54.296829+00:00",
   "matches": [
-    {
-      "match_id": 1876572,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "EPL Masters - Season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "Team Synapse",
-      "dire_team": "CyberHero",
-      "radiant_team_id": 139124,
-      "dire_team_id": 139339,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 3562,
-      "live_map_number": 2,
-      "start_time": 1797437700,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139339
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1867097,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1381,
+      "live_seconds": 1997,
       "live_map_number": 1,
       "start_time": 1797439800,
       "series_type": 2,
@@ -160,7 +93,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 88,
+      "live_seconds": 704,
       "live_map_number": 1,
       "start_time": 1797440400,
       "series_type": 1,
@@ -349,7 +282,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 134,
