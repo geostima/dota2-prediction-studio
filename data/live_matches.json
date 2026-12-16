@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797412593,
-  "generated_at_iso": "2026-12-16T09:16:33.468814+00:00",
+  "generated_at": 1797413127,
+  "generated_at_iso": "2026-12-16T09:25:27.933923+00:00",
   "matches": [
     {
       "match_id": 1872326,
@@ -15,9 +15,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 3695,
-      "live_map_number": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1797408600,
       "series_type": 1,
       "known_picks": 0,
@@ -54,8 +54,8 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 129880
         },
         {
           "position": 2,
@@ -174,7 +174,7 @@
         "",
         ""
       ],
-      "match_url": "",
+      "match_url": "https://www.twitch.tv/pro_cast2",
       "games": [
         {
           "position": 1,
@@ -231,7 +231,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/andros_dota",
+      "match_url": "https://kick.com/amirphanthom",
       "games": [
         {
           "position": 1,
