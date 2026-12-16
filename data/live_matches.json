@@ -1,64 +1,7 @@
 {
-  "generated_at": 1797412007,
-  "generated_at_iso": "2026-12-16T09:06:47.401406+00:00",
+  "generated_at": 1797412593,
+  "generated_at_iso": "2026-12-16T09:16:33.468814+00:00",
   "matches": [
-    {
-      "match_id": 1876418,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Greece",
-      "dire_team": "Iran",
-      "radiant_team_id": 135253,
-      "dire_team_id": 139776,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139776/100px_flag_of_iran_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 5374,
-      "live_map_number": 1,
-      "start_time": 1797406500,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/IESF_DOTA2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1872326,
       "source": "pandascore",
@@ -73,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3109,
+      "live_seconds": 3695,
       "live_map_number": 1,
       "start_time": 1797408600,
       "series_type": 1,
@@ -129,7 +72,7 @@
     {
       "match_id": 1876423,
       "source": "pandascore",
-      "status": "live",
+      "status": "upcoming",
       "league_name": "IESF World Championship - 2026",
       "league_id": 4652,
       "radiant_team": "Argentina",
@@ -140,9 +83,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133549/285px_flag_of_south_africa_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3004,
-      "live_map_number": 1,
-      "start_time": 1797408900,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797413400,
       "series_type": 0,
       "known_picks": 0,
       "lineup_available": false,
@@ -174,11 +117,11 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/IESF_DOTA2",
+      "match_url": "https://www.twitch.tv/iesf_dota2",
       "games": [
         {
           "position": 1,
-          "status": "running",
+          "status": "not_started",
           "winner_id": null
         }
       ]
@@ -199,7 +142,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797411600,
+      "start_time": 1797413400,
       "series_type": 0,
       "known_picks": 0,
       "lineup_available": false,
@@ -567,7 +510,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 130,
