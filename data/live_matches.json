@@ -1,7 +1,74 @@
 {
-  "generated_at": 1797450149,
-  "generated_at_iso": "2026-12-16T19:42:29.039078+00:00",
+  "generated_at": 1797450776,
+  "generated_at_iso": "2026-12-16T19:52:58.715948+00:00",
   "matches": [
+    {
+      "match_id": 1876581,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "EPL Masters - Season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "Team Synapse",
+      "dire_team": "Team Lynx",
+      "radiant_team_id": 139124,
+      "dire_team_id": 136531,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 2180,
+      "live_map_number": 2,
+      "start_time": 1797443100,
+      "series_type": 1,
+      "known_picks": 10,
+      "lineup_available": true,
+      "radiant_players": [
+        "Daniel",
+        "Jeezy",
+        "Stoic",
+        "punpun",
+        "rubikon155"
+      ],
+      "dire_players": [
+        "El Glace Frosse",
+        "dota maniac",
+        "professional excuse maker",
+        "\u043a\u0440\u0435\u043a\u0435\u0440",
+        "\u0445\u0443\u0435\u043a"
+      ],
+      "radiant_heroes": [
+        "Windranger",
+        "Invoker",
+        "Ring Master",
+        "Brewmaster",
+        "Clinkz"
+      ],
+      "dire_heroes": [
+        "Techies",
+        "Slardar",
+        "Dawnbreaker",
+        "Warlock",
+        "Doom"
+      ],
+      "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 136531
+        },
+        {
+          "position": 2,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
     {
       "match_id": 1867097,
       "source": "pandascore",
@@ -14,10 +81,10 @@
       "dire_team_id": 135854,
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139757/casin_ok_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
-      "radiant_score": 1,
+      "radiant_score": 2,
       "dire_score": 1,
-      "live_seconds": 2741,
-      "live_map_number": 3,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1797439800,
       "series_type": 2,
       "known_picks": 0,
@@ -64,8 +131,8 @@
         },
         {
           "position": 3,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139757
         },
         {
           "position": 4,
@@ -78,80 +145,13 @@
           "winner_id": null
         }
       ]
-    },
-    {
-      "match_id": 1876581,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "EPL Masters - Season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "Team Synapse",
-      "dire_team": "Team Lynx",
-      "radiant_team_id": 139124,
-      "dire_team_id": 136531,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 1553,
-      "live_map_number": 2,
-      "start_time": 1797443100,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 136531
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
     }
   ],
   "meta": {
     "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 134,
+    "citoapi_calls_this_month": 137,
     "errors": []
   }
 }
