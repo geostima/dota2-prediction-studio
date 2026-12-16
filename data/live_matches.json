@@ -1,64 +1,7 @@
 {
-  "generated_at": 1797401380,
-  "generated_at_iso": "2026-12-16T06:09:40.685154+00:00",
+  "generated_at": 1797402211,
+  "generated_at_iso": "2026-12-16T06:23:31.160116+00:00",
   "matches": [
-    {
-      "match_id": 1876403,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Mongolia",
-      "dire_team": "North Macedonia",
-      "radiant_team_id": 133548,
-      "dire_team_id": 135262,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2308,
-      "live_map_number": 1,
-      "start_time": 1797399000,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876404,
       "source": "pandascore",
@@ -73,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133550/285px_flag_of_egypt_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1750,
+      "live_seconds": 2581,
       "live_map_number": 1,
       "start_time": 1797399600,
       "series_type": 0,
@@ -728,7 +671,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 128,
