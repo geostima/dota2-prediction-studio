@@ -1,84 +1,7 @@
 {
-  "generated_at": 1797455159,
-  "generated_at_iso": "2026-12-16T21:05:59.542544+00:00",
+  "generated_at": 1797455676,
+  "generated_at_iso": "2026-12-16T21:14:36.434592+00:00",
   "matches": [
-    {
-      "match_id": 1867097,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 4 2026",
-      "league_id": 5576,
-      "radiant_team": "CasinOK",
-      "dire_team": "Zero Tenacity",
-      "radiant_team_id": 139757,
-      "dire_team_id": 135854,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139757/casin_ok_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
-      "radiant_score": 2,
-      "dire_score": 1,
-      "live_seconds": 3960,
-      "live_map_number": 4,
-      "start_time": 1797439800,
-      "series_type": 2,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 135854
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 139757
-        },
-        {
-          "position": 3,
-          "status": "finished",
-          "winner_id": 139757
-        },
-        {
-          "position": 4,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 5,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876581,
       "source": "pandascore",
@@ -93,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 905,
+      "live_seconds": 1422,
       "live_map_number": 3,
       "start_time": 1797443100,
       "series_type": 1,
@@ -319,7 +242,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 137,
