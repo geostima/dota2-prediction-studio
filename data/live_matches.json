@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797439959,
-  "generated_at_iso": "2026-12-16T16:52:39.851391+00:00",
+  "generated_at": 1797440706,
+  "generated_at_iso": "2026-12-16T17:05:06.245139+00:00",
   "matches": [
     {
       "match_id": 1876572,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2363,
+      "live_seconds": 3110,
       "live_map_number": 2,
       "start_time": 1797437700,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 182,
+      "live_seconds": 929,
       "live_map_number": 1,
       "start_time": 1797439800,
       "series_type": 2,
