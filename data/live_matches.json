@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797408546,
-  "generated_at_iso": "2026-12-16T08:09:06.624775+00:00",
+  "generated_at": 1797409332,
+  "generated_at_iso": "2026-12-16T08:22:12.515244+00:00",
   "matches": [
     {
       "match_id": 1876418,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139776/100px_flag_of_iran_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1913,
+      "live_seconds": 2699,
       "live_map_number": 1,
       "start_time": 1797406500,
       "series_type": 0,
@@ -62,7 +62,7 @@
     {
       "match_id": 1872326,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "CIS Battle - Season 5 2026",
       "league_id": 5425,
       "radiant_team": "Spirit Academy",
@@ -73,9 +73,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797408000,
+      "live_seconds": 434,
+      "live_map_number": 1,
+      "start_time": 1797408600,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -111,7 +111,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -129,7 +129,7 @@
     {
       "match_id": 1876423,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "IESF World Championship - 2026",
       "league_id": 4652,
       "radiant_team": "Argentina",
@@ -140,9 +140,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133549/285px_flag_of_south_africa_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797409800,
+      "live_seconds": 329,
+      "live_map_number": 1,
+      "start_time": 1797408900,
       "series_type": 0,
       "known_picks": 0,
       "lineup_available": false,
@@ -178,7 +178,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
@@ -288,7 +288,7 @@
         "",
         ""
       ],
-      "match_url": "",
+      "match_url": "https://www.twitch.tv/andros_dota",
       "games": [
         {
           "position": 1,
@@ -567,7 +567,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 130,
