@@ -1,64 +1,7 @@
 {
-  "generated_at": 1797400341,
-  "generated_at_iso": "2026-12-16T05:52:21.978465+00:00",
+  "generated_at": 1797401380,
+  "generated_at_iso": "2026-12-16T06:09:40.685154+00:00",
   "matches": [
-    {
-      "match_id": 1876402,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Indonesia",
-      "dire_team": "Kazakhstan",
-      "radiant_team_id": 126564,
-      "dire_team_id": 2590,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/126564/flag_indonesia.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/2590/9FA256A399B6B1E02D7C9318AC0B11F7585DD8B7.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 1914,
-      "live_map_number": 1,
-      "start_time": 1797398400,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/pro_cast2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876403,
       "source": "pandascore",
@@ -73,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1269,
+      "live_seconds": 2308,
       "live_map_number": 1,
       "start_time": 1797399000,
       "series_type": 0,
@@ -130,7 +73,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133550/285px_flag_of_egypt_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 711,
+      "live_seconds": 1750,
       "live_map_number": 1,
       "start_time": 1797399600,
       "series_type": 0,
@@ -715,10 +658,77 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1867096,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "Esports Pro Circuit - Season 4 2026",
+      "league_id": 5576,
+      "radiant_team": "Zero Tenacity",
+      "dire_team": "Team Synapse",
+      "radiant_team_id": 135854,
+      "dire_team_id": 139124,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797422400,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 128,
