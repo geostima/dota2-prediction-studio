@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797431066,
-  "generated_at_iso": "2026-12-16T14:24:26.353108+00:00",
+  "generated_at": 1797431606,
+  "generated_at_iso": "2026-12-16T14:33:26.094732+00:00",
   "matches": [
     {
       "match_id": 1867096,
@@ -15,9 +15,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 3053,
-      "live_map_number": 2,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1797423300,
       "series_type": 1,
       "known_picks": 0,
@@ -59,8 +59,8 @@
         },
         {
           "position": 2,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139124
         },
         {
           "position": 3,
