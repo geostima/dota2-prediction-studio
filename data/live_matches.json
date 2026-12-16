@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797413643,
-  "generated_at_iso": "2026-12-16T09:34:03.292954+00:00",
+  "generated_at": 1797414154,
+  "generated_at_iso": "2026-12-16T09:42:34.281069+00:00",
   "matches": [
     {
       "match_id": 1872326,
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 85,
+      "live_map_number": 2,
       "start_time": 1797408600,
       "series_type": 1,
       "known_picks": 0,
@@ -59,7 +59,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
