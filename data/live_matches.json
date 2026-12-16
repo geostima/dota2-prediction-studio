@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797443559,
-  "generated_at_iso": "2026-12-16T17:52:39.892808+00:00",
+  "generated_at": 1797444403,
+  "generated_at_iso": "2026-12-16T18:06:43.502098+00:00",
   "matches": [
     {
       "match_id": 1872329,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2489,
+      "live_seconds": 3333,
       "live_map_number": 1,
       "start_time": 1797440400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 631,
+      "live_seconds": 1475,
       "live_map_number": 2,
       "start_time": 1797439800,
       "series_type": 2,
@@ -160,7 +160,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 365,
+      "live_seconds": 1209,
       "live_map_number": 1,
       "start_time": 1797443100,
       "series_type": 1,
@@ -194,7 +194,7 @@
         "",
         ""
       ],
-      "match_url": "",
+      "match_url": "https://kick.com/epldota_en2",
       "games": [
         {
           "position": 1,
