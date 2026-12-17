@@ -1,64 +1,7 @@
 {
-  "generated_at": 1797486747,
-  "generated_at_iso": "2026-12-17T05:52:27.667051+00:00",
+  "generated_at": 1797487810,
+  "generated_at_iso": "2026-12-17T06:10:10.970862+00:00",
   "matches": [
-    {
-      "match_id": 1876410,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Mongolia",
-      "dire_team": "Kazakhstan",
-      "radiant_team_id": 133548,
-      "dire_team_id": 2590,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/2590/9FA256A399B6B1E02D7C9318AC0B11F7585DD8B7.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2106,
-      "live_map_number": 1,
-      "start_time": 1797484200,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.youtube.com/watch?v=8KMmP8AEbG4",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876409,
       "source": "pandascore",
@@ -73,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133550/285px_flag_of_egypt_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1844,
+      "live_seconds": 2907,
       "live_map_number": 1,
       "start_time": 1797484800,
       "series_type": 0,
@@ -661,7 +604,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 140,
