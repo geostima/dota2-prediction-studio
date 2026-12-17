@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797501942,
-  "generated_at_iso": "2026-12-17T10:05:42.209860+00:00",
+  "generated_at": 1797502451,
+  "generated_at_iso": "2026-12-17T10:14:12.007498+00:00",
   "matches": [
     {
       "match_id": 1872330,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2250,
+      "live_seconds": 2759,
       "live_map_number": 2,
       "start_time": 1797495600,
       "series_type": 1,
@@ -72,7 +72,7 @@
     {
       "match_id": 1876589,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "EPL Masters - Season 4 2026",
       "league_id": 5544,
       "radiant_team": "Kalmychata",
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 400,
+      "live_map_number": 1,
       "start_time": 1797501600,
       "series_type": 1,
       "known_picks": 0,
@@ -121,7 +121,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -406,7 +406,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 143,
