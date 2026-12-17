@@ -1,64 +1,7 @@
 {
-  "generated_at": 1797481627,
-  "generated_at_iso": "2026-12-17T04:27:07.140479+00:00",
+  "generated_at": 1797482180,
+  "generated_at_iso": "2026-12-17T04:36:21.002576+00:00",
   "matches": [
-    {
-      "match_id": 1876405,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Indonesia",
-      "dire_team": "North Macedonia",
-      "radiant_team_id": 126564,
-      "dire_team_id": 135262,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/126564/flag_indonesia.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 3437,
-      "live_map_number": 1,
-      "start_time": 1797478200,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/iesf_dota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876410,
       "source": "pandascore",
@@ -708,7 +651,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 140,
