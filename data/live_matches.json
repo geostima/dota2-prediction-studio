@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797491169,
-  "generated_at_iso": "2026-12-17T07:06:09.779013+00:00",
+  "generated_at": 1797491732,
+  "generated_at_iso": "2026-12-17T07:15:34.806249+00:00",
   "matches": [
     {
       "match_id": 1876426,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133549/285px_flag_of_south_africa_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1218,
+      "live_seconds": 1781,
       "live_map_number": 1,
       "start_time": 1797489900,
       "series_type": 0,
@@ -73,7 +73,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1215,
+      "live_seconds": 1778,
       "live_map_number": 1,
       "start_time": 1797489900,
       "series_type": 0,
@@ -108,63 +108,6 @@
         ""
       ],
       "match_url": "https://www.twitch.tv/iesf_dota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1876425,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "New Zealand",
-      "dire_team": "Argentina",
-      "radiant_team_id": 138865,
-      "dire_team_id": 127582,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138865/100px_flag_of_new_zealand_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127582/285px_flag_of_argentina_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 1202,
-      "live_map_number": 1,
-      "start_time": 1797489900,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/ilstarya",
       "games": [
         {
           "position": 1,
@@ -614,10 +557,10 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 140,
+    "citoapi_calls_this_month": 143,
     "errors": []
   }
 }
