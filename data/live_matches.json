@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797510584,
-  "generated_at_iso": "2026-12-17T12:29:44.259854+00:00",
+  "generated_at": 1797511063,
+  "generated_at_iso": "2026-12-17T12:37:43.819861+00:00",
   "matches": [
     {
       "match_id": 1872331,
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 313,
+      "live_map_number": 2,
       "start_time": 1797506100,
       "series_type": 1,
       "known_picks": 0,
@@ -59,7 +59,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
