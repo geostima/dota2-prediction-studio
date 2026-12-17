@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797521067,
-  "generated_at_iso": "2026-12-17T15:24:29.560604+00:00",
+  "generated_at": 1797521610,
+  "generated_at_iso": "2026-12-17T15:33:30.072851+00:00",
   "matches": [
-    {
-      "match_id": 1872332,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "7Hope eSports",
-      "dire_team": "Spirit Academy",
-      "radiant_team_id": 139755,
-      "dire_team_id": 137540,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2263,
-      "live_map_number": 1,
-      "start_time": 1797518700,
-      "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
-      "radiant_players": [
-        "Agent of Nozdormu",
-        "Clackson",
-        "Owner",
-        "Xenon",
-        "ydax"
-      ],
-      "dire_players": [
-        "Aidar",
-        "I S SF 46",
-        "at&t",
-        "inori",
-        "\u4eba\u9593\u306f\u30af\u30ba\u3060\u3002"
-      ],
-      "radiant_heroes": [
-        "Bounty Hunter",
-        "Doom",
-        "Void Spirit",
-        "Slark",
-        "Witch Doctor"
-      ],
-      "dire_heroes": [
-        "Grimstroke",
-        "Kez",
-        "Brewmaster",
-        "Disruptor",
-        "Tiny"
-      ],
-      "match_url": "https://www.twitch.tv/cisdota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876574,
       "source": "pandascore",
@@ -83,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 512,
+      "live_map_number": 3,
       "start_time": 1797512400,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Till The End",
-        "bullet",
-        "destroyed",
-        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
-        "\u0e47"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "bb3px",
-        "lose myself in slaughter",
-        "strong",
-        "zombie",
-        "\u041c\u0435\u0447\u0442\u0430."
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Disruptor",
-        "Tiny",
-        "Brewmaster",
-        "Windranger",
-        "Storm Spirit"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Kunkka",
-        "Hoodwink",
-        "Void Spirit",
-        "Earthshaker",
-        "Witch Doctor"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -128,6 +61,73 @@
           "position": 2,
           "status": "finished",
           "winner_id": 135854
+        },
+        {
+          "position": 3,
+          "status": "running",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872332,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "7Hope eSports",
+      "dire_team": "Spirit Academy",
+      "radiant_team_id": 139755,
+      "dire_team_id": 137540,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797518700,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/cisdota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 137540
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
         },
         {
           "position": 3,
