@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797520475,
-  "generated_at_iso": "2026-12-17T15:14:35.435332+00:00",
+  "generated_at": 1797521067,
+  "generated_at_iso": "2026-12-17T15:24:29.560604+00:00",
   "matches": [
     {
       "match_id": 1872332,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1671,
+      "live_seconds": 2263,
       "live_map_number": 1,
       "start_time": 1797518700,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Agent of Nozdormu",
+        "Clackson",
+        "Owner",
+        "Xenon",
+        "ydax"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Aidar",
+        "I S SF 46",
+        "at&t",
+        "inori",
+        "\u4eba\u9593\u306f\u30af\u30ba\u3060\u3002"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Bounty Hunter",
+        "Doom",
+        "Void Spirit",
+        "Slark",
+        "Witch Doctor"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Grimstroke",
+        "Kez",
+        "Brewmaster",
+        "Disruptor",
+        "Tiny"
       ],
       "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
@@ -87,35 +87,35 @@
       "live_map_number": 0,
       "start_time": 1797512400,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Till The End",
+        "bullet",
+        "destroyed",
+        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+        "\u0e47"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "bb3px",
+        "lose myself in slaughter",
+        "strong",
+        "zombie",
+        "\u041c\u0435\u0447\u0442\u0430."
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Disruptor",
+        "Tiny",
+        "Brewmaster",
+        "Windranger",
+        "Storm Spirit"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Kunkka",
+        "Hoodwink",
+        "Void Spirit",
+        "Earthshaker",
+        "Witch Doctor"
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -342,7 +342,7 @@
     "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 146,
+    "citoapi_calls_this_month": 149,
     "errors": []
   }
 }
