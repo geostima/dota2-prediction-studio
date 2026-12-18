@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797617228,
-  "generated_at_iso": "2026-12-18T18:07:08.285332+00:00",
+  "generated_at": 1797617881,
+  "generated_at_iso": "2026-12-18T18:18:01.159227+00:00",
   "matches": [
     {
       "match_id": 1876577,
@@ -85,7 +85,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797616800,
+      "start_time": 1797618000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
