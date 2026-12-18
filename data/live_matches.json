@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797583435,
-  "generated_at_iso": "2026-12-18T08:43:55.478037+00:00",
+  "generated_at": 1797583951,
+  "generated_at_iso": "2026-12-18T08:52:31.289394+00:00",
   "matches": [
     {
       "match_id": 1872334,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2064,
+      "live_seconds": 2580,
       "live_map_number": 1,
       "start_time": 1797580800,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1570,
+      "live_seconds": 2086,
       "live_map_number": 2,
       "start_time": 1797578100,
       "series_type": 1,
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127582/285px_flag_of_argentina_4_by_3.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 180,
+      "live_map_number": 2,
       "start_time": 1797579600,
       "series_type": 1,
       "known_picks": 0,
@@ -193,7 +193,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
