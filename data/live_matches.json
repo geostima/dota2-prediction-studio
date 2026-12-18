@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797608544,
-  "generated_at_iso": "2026-12-18T15:42:26.033762+00:00",
+  "generated_at": 1797609154,
+  "generated_at_iso": "2026-12-18T15:52:34.093682+00:00",
   "matches": [
     {
       "match_id": 1872336,
@@ -16,39 +16,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1651,
+      "live_seconds": 2261,
       "live_map_number": 2,
       "start_time": 1797602400,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Greenfield expert",
-        "lose only",
-        "rin",
-        "xq",
-        "\u707d\u798d~"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Till The End",
-        "bullet",
-        "destroyed",
-        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
-        "\u0e47"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Invoker",
-        "Sand King",
-        "Kez",
-        "Rubick",
-        "Witch Doctor"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Grimstroke",
-        "Tiny",
-        "Largo",
-        "Windranger",
-        "Queen of Pain"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 465,
+      "live_map_number": 3,
       "start_time": 1797598800,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "$3732",
-        "can die cant break",
-        "self sabotage",
-        "senim",
-        "wwwwwwwww"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "123",
-        "erase all the pain till its gone",
-        "gladiator",
-        "\u0432\u0435\u0442\u0435\u0440 \u0430\u043c\u043d\u0435\u0437\u0438\u0438",
-        "\u0443\u0431\u0435\u0439 \u043c\u0435\u043d\u044f"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Ring Master",
-        "Timbersaw",
-        "Windranger",
-        "Earthshaker",
-        "Clinkz"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Dragon Knight",
-        "Dazzle",
-        "Ursa",
-        "Rubick",
-        "Beastmaster"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -131,7 +131,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
