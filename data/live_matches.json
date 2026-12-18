@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797563831,
-  "generated_at_iso": "2026-12-18T03:17:11.588719+00:00",
+  "generated_at": 1797564382,
+  "generated_at_iso": "2026-12-18T03:26:22.178559+00:00",
   "matches": [
     {
       "match_id": 1876411,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133550/285px_flag_of_egypt_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 750,
+      "live_seconds": 1301,
       "live_map_number": 1,
       "start_time": 1797562800,
       "series_type": 0,
@@ -73,7 +73,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135312/67px_flag_of_venezuela_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 737,
+      "live_seconds": 1288,
       "live_map_number": 1,
       "start_time": 1797562800,
       "series_type": 0,
@@ -130,7 +130,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 173,
+      "live_seconds": 724,
       "live_map_number": 1,
       "start_time": 1797563400,
       "series_type": 0,
