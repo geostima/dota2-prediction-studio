@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797627160,
-  "generated_at_iso": "2026-12-18T20:52:40.856603+00:00",
+  "generated_at": 1797627902,
+  "generated_at_iso": "2026-12-18T21:05:02.103294+00:00",
   "matches": [
     {
       "match_id": 1882248,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 3511,
+      "live_seconds": 4253,
       "live_map_number": 2,
       "start_time": 1797618000,
       "series_type": 1,
@@ -60,6 +60,73 @@
         {
           "position": 2,
           "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1876578,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "EPL Masters - Season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "Team Lynx",
+      "dire_team": "Zero Tenacity",
+      "radiant_team_id": 136531,
+      "dire_team_id": 135854,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 149,
+      "live_map_number": 1,
+      "start_time": 1797627600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
           "winner_id": null
         },
         {
@@ -137,22 +204,22 @@
       ]
     },
     {
-      "match_id": 1876578,
+      "match_id": 1876438,
       "source": "pandascore",
       "status": "upcoming",
-      "league_name": "EPL Masters - Season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "Team Lynx",
-      "dire_team": "Zero Tenacity",
-      "radiant_team_id": 136531,
-      "dire_team_id": 135854,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+      "league_name": "IESF World Championship - 2026",
+      "league_id": 4652,
+      "radiant_team": "Mongolia",
+      "dire_team": "Belarus",
+      "radiant_team_id": 133548,
+      "dire_team_id": 135260,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797627600,
+      "start_time": 1797649200,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -184,7 +251,74 @@
         "",
         ""
       ],
-      "match_url": "https://kick.com/epldota_en2",
+      "match_url": "https://www.twitch.tv/IESF_DOTA2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1876437,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "IESF World Championship - 2026",
+      "league_id": 4652,
+      "radiant_team": "Indonesia",
+      "dire_team": "North Macedonia",
+      "radiant_team_id": 126564,
+      "dire_team_id": 135262,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/126564/flag_indonesia.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797649200,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/IESF_DOTA2",
       "games": [
         {
           "position": 1,
@@ -205,7 +339,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 163,
