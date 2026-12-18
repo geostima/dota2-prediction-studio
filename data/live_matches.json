@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797558752,
-  "generated_at_iso": "2026-12-18T01:52:32.289030+00:00",
+  "generated_at": 1797559668,
+  "generated_at_iso": "2026-12-18T02:07:48.800400+00:00",
   "matches": [
     {
       "match_id": 1876413,
@@ -460,6 +460,73 @@
         ""
       ],
       "match_url": "https://www.twitch.tv/IESF_DOTA2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872334,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "4Pirates",
+      "dire_team": "Legends Gaming",
+      "radiant_team_id": 135855,
+      "dire_team_id": 139664,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797580800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
         {
           "position": 1,
