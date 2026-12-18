@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797564941,
-  "generated_at_iso": "2026-12-18T03:35:41.062762+00:00",
+  "generated_at": 1797565386,
+  "generated_at_iso": "2026-12-18T03:43:06.496589+00:00",
   "matches": [
     {
       "match_id": 1876411,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133550/285px_flag_of_egypt_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1860,
+      "live_seconds": 2305,
       "live_map_number": 1,
       "start_time": 1797562800,
       "series_type": 0,
@@ -60,63 +60,6 @@
       ]
     },
     {
-      "match_id": 1876412,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Mongolia",
-      "dire_team": "Venezuela",
-      "radiant_team_id": 133548,
-      "dire_team_id": 135312,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135312/67px_flag_of_venezuela_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 1847,
-      "live_map_number": 1,
-      "start_time": 1797562800,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/fuzodota",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
-    {
       "match_id": 1876413,
       "source": "pandascore",
       "status": "live",
@@ -130,7 +73,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1283,
+      "live_seconds": 1728,
       "live_map_number": 1,
       "start_time": 1797563400,
       "series_type": 0,
@@ -681,7 +624,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 154,
