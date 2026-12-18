@@ -1,64 +1,7 @@
 {
-  "generated_at": 1797575046,
-  "generated_at_iso": "2026-12-18T06:24:06.120027+00:00",
+  "generated_at": 1797575959,
+  "generated_at_iso": "2026-12-18T06:39:20.040778+00:00",
   "matches": [
-    {
-      "match_id": 1876432,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "New Zealand",
-      "dire_team": "Belarus",
-      "radiant_team_id": 138865,
-      "dire_team_id": 135260,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138865/100px_flag_of_new_zealand_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2172,
-      "live_map_number": 1,
-      "start_time": 1797572700,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/iesf_dota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876434,
       "source": "pandascore",
@@ -133,13 +76,13 @@
       "league_name": "IESF World Championship - 2026",
       "league_id": 4652,
       "radiant_team": "Indonesia",
-      "dire_team": "TBD",
+      "dire_team": "Argentina",
       "radiant_team_id": 126564,
-      "dire_team_id": null,
+      "dire_team_id": 127582,
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/126564/flag_indonesia.png",
-      "dire_logo_url": "",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127582/285px_flag_of_argentina_4_by_3.png",
       "radiant_score": 0,
-      "dire_score": null,
+      "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
       "start_time": 1797577200,
@@ -401,13 +344,13 @@
       "league_name": "IESF World Championship - 2026",
       "league_id": 4652,
       "radiant_team": "Mongolia",
-      "dire_team": "TBD",
+      "dire_team": "Greece",
       "radiant_team_id": 133548,
-      "dire_team_id": null,
+      "dire_team_id": 135253,
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
-      "dire_logo_url": "",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
       "radiant_score": 0,
-      "dire_score": null,
+      "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
       "start_time": 1797588000,
@@ -530,7 +473,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 154,
