@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797584768,
-  "generated_at_iso": "2026-12-18T09:06:08.456034+00:00",
+  "generated_at": 1797585342,
+  "generated_at_iso": "2026-12-18T09:15:42.128665+00:00",
   "matches": [
-    {
-      "match_id": 1876434,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Iran",
-      "dire_team": "North Macedonia",
-      "radiant_team_id": 139776,
-      "dire_team_id": 135262,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139776/100px_flag_of_iran_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2903,
-      "live_map_number": 2,
-      "start_time": 1797578100,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/pro_cast2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 135262
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876433,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127582/285px_flag_of_argentina_4_by_3.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 997,
+      "live_seconds": 1571,
       "live_map_number": 2,
       "start_time": 1797579600,
       "series_type": 1,
@@ -150,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 479,
+      "live_map_number": 2,
       "start_time": 1797580800,
       "series_type": 1,
       "known_picks": 0,
@@ -193,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -607,7 +540,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 156,
