@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797603362,
-  "generated_at_iso": "2026-12-18T14:16:02.789821+00:00",
+  "generated_at": 1797603852,
+  "generated_at_iso": "2026-12-18T14:24:12.783563+00:00",
   "matches": [
     {
       "match_id": 1872336,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 471,
+      "live_seconds": 961,
       "live_map_number": 1,
       "start_time": 1797602400,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 416,
+      "live_map_number": 2,
       "start_time": 1797598800,
       "series_type": 1,
       "known_picks": 0,
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
