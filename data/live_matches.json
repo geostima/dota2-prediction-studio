@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797573159,
-  "generated_at_iso": "2026-12-18T05:52:39.383602+00:00",
+  "generated_at": 1797574172,
+  "generated_at_iso": "2026-12-18T06:09:32.640201+00:00",
   "matches": [
     {
       "match_id": 1876431,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127582/285px_flag_of_argentina_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1248,
+      "live_seconds": 2261,
       "live_map_number": 1,
       "start_time": 1797571800,
       "series_type": 0,
@@ -73,7 +73,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133549/285px_flag_of_south_africa_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1009,
+      "live_seconds": 2022,
       "live_map_number": 1,
       "start_time": 1797571800,
       "series_type": 0,
@@ -130,7 +130,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 285,
+      "live_seconds": 1298,
       "live_map_number": 1,
       "start_time": 1797572700,
       "series_type": 0,
