@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797572021,
-  "generated_at_iso": "2026-12-18T05:33:41.722829+00:00",
+  "generated_at": 1797572560,
+  "generated_at_iso": "2026-12-18T05:42:40.491733+00:00",
   "matches": [
     {
       "match_id": 1876431,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127582/285px_flag_of_argentina_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 110,
+      "live_seconds": 649,
       "live_map_number": 1,
       "start_time": 1797571800,
       "series_type": 0,
@@ -51,6 +51,63 @@
         ""
       ],
       "match_url": "https://www.twitch.tv/charilive",
+      "games": [
+        {
+          "position": 1,
+          "status": "running",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1876430,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "IESF World Championship - 2026",
+      "league_id": 4652,
+      "radiant_team": "Greece",
+      "dire_team": "South Africa",
+      "radiant_team_id": 135253,
+      "dire_team_id": 133549,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133549/285px_flag_of_south_africa_4_by_3.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 410,
+      "live_map_number": 1,
+      "start_time": 1797571800,
+      "series_type": 0,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "",
       "games": [
         {
           "position": 1,
@@ -108,63 +165,6 @@
         ""
       ],
       "match_url": "https://www.twitch.tv/iesf_dota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1876430,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Greece",
-      "dire_team": "South Africa",
-      "radiant_team_id": 135253,
-      "dire_team_id": 133549,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133549/285px_flag_of_south_africa_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797571800,
-      "series_type": 0,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "",
       "games": [
         {
           "position": 1,
@@ -288,7 +288,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/IESF_DOTA2",
+      "match_url": "",
       "games": [
         {
           "position": 1,
@@ -644,7 +644,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 154,
