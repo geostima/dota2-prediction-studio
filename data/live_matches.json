@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797585342,
-  "generated_at_iso": "2026-12-18T09:15:42.128665+00:00",
+  "generated_at": 1797585865,
+  "generated_at_iso": "2026-12-18T09:24:25.506432+00:00",
   "matches": [
     {
       "match_id": 1876433,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/127582/285px_flag_of_argentina_4_by_3.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1571,
+      "live_seconds": 2094,
       "live_map_number": 2,
       "start_time": 1797579600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 479,
+      "live_seconds": 1002,
       "live_map_number": 2,
       "start_time": 1797580800,
       "series_type": 1,
