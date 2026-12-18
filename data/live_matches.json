@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797582435,
-  "generated_at_iso": "2026-12-18T08:27:15.324617+00:00",
+  "generated_at": 1797583008,
+  "generated_at_iso": "2026-12-18T08:36:48.411687+00:00",
   "matches": [
     {
       "match_id": 1872334,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1064,
+      "live_seconds": 1637,
       "live_map_number": 1,
       "start_time": 1797580800,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 570,
+      "live_seconds": 1143,
       "live_map_number": 2,
       "start_time": 1797578100,
       "series_type": 1,
