@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797567417,
-  "generated_at_iso": "2026-12-18T04:16:57.176371+00:00",
+  "generated_at": 1797567968,
+  "generated_at_iso": "2026-12-18T04:26:08.739459+00:00",
   "matches": [
     {
       "match_id": 1876432,
@@ -18,7 +18,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797568200,
+      "start_time": 1797571800,
       "series_type": 0,
       "known_picks": 0,
       "lineup_available": false,
@@ -50,7 +50,7 @@
         "",
         ""
       ],
-      "match_url": "",
+      "match_url": "https://www.twitch.tv/iesf_dota2",
       "games": [
         {
           "position": 1,
@@ -75,7 +75,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797568200,
+      "start_time": 1797571800,
       "series_type": 0,
       "known_picks": 0,
       "lineup_available": false,
@@ -132,7 +132,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797568200,
+      "start_time": 1797571800,
       "series_type": 0,
       "known_picks": 0,
       "lineup_available": false,
