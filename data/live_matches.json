@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797636793,
-  "generated_at_iso": "2026-12-18T23:33:13.859612+00:00",
+  "generated_at": 1797637359,
+  "generated_at_iso": "2026-12-18T23:42:40.835339+00:00",
   "matches": [
     {
       "match_id": 1882250,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2606,
+      "live_seconds": 3172,
       "live_map_number": 1,
       "start_time": 1797633900,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 414,
+      "live_seconds": 980,
       "live_map_number": 3,
       "start_time": 1797627600,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "El Glace Frosse",
+        "dota maniac",
+        "professional excuse maker",
+        "\u043a\u0440\u0435\u043a\u0435\u0440",
+        "\u0445\u0443\u0435\u043a"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Till The End",
+        "bullet",
+        "destroyed",
+        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+        "\u0e47"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Windranger",
+        "Slardar",
+        "Lycan",
+        "Witch Doctor",
+        "Lone Druid"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Oracle",
+        "Dragon Knight",
+        "Brewmaster",
+        "Ring Master",
+        "Queen of Pain"
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -409,7 +409,7 @@
     "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 163,
+    "citoapi_calls_this_month": 166,
     "errors": []
   }
 }
