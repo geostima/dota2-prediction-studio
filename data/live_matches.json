@@ -1,24 +1,24 @@
 {
-  "generated_at": 1797587553,
-  "generated_at_iso": "2026-12-18T09:52:33.324164+00:00",
+  "generated_at": 1797588342,
+  "generated_at_iso": "2026-12-18T10:05:42.853055+00:00",
   "matches": [
     {
-      "match_id": 1872334,
+      "match_id": 1876436,
       "source": "pandascore",
       "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "4Pirates",
-      "dire_team": "Legends Gaming",
-      "radiant_team_id": 135855,
-      "dire_team_id": 139664,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+      "league_name": "IESF World Championship - 2026",
+      "league_id": 4652,
+      "radiant_team": "Belarus",
+      "dire_team": "Kazakhstan",
+      "radiant_team_id": 135260,
+      "dire_team_id": 2590,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/2590/9FA256A399B6B1E02D7C9318AC0B11F7585DD8B7.png",
       "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2690,
-      "live_map_number": 2,
-      "start_time": 1797580800,
+      "dire_score": 0,
+      "live_seconds": 42,
+      "live_map_number": 1,
+      "start_time": 1797588000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -50,16 +50,83 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/cisdota2",
+      "match_url": "https://www.twitch.tv/bolt_ru",
       "games": [
         {
           "position": 1,
-          "status": "finished",
-          "winner_id": 139664
+          "status": "running",
+          "winner_id": null
         },
         {
           "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1876435,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "IESF World Championship - 2026",
+      "league_id": 4652,
+      "radiant_team": "Mongolia",
+      "dire_team": "Greece",
+      "radiant_team_id": 133548,
+      "dire_team_id": 135253,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 34,
+      "live_map_number": 1,
+      "start_time": 1797588000,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/knifedota",
+      "games": [
+        {
+          "position": 1,
           "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
           "winner_id": null
         },
         {
@@ -118,140 +185,6 @@
         ""
       ],
       "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1876436,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Belarus",
-      "dire_team": "Kazakhstan",
-      "radiant_team_id": 135260,
-      "dire_team_id": 2590,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/2590/9FA256A399B6B1E02D7C9318AC0B11F7585DD8B7.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797588000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/bolt_ru",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1876435,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Mongolia",
-      "dire_team": "Greece",
-      "radiant_team_id": 133548,
-      "dire_team_id": 135253,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797588000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/IESF_DOTA2",
       "games": [
         {
           "position": 1,
@@ -470,10 +403,77 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1876577,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "EPL Masters - Season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "CyberHero",
+      "dire_team": "HULIGANI",
+      "radiant_team_id": 139339,
+      "dire_team_id": 138842,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797609600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 156,
