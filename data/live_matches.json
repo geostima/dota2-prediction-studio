@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797593593,
-  "generated_at_iso": "2026-12-18T11:33:14.695031+00:00",
+  "generated_at": 1797594152,
+  "generated_at_iso": "2026-12-18T11:42:32.425349+00:00",
   "matches": [
     {
       "match_id": 1872335,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1433,
+      "live_seconds": 1992,
       "live_map_number": 1,
       "start_time": 1797591600,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1248,
+      "live_seconds": 1807,
       "live_map_number": 2,
       "start_time": 1797588000,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "11",
-        "matar",
-        "remember to pullout",
-        "seyuh",
-        "\u20e4\u20df\u20dd\u20e4\u20df\u20dd\u20e4\u20df\u20dd\u20e4"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "BRAIN,BREATH",
-        "Greek Freak",
-        "Iso",
-        "baka",
-        "\u8c26\u865a"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Magnus",
-        "Windranger",
-        "Witch Doctor",
-        "Tiny",
-        "Kez"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Doom",
-        "Ursa",
-        "Void Spirit",
-        "Dazzle",
-        "Grimstroke"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://kick.com/knifedota",
       "games": [
@@ -150,39 +150,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/2590/9FA256A399B6B1E02D7C9318AC0B11F7585DD8B7.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1246,
+      "live_seconds": 1805,
       "live_map_number": 2,
       "start_time": 1797588000,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Braaa",
-        "Serenityy",
-        "Time To Say Goodbye",
-        "ambreaker",
-        "nonchalant"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "Fearless",
-        "Killua",
-        "NaTopeRak1",
-        "nafs",
-        "so(on)"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Gyrocopter",
-        "Kunkka",
-        "Kez",
-        "Alchemist",
-        "Witch Doctor"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Doom",
-        "Ring Master",
-        "Chen",
-        "Invoker",
-        "Void Spirit"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/bolt_ru",
       "games": [
