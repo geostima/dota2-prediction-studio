@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797592424,
-  "generated_at_iso": "2026-12-18T11:13:44.356113+00:00",
+  "generated_at": 1797593008,
+  "generated_at_iso": "2026-12-18T11:23:28.636017+00:00",
   "matches": [
     {
       "match_id": 1872335,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 264,
+      "live_seconds": 848,
       "live_map_number": 1,
       "start_time": 1797591600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 79,
+      "live_seconds": 663,
       "live_map_number": 2,
       "start_time": 1797588000,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/2590/9FA256A399B6B1E02D7C9318AC0B11F7585DD8B7.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 77,
+      "live_seconds": 661,
       "live_map_number": 2,
       "start_time": 1797588000,
       "series_type": 1,
