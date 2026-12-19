@@ -1,24 +1,24 @@
 {
-  "generated_at": 1797656713,
-  "generated_at_iso": "2026-12-19T05:05:13.146543+00:00",
+  "generated_at": 1797657225,
+  "generated_at_iso": "2026-12-19T05:13:45.855992+00:00",
   "matches": [
     {
-      "match_id": 1876437,
+      "match_id": 1872181,
       "source": "pandascore",
       "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Indonesia",
-      "dire_team": "North Macedonia",
-      "radiant_team_id": 126564,
-      "dire_team_id": 135262,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/126564/flag_indonesia.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
-      "radiant_score": 1,
+      "league_name": "ESL Challenger China - Season 4 2026",
+      "league_id": 5477,
+      "radiant_team": "Yakult Brothers",
+      "dire_team": "Novus Gaming",
+      "radiant_team_id": 135697,
+      "dire_team_id": 139152,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135697/yakult_brothers_lightmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3059,
-      "live_map_number": 2,
-      "start_time": 1797650100,
+      "live_seconds": 265,
+      "live_map_number": 1,
+      "start_time": 1797656400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -50,16 +50,16 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/IESF_DOTA2",
+      "match_url": "https://www.twitch.tv/kdacast2",
       "games": [
         {
           "position": 1,
-          "status": "finished",
-          "winner_id": 126564
+          "status": "running",
+          "winner_id": null
         },
         {
           "position": 2,
-          "status": "running",
+          "status": "not_started",
           "winner_id": null
         },
         {
@@ -137,73 +137,6 @@
       ]
     },
     {
-      "match_id": 1872181,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "ESL Challenger China - Season 4 2026",
-      "league_id": 5477,
-      "radiant_team": "Yakult Brothers",
-      "dire_team": "Novus Gaming",
-      "radiant_team_id": 135697,
-      "dire_team_id": 139152,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135697/yakult_brothers_lightmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797656400,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
       "match_id": 1872180,
       "source": "pandascore",
       "status": "upcoming",
@@ -219,7 +152,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797656400,
+      "start_time": 1797657000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -276,17 +209,17 @@
       "status": "upcoming",
       "league_name": "IESF World Championship - 2026",
       "league_id": 4652,
-      "radiant_team": "TBD",
+      "radiant_team": "North Macedonia",
       "dire_team": "TBD",
-      "radiant_team_id": null,
+      "radiant_team_id": 135262,
       "dire_team_id": null,
-      "radiant_logo_url": "",
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
       "dire_logo_url": "",
-      "radiant_score": null,
+      "radiant_score": 0,
       "dire_score": null,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797660000,
+      "start_time": 1797661800,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
