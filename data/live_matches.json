@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797680568,
-  "generated_at_iso": "2026-12-19T11:42:48.374663+00:00",
+  "generated_at": 1797681174,
+  "generated_at_iso": "2026-12-19T11:52:55.938984+00:00",
   "matches": [
     {
       "match_id": 1872187,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2374,
+      "live_seconds": 2981,
       "live_map_number": 1,
       "start_time": 1797678000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1577,
+      "live_seconds": 2184,
       "live_map_number": 1,
       "start_time": 1797678900,
       "series_type": 1,
@@ -150,39 +150,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1524,
+      "live_seconds": 2130,
       "live_map_number": 2,
       "start_time": 1797674400,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Greenfield expert",
+        "lose only",
+        "rin",
+        "xq",
+        "\u707d\u798d~"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "No!ob\u2122",
+        "echoes of the unseen",
+        "gh",
+        "k",
+        "\u0447\u0443\u043f\u0438\u043a"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Storm Spirit",
+        "Sand King",
+        "Lycan",
+        "Dark Willow",
+        "Dazzle"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Earthshaker",
+        "Sven",
+        "Ancient Apparition",
+        "Windranger",
+        "Dragon Knight"
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -677,7 +677,7 @@
     "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 171,
+    "citoapi_calls_this_month": 174,
     "errors": []
   }
 }
