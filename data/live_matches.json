@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797704652,
-  "generated_at_iso": "2026-12-19T18:24:12.083968+00:00",
+  "generated_at": 1797705181,
+  "generated_at_iso": "2026-12-19T18:33:01.730414+00:00",
   "matches": [
     {
       "match_id": 1882251,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 2599,
+      "live_seconds": 3128,
       "live_map_number": 3,
       "start_time": 1797693600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2323,
+      "live_seconds": 2852,
       "live_map_number": 2,
       "start_time": 1797696000,
       "series_type": 1,
@@ -150,8 +150,8 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 69,
+      "live_map_number": 2,
       "start_time": 1797700500,
       "series_type": 1,
       "known_picks": 0,
@@ -193,7 +193,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
