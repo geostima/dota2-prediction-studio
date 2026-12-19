@@ -1,141 +1,7 @@
 {
-  "generated_at": 1797659551,
-  "generated_at_iso": "2026-12-19T05:52:31.686101+00:00",
+  "generated_at": 1797660534,
+  "generated_at_iso": "2026-12-19T06:08:54.722077+00:00",
   "matches": [
-    {
-      "match_id": 1872181,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "ESL Challenger China - Season 4 2026",
-      "league_id": 5477,
-      "radiant_team": "Yakult Brothers",
-      "dire_team": "Novus Gaming",
-      "radiant_team_id": 135697,
-      "dire_team_id": 139152,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135697/yakult_brothers_lightmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2591,
-      "live_map_number": 1,
-      "start_time": 1797656400,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/kdacast2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1872180,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "ESL Challenger China - Season 4 2026",
-      "league_id": 5477,
-      "radiant_team": "Xtreme Gaming",
-      "dire_team": "Yakult Brothers.QuestionMark",
-      "radiant_team_id": 128329,
-      "dire_team_id": 139694,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2157,
-      "live_map_number": 1,
-      "start_time": 1797657000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/bkop",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876438,
       "source": "pandascore",
@@ -150,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1965,
+      "live_seconds": 2948,
       "live_map_number": 3,
       "start_time": 1797649200,
       "series_type": 1,
@@ -204,6 +70,140 @@
       ]
     },
     {
+      "match_id": 1872181,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "ESL Challenger China - Season 4 2026",
+      "league_id": 5477,
+      "radiant_team": "Yakult Brothers",
+      "dire_team": "Novus Gaming",
+      "radiant_team_id": 135697,
+      "dire_team_id": 139152,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135697/yakult_brothers_lightmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797656400,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/kdacast2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 139152
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872180,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "ESL Challenger China - Season 4 2026",
+      "league_id": 5477,
+      "radiant_team": "Xtreme Gaming",
+      "dire_team": "Yakult Brothers.QuestionMark",
+      "radiant_team_id": 128329,
+      "dire_team_id": 139694,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797657000,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/bkop",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 128329
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
       "match_id": 1876439,
       "source": "pandascore",
       "status": "upcoming",
@@ -219,7 +219,7 @@
       "dire_score": null,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797661800,
+      "start_time": 1797663600,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -721,6 +721,73 @@
         ""
       ],
       "match_url": "https://www.douyu.com/30",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1882249,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "1win Streamers League - #4 2026",
+      "league_id": 5570,
+      "radiant_team": "Stray Team",
+      "dire_team": "Lizok_ssk Team",
+      "radiant_team_id": 136962,
+      "dire_team_id": 139794,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797681600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/1win_dota_ru",
       "games": [
         {
           "position": 1,
