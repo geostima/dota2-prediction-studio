@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797711845,
-  "generated_at_iso": "2026-12-19T20:24:05.600173+00:00",
+  "generated_at": 1797712393,
+  "generated_at_iso": "2026-12-19T20:33:13.592159+00:00",
   "matches": [
     {
       "match_id": 1882256,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2229,
+      "live_seconds": 2777,
       "live_map_number": 2,
       "start_time": 1797705900,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 441,
+      "live_map_number": 2,
       "start_time": 1797706800,
       "series_type": 1,
       "known_picks": 0,
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
