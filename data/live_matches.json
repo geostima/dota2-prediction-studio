@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797637960,
-  "generated_at_iso": "2026-12-18T23:52:40.517183+00:00",
+  "generated_at": 1797639287,
+  "generated_at_iso": "2026-12-19T00:14:47.553321+00:00",
   "matches": [
     {
       "match_id": 1882250,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3773,
+      "live_seconds": 5100,
       "live_map_number": 1,
       "start_time": 1797633900,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1581,
+      "live_seconds": 2908,
       "live_map_number": 3,
       "start_time": 1797627600,
       "series_type": 1,
@@ -386,6 +386,73 @@
         ""
       ],
       "match_url": "https://www.douyu.com/30",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1876439,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "IESF World Championship - 2026",
+      "league_id": 4652,
+      "radiant_team": "TBD",
+      "dire_team": "TBD",
+      "radiant_team_id": null,
+      "dire_team_id": null,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": null,
+      "dire_score": null,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797660000,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/IESF_DOTA2",
       "games": [
         {
           "position": 1,
