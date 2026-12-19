@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797710727,
-  "generated_at_iso": "2026-12-19T20:05:28.084565+00:00",
+  "generated_at": 1797711192,
+  "generated_at_iso": "2026-12-19T20:13:12.951500+00:00",
   "matches": [
     {
       "match_id": 1876580,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3636,
+      "live_seconds": 4100,
       "live_map_number": 1,
       "start_time": 1797706800,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1111,
+      "live_seconds": 1576,
       "live_map_number": 2,
       "start_time": 1797705900,
       "series_type": 1,
@@ -141,7 +141,7 @@
     "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 177,
+    "citoapi_calls_this_month": 179,
     "errors": []
   }
 }
