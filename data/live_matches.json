@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797658419,
-  "generated_at_iso": "2026-12-19T05:33:39.752051+00:00",
+  "generated_at": 1797658964,
+  "generated_at_iso": "2026-12-19T05:42:44.248025+00:00",
   "matches": [
     {
       "match_id": 1872181,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1459,
+      "live_seconds": 2004,
       "live_map_number": 1,
       "start_time": 1797656400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1025,
+      "live_seconds": 1570,
       "live_map_number": 1,
       "start_time": 1797657000,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 833,
+      "live_seconds": 1378,
       "live_map_number": 3,
       "start_time": 1797649200,
       "series_type": 1,
