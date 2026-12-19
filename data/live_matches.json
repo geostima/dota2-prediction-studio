@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797669191,
-  "generated_at_iso": "2026-12-19T08:33:11.192875+00:00",
+  "generated_at": 1797669744,
+  "generated_at_iso": "2026-12-19T08:42:24.203994+00:00",
   "matches": [
     {
       "match_id": 1872183,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2021,
+      "live_seconds": 2574,
       "live_map_number": 1,
       "start_time": 1797667200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 930,
+      "live_seconds": 1483,
       "live_map_number": 1,
       "start_time": 1797667800,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137428/219px_cloud_rising_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 773,
+      "live_seconds": 1326,
       "live_map_number": 1,
       "start_time": 1797668400,
       "series_type": 1,
