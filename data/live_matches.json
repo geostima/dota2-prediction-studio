@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797651764,
-  "generated_at_iso": "2026-12-19T03:42:45.183070+00:00",
+  "generated_at": 1797652359,
+  "generated_at_iso": "2026-12-19T03:52:39.269883+00:00",
   "matches": [
-    {
-      "match_id": 1876438,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "IESF World Championship - 2026",
-      "league_id": 4652,
-      "radiant_team": "Mongolia",
-      "dire_team": "Belarus",
-      "radiant_team_id": 133548,
-      "dire_team_id": 135260,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2166,
-      "live_map_number": 1,
-      "start_time": 1797649200,
-      "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
-      "radiant_players": [
-        "11",
-        "matar",
-        "remember to pullout",
-        "seyuh",
-        "\u20e4\u20df\u20dd\u20e4\u20df\u20dd\u20e4\u20df\u20dd\u20e4"
-      ],
-      "dire_players": [
-        "Braaa",
-        "Serenityy",
-        "Time To Say Goodbye",
-        "ambreaker",
-        "nonchalant"
-      ],
-      "radiant_heroes": [
-        "Windranger",
-        "Largo",
-        "Witch Doctor",
-        "Puck",
-        "Tiny"
-      ],
-      "dire_heroes": [
-        "Keeper of the Light",
-        "Void Spirit",
-        "Anti-Mage",
-        "Pangolier",
-        "Warlock"
-      ],
-      "match_url": "https://www.twitch.tv/pro_cast2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876437,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1552,
+      "live_seconds": 2147,
       "live_map_number": 1,
       "start_time": 1797650100,
       "series_type": 1,
@@ -123,6 +56,73 @@
           "position": 1,
           "status": "running",
           "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1876438,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "IESF World Championship - 2026",
+      "league_id": 4652,
+      "radiant_team": "Mongolia",
+      "dire_team": "Belarus",
+      "radiant_team_id": 133548,
+      "dire_team_id": 135260,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797649200,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/pro_cast2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 135260
         },
         {
           "position": 2,
