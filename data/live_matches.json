@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797685489,
-  "generated_at_iso": "2026-12-19T13:04:49.055998+00:00",
+  "generated_at": 1797685983,
+  "generated_at_iso": "2026-12-19T13:13:03.357485+00:00",
   "matches": [
     {
       "match_id": 1872187,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 3076,
+      "live_seconds": 3570,
       "live_map_number": 2,
       "start_time": 1797678000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2353,
+      "live_seconds": 2847,
       "live_map_number": 1,
       "start_time": 1797682800,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1762,
+      "live_seconds": 2256,
       "live_map_number": 2,
       "start_time": 1797678900,
       "series_type": 1,
@@ -217,7 +217,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 121,
+      "live_seconds": 615,
       "live_map_number": 2,
       "start_time": 1797681600,
       "series_type": 1,
@@ -273,7 +273,7 @@
     {
       "match_id": 1876600,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "EPL Masters - Season 4 2026",
       "league_id": 5544,
       "radiant_team": "PuckChamp",
@@ -284,8 +284,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 334,
+      "live_map_number": 1,
       "start_time": 1797685200,
       "series_type": 1,
       "known_picks": 0,
@@ -322,7 +322,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -741,7 +741,7 @@
     }
   ],
   "meta": {
-    "running_count": 4,
+    "running_count": 5,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 174,
