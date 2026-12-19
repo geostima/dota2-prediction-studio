@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797643011,
-  "generated_at_iso": "2026-12-19T01:16:51.626249+00:00",
+  "generated_at": 1797643482,
+  "generated_at_iso": "2026-12-19T01:24:42.386186+00:00",
   "matches": [
     {
       "match_id": 1882250,
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 134,
+      "live_map_number": 3,
       "start_time": 1797633900,
       "series_type": 1,
       "known_picks": 0,
@@ -64,7 +64,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
