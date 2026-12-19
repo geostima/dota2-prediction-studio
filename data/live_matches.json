@@ -1,141 +1,7 @@
 {
-  "generated_at": 1797691964,
-  "generated_at_iso": "2026-12-19T14:52:44.799467+00:00",
+  "generated_at": 1797692687,
+  "generated_at_iso": "2026-12-19T15:04:47.515194+00:00",
   "matches": [
-    {
-      "match_id": 1872339,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "7Hope eSports",
-      "dire_team": "Monaspa",
-      "radiant_team_id": 139755,
-      "dire_team_id": 129880,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 3482,
-      "live_map_number": 3,
-      "start_time": 1797678900,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/cisdota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 129880
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 139755
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1876600,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "EPL Masters - Season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "PuckChamp",
-      "dire_team": "Kalmychata",
-      "radiant_team_id": 128357,
-      "dire_team_id": 134208,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2355,
-      "live_map_number": 2,
-      "start_time": 1797685200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 134208
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1882251,
       "source": "pandascore",
@@ -540,7 +406,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 0,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 174,
