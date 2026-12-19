@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797639287,
-  "generated_at_iso": "2026-12-19T00:14:47.553321+00:00",
+  "generated_at": 1797640650,
+  "generated_at_iso": "2026-12-19T00:37:30.546984+00:00",
   "matches": [
     {
       "match_id": 1882250,
@@ -14,10 +14,10 @@
       "dire_team_id": 139796,
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139425/796px_zxcursed_team_1w_sl2_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
-      "radiant_score": 0,
+      "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 5100,
-      "live_map_number": 1,
+      "live_seconds": 299,
+      "live_map_number": 2,
       "start_time": 1797633900,
       "series_type": 1,
       "known_picks": 0,
@@ -54,84 +54,17 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139425
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
           "position": 3,
           "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1876578,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "EPL Masters - Season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "Team Lynx",
-      "dire_team": "Zero Tenacity",
-      "radiant_team_id": 136531,
-      "dire_team_id": 135854,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 2908,
-      "live_map_number": 3,
-      "start_time": 1797627600,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 135854
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 136531
-        },
-        {
-          "position": 3,
-          "status": "running",
           "winner_id": null
         }
       ]
@@ -473,7 +406,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 166,
