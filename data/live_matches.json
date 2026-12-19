@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797684142,
-  "generated_at_iso": "2026-12-19T12:42:22.799711+00:00",
+  "generated_at": 1797684779,
+  "generated_at_iso": "2026-12-19T12:52:59.722101+00:00",
   "matches": [
-    {
-      "match_id": 1872188,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "ESL Challenger China - Season 4 2026",
-      "league_id": 5477,
-      "radiant_team": "Team Resilience",
-      "dire_team": "Resp Gaming",
-      "radiant_team_id": 138494,
-      "dire_team_id": 139413,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2106,
-      "live_map_number": 1,
-      "start_time": 1797681600,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/kdacast2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1872187,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1729,
+      "live_seconds": 2366,
       "live_map_number": 2,
       "start_time": 1797678000,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1006,
+      "live_seconds": 1643,
       "live_map_number": 1,
       "start_time": 1797682800,
       "series_type": 1,
@@ -217,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 415,
+      "live_seconds": 1052,
       "live_map_number": 2,
       "start_time": 1797678900,
       "series_type": 1,
@@ -261,6 +194,73 @@
         {
           "position": 2,
           "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872188,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "ESL Challenger China - Season 4 2026",
+      "league_id": 5477,
+      "radiant_team": "Team Resilience",
+      "dire_team": "Resp Gaming",
+      "radiant_team_id": 138494,
+      "dire_team_id": 139413,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797681600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/kdacast2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 138494
+        },
+        {
+          "position": 2,
+          "status": "not_started",
           "winner_id": null
         },
         {
