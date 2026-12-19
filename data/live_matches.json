@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797683716,
-  "generated_at_iso": "2026-12-19T12:35:16.577385+00:00",
+  "generated_at": 1797684142,
+  "generated_at_iso": "2026-12-19T12:42:22.799711+00:00",
   "matches": [
     {
       "match_id": 1872188,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1680,
+      "live_seconds": 2106,
       "live_map_number": 1,
       "start_time": 1797681600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1303,
+      "live_seconds": 1729,
       "live_map_number": 2,
       "start_time": 1797678000,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 580,
+      "live_seconds": 1006,
       "live_map_number": 1,
       "start_time": 1797682800,
       "series_type": 1,
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 415,
+      "live_map_number": 2,
       "start_time": 1797678900,
       "series_type": 1,
       "known_picks": 0,
@@ -260,7 +260,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
