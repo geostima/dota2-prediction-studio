@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797675784,
-  "generated_at_iso": "2026-12-19T10:23:04.632875+00:00",
+  "generated_at": 1797676397,
+  "generated_at_iso": "2026-12-19T10:33:17.540910+00:00",
   "matches": [
     {
       "match_id": 1872182,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137428/219px_cloud_rising_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2159,
+      "live_seconds": 2772,
       "live_map_number": 2,
       "start_time": 1797669600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1102,
+      "live_seconds": 1715,
       "live_map_number": 1,
       "start_time": 1797674400,
       "series_type": 1,
@@ -251,7 +251,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.douyu.com/30",
+      "match_url": "https://www.twitch.tv/kdacast2",
       "games": [
         {
           "position": 1,
@@ -318,7 +318,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.douyu.com/30",
+      "match_url": "https://www.twitch.tv/kdacast",
       "games": [
         {
           "position": 1,
