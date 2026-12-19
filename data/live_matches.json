@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797673366,
-  "generated_at_iso": "2026-12-19T09:42:46.421149+00:00",
+  "generated_at": 1797673951,
+  "generated_at_iso": "2026-12-19T09:52:31.163656+00:00",
   "matches": [
     {
       "match_id": 1876439,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1307,
+      "live_seconds": 1892,
       "live_map_number": 2,
       "start_time": 1797667800,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137428/219px_cloud_rising_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 326,
+      "live_map_number": 2,
       "start_time": 1797669600,
       "series_type": 1,
       "known_picks": 0,
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
