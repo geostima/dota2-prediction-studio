@@ -1,24 +1,24 @@
 {
-  "generated_at": 1797700965,
-  "generated_at_iso": "2026-12-19T17:22:45.419670+00:00",
+  "generated_at": 1797701576,
+  "generated_at_iso": "2026-12-19T17:32:56.145310+00:00",
   "matches": [
     {
-      "match_id": 1876593,
+      "match_id": 1884159,
       "source": "pandascore",
       "status": "live",
-      "league_name": "EPL Masters - Season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "Spirit Academy",
-      "dire_team": "PuckChamp",
-      "radiant_team_id": 137540,
-      "dire_team_id": 128357,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "Zero Tenacity",
+      "dire_team": "ggsel",
+      "radiant_team_id": 135854,
+      "dire_team_id": 139808,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+      "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 4566,
+      "live_seconds": 1216,
       "live_map_number": 1,
-      "start_time": 1797696000,
+      "start_time": 1797700500,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -50,7 +50,7 @@
         "",
         ""
       ],
-      "match_url": "https://kick.com/epldota_en2",
+      "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
         {
           "position": 1,
@@ -82,9 +82,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
       "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 3242,
-      "live_map_number": 2,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1797693600,
       "series_type": 1,
       "known_picks": 0,
@@ -126,8 +126,8 @@
         },
         {
           "position": 2,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139794
         },
         {
           "position": 3,
@@ -137,22 +137,22 @@
       ]
     },
     {
-      "match_id": 1884159,
+      "match_id": 1876593,
       "source": "pandascore",
       "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "Zero Tenacity",
-      "dire_team": "ggsel",
-      "radiant_team_id": 135854,
-      "dire_team_id": 139808,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
+      "league_name": "EPL Masters - Season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "Spirit Academy",
+      "dire_team": "PuckChamp",
+      "radiant_team_id": 137540,
+      "dire_team_id": 128357,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
+      "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 605,
-      "live_map_number": 1,
-      "start_time": 1797700500,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797696000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -184,12 +184,12 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/cisdota2",
+      "match_url": "https://kick.com/epldota_en2",
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 137540
         },
         {
           "position": 2,
