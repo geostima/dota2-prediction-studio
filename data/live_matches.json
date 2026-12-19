@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797662159,
-  "generated_at_iso": "2026-12-19T06:35:59.863816+00:00",
+  "generated_at": 1797662622,
+  "generated_at_iso": "2026-12-19T06:43:42.789069+00:00",
   "matches": [
     {
       "match_id": 1872180,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1192,
+      "live_seconds": 1655,
       "live_map_number": 2,
       "start_time": 1797657000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 821,
+      "live_seconds": 1284,
       "live_map_number": 2,
       "start_time": 1797656400,
       "series_type": 1,
