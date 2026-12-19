@@ -1,11 +1,11 @@
 {
-  "generated_at": 1797648759,
-  "generated_at_iso": "2026-12-19T02:52:40.000491+00:00",
+  "generated_at": 1797649602,
+  "generated_at_iso": "2026-12-19T03:06:42.999926+00:00",
   "matches": [
     {
       "match_id": 1876438,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "IESF World Championship - 2026",
       "league_id": 4652,
       "radiant_team": "Mongolia",
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 4,
+      "live_map_number": 1,
       "start_time": 1797649200,
       "series_type": 1,
       "known_picks": 0,
@@ -50,11 +50,11 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/IESF_DOTA2",
+      "match_url": "https://www.twitch.tv/pro_cast2",
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -540,7 +540,7 @@
     }
   ],
   "meta": {
-    "running_count": 0,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 166,
