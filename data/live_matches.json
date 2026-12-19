@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797696341,
-  "generated_at_iso": "2026-12-19T16:05:43.221835+00:00",
+  "generated_at": 1797696895,
+  "generated_at_iso": "2026-12-19T16:14:55.787880+00:00",
   "matches": [
     {
       "match_id": 1882251,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2483,
+      "live_seconds": 3037,
       "live_map_number": 1,
       "start_time": 1797693600,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 219,
+      "live_seconds": 773,
       "live_map_number": 2,
       "start_time": 1797693600,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Greenfield expert",
-        "lose only",
-        "rin",
-        "xq",
-        "\u707d\u798d~"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "JR TBP",
-        "Ponlo Shelby",
-        "Yayo",
-        "aglio olio",
-        "jazz"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Sand King",
-        "Enigma",
-        "Kez",
-        "Nyx Assassin",
-        "Witch Doctor"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Outworld Devourer",
-        "Bristleback",
-        "Largo",
-        "Dazzle",
-        "Windranger"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
@@ -139,7 +139,7 @@
     {
       "match_id": 1876593,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "EPL Masters - Season 4 2026",
       "league_id": 5544,
       "radiant_team": "Spirit Academy",
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 496,
+      "live_map_number": 1,
       "start_time": 1797696000,
       "series_type": 1,
       "known_picks": 0,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -406,7 +406,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 177,
