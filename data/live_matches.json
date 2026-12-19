@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797660534,
-  "generated_at_iso": "2026-12-19T06:08:54.722077+00:00",
+  "generated_at": 1797661258,
+  "generated_at_iso": "2026-12-19T06:20:58.051267+00:00",
   "matches": [
     {
       "match_id": 1876438,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 2948,
+      "live_seconds": 3672,
       "live_map_number": 3,
       "start_time": 1797649200,
       "series_type": 1,
@@ -65,6 +65,73 @@
         {
           "position": 3,
           "status": "running",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872180,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "ESL Challenger China - Season 4 2026",
+      "league_id": 5477,
+      "radiant_team": "Xtreme Gaming",
+      "dire_team": "Yakult Brothers.QuestionMark",
+      "radiant_team_id": 128329,
+      "dire_team_id": 139694,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 291,
+      "live_map_number": 2,
+      "start_time": 1797657000,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/bkop",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 128329
+        },
+        {
+          "position": 2,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
           "winner_id": null
         }
       ]
@@ -123,73 +190,6 @@
           "position": 1,
           "status": "finished",
           "winner_id": 139152
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1872180,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "ESL Challenger China - Season 4 2026",
-      "league_id": 5477,
-      "radiant_team": "Xtreme Gaming",
-      "dire_team": "Yakult Brothers.QuestionMark",
-      "radiant_team_id": 128329,
-      "dire_team_id": 139694,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797657000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/bkop",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 128329
         },
         {
           "position": 2,
