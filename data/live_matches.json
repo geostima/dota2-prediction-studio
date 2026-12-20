@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797769740,
-  "generated_at_iso": "2026-12-20T12:29:00.529327+00:00",
+  "generated_at": 1797770295,
+  "generated_at_iso": "2026-12-20T12:38:15.614925+00:00",
   "matches": [
     {
       "match_id": 1885044,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 3148,
+      "live_seconds": 3703,
       "live_map_number": 3,
       "start_time": 1797757200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2517,
+      "live_seconds": 3072,
       "live_map_number": 2,
       "start_time": 1797761700,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 942,
+      "live_seconds": 1497,
       "live_map_number": 1,
       "start_time": 1797768600,
       "series_type": 1,
@@ -251,7 +251,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/1win_sl_dota",
+      "match_url": "https://www.twitch.tv/1win_dota_ru",
       "games": [
         {
           "position": 1,
@@ -519,7 +519,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/1win_sl_dota",
+      "match_url": "https://www.twitch.tv/1win_dota_ru",
       "games": [
         {
           "position": 1,
