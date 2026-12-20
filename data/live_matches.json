@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797792343,
-  "generated_at_iso": "2026-12-20T18:45:43.636095+00:00",
+  "generated_at": 1797792815,
+  "generated_at_iso": "2026-12-20T18:53:35.214299+00:00",
   "matches": [
     {
       "match_id": 1872345,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2176,
+      "live_seconds": 2648,
       "live_map_number": 2,
       "start_time": 1797786600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1823,
+      "live_seconds": 2295,
       "live_map_number": 2,
       "start_time": 1797786600,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 38,
+      "live_seconds": 510,
       "live_map_number": 2,
       "start_time": 1797788100,
       "series_type": 1,
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 396,
+      "live_map_number": 3,
       "start_time": 1797782400,
       "series_type": 1,
       "known_picks": 0,
@@ -265,7 +265,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
