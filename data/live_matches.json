@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797787648,
-  "generated_at_iso": "2026-12-20T17:27:28.971575+00:00",
+  "generated_at": 1797788272,
+  "generated_at_iso": "2026-12-20T17:37:52.515610+00:00",
   "matches": [
     {
       "match_id": 1882305,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1329,
+      "live_seconds": 1953,
       "live_map_number": 1,
       "start_time": 1797786600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1311,
+      "live_seconds": 1935,
       "live_map_number": 1,
       "start_time": 1797786600,
       "series_type": 1,
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 263,
+      "live_map_number": 2,
       "start_time": 1797782400,
       "series_type": 1,
       "known_picks": 0,
@@ -193,7 +193,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -206,7 +206,7 @@
     {
       "match_id": 1876582,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "EPL Masters - Season 4 2026",
       "league_id": 5544,
       "radiant_team": "HULIGANI",
@@ -217,9 +217,9 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797787500,
+      "live_seconds": 145,
+      "live_map_number": 1,
+      "start_time": 1797788100,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -255,7 +255,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -473,7 +473,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 190,
