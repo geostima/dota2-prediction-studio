@@ -1,11 +1,11 @@
 {
-  "generated_at": 1797736053,
-  "generated_at_iso": "2026-12-20T03:07:33.150928+00:00",
+  "generated_at": 1797736660,
+  "generated_at_iso": "2026-12-20T03:17:41.562379+00:00",
   "matches": [
     {
       "match_id": 1876440,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "IESF World Championship - 2026",
       "league_id": 4652,
       "radiant_team": "Indonesia",
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 478,
+      "live_map_number": 1,
       "start_time": 1797736200,
       "series_type": 1,
       "known_picks": 0,
@@ -54,7 +54,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -406,10 +406,10 @@
     }
   ],
   "meta": {
-    "running_count": 0,
+    "running_count": 1,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 179,
+    "citoapi_calls_this_month": 181,
     "errors": []
   }
 }
