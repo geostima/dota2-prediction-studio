@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797778357,
-  "generated_at_iso": "2026-12-20T14:52:37.598022+00:00",
+  "generated_at": 1797779119,
+  "generated_at_iso": "2026-12-20T15:05:19.305214+00:00",
   "matches": [
     {
       "match_id": 1872344,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1030,
+      "live_seconds": 1792,
       "live_map_number": 1,
       "start_time": 1797777600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 931,
+      "live_seconds": 1693,
       "live_map_number": 2,
       "start_time": 1797771600,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 282,
+      "live_seconds": 1044,
       "live_map_number": 2,
       "start_time": 1797774600,
       "series_type": 1,
