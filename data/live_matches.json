@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797770746,
-  "generated_at_iso": "2026-12-20T12:45:46.443382+00:00",
+  "generated_at": 1797771187,
+  "generated_at_iso": "2026-12-20T12:53:07.182508+00:00",
   "matches": [
     {
       "match_id": 1872343,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1948,
+      "live_seconds": 2389,
       "live_map_number": 1,
       "start_time": 1797768600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 199,
+      "live_seconds": 640,
       "live_map_number": 3,
       "start_time": 1797761700,
       "series_type": 1,
