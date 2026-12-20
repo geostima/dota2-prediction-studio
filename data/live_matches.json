@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797795793,
-  "generated_at_iso": "2026-12-20T19:43:14.822930+00:00",
+  "generated_at": 1797796353,
+  "generated_at_iso": "2026-12-20T19:52:33.495342+00:00",
   "matches": [
     {
       "match_id": 1876582,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 3488,
+      "live_seconds": 4048,
       "live_map_number": 2,
       "start_time": 1797788100,
       "series_type": 1,
@@ -70,73 +70,6 @@
       ]
     },
     {
-      "match_id": 1885170,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Winline Star Series - Season 5 2026",
-      "league_id": 5490,
-      "radiant_team": "Daxak Club",
-      "dire_team": "Koma Club",
-      "radiant_team_id": 138719,
-      "dire_team_id": 139811,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 3374,
-      "live_map_number": 3,
-      "start_time": 1797782400,
-      "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
-      "radiant_players": [
-        "hostage of perfection",
-        "overthinking.#\ud83d\udca2",
-        "\u0421\u043a\u0430\u0437\u043e\u0447\u043d\u043e\u0415 \u0411\u0430\u043b\u0438",
-        "\u0451\u043c\u0430\u0451",
-        "\u591a"
-      ],
-      "dire_players": [
-        "Koma",
-        "master_sprite",
-        "\u041f\u0438\u0432\u043e",
-        "\u0441\u0443\u043a\u0430 \u044f \u0431\u044b \u0436\u0438\u043b!",
-        "\u4e09\u5cf6 \u7531\u7d00\u592b"
-      ],
-      "radiant_heroes": [
-        "Weaver",
-        "Pangolier",
-        "Faceless Void",
-        "Jakiro",
-        "Grimstroke"
-      ],
-      "dire_heroes": [
-        "Outworld Devourer",
-        "Timbersaw",
-        "Shadow Shaman",
-        "Tusk",
-        "Ember Spirit"
-      ],
-      "match_url": "https://www.twitch.tv/winlinestarseries",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139811
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 138719
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
-    {
       "match_id": 1872345,
       "source": "pandascore",
       "status": "live",
@@ -150,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1838,
+      "live_seconds": 2398,
       "live_map_number": 3,
       "start_time": 1797786600,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "Till The End",
-        "bullet",
-        "destroyed",
-        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
-        "\u0e47"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "mvnem",
-        "whoischunga?",
-        "\u041f\u043e\u0440\u0442\u0430\u043b\u044c\u043d\u0430\u044f \u041f\u0443\u0448\u043a\u0430",
-        "\u043e\u0442\u0448\u0435\u043b\u044c\u043d\u0438\u043a",
-        "\udb40\udc73"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Oracle",
-        "Tiny",
-        "Night Stalker",
-        "Techies",
-        "Storm Spirit"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Batrider",
-        "Marci",
-        "Witch Doctor",
-        "Enigma",
-        "Nyx Assassin"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
@@ -204,20 +137,20 @@
       ]
     },
     {
-      "match_id": 1882307,
+      "match_id": 1882308,
       "source": "pandascore",
       "status": "live",
       "league_name": "1win Streamers League - #4 2026",
       "league_id": 5570,
-      "radiant_team": "Stariy bog Team",
-      "dire_team": "Lizok_ssk Team",
-      "radiant_team_id": 136959,
-      "dire_team_id": 139794,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
+      "radiant_team": "Avice Team",
+      "dire_team": "Gorgc Team",
+      "radiant_team_id": 139796,
+      "dire_team_id": 139424,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 439,
+      "live_seconds": 288,
       "live_map_number": 1,
       "start_time": 1797795000,
       "series_type": 1,
@@ -353,7 +286,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797796800,
+      "start_time": 1797800400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -406,7 +339,7 @@
     }
   ],
   "meta": {
-    "running_count": 4,
+    "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 193,
