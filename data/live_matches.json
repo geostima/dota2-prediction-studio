@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797780255,
-  "generated_at_iso": "2026-12-20T15:24:15.658853+00:00",
+  "generated_at": 1797780797,
+  "generated_at_iso": "2026-12-20T15:33:18.378506+00:00",
   "matches": [
     {
       "match_id": 1872344,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2928,
+      "live_seconds": 3470,
       "live_map_number": 1,
       "start_time": 1797777600,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2829,
+      "live_seconds": 3371,
       "live_map_number": 2,
       "start_time": 1797771600,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "JR TBP",
+        "Ponlo Shelby",
+        "Yayo",
+        "aglio olio",
+        "jazz"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "El Glace Frosse",
+        "dota maniac",
+        "professional excuse maker",
+        "\u043a\u0440\u0435\u043a\u0435\u0440",
+        "\u0445\u0443\u0435\u043a"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Timbersaw",
+        "Outworld Devourer",
+        "Brewmaster",
+        "Ring Master",
+        "Dark Willow"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Windranger",
+        "Slardar",
+        "Lycan",
+        "Witch Doctor",
+        "Lone Druid"
       ],
       "match_url": "https://kick.com/epldota_en2",
       "games": [
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2180,
+      "live_seconds": 2722,
       "live_map_number": 2,
       "start_time": 1797774600,
       "series_type": 1,
@@ -677,7 +677,7 @@
     "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 187,
+    "citoapi_calls_this_month": 190,
     "errors": []
   }
 }
