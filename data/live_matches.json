@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797766952,
-  "generated_at_iso": "2026-12-20T11:42:32.971611+00:00",
+  "generated_at": 1797767557,
+  "generated_at_iso": "2026-12-20T11:52:37.300968+00:00",
   "matches": [
     {
       "match_id": 1872342,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1660,
+      "live_seconds": 2265,
       "live_map_number": 3,
       "start_time": 1797754500,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 939,
+      "live_seconds": 1544,
       "live_map_number": 2,
       "start_time": 1797760800,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 360,
+      "live_seconds": 965,
       "live_map_number": 3,
       "start_time": 1797757200,
       "series_type": 1,
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 334,
+      "live_map_number": 2,
       "start_time": 1797761700,
       "series_type": 1,
       "known_picks": 0,
@@ -260,7 +260,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -286,7 +286,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797768000,
+      "start_time": 1797769800,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
