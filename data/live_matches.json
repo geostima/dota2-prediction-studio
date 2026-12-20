@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797774270,
-  "generated_at_iso": "2026-12-20T13:44:30.254879+00:00",
+  "generated_at": 1797774758,
+  "generated_at_iso": "2026-12-20T13:52:38.481341+00:00",
   "matches": [
     {
       "match_id": 1876573,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2191,
+      "live_seconds": 2679,
       "live_map_number": 1,
       "start_time": 1797771600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 808,
+      "live_seconds": 1296,
       "live_map_number": 2,
       "start_time": 1797768600,
       "series_type": 1,
@@ -219,7 +219,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797775200,
+      "start_time": 1797778800,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
