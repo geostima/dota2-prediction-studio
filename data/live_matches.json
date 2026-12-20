@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797795182,
-  "generated_at_iso": "2026-12-20T19:33:02.479335+00:00",
+  "generated_at": 1797795793,
+  "generated_at_iso": "2026-12-20T19:43:14.822930+00:00",
   "matches": [
     {
       "match_id": 1876582,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2877,
+      "live_seconds": 3488,
       "live_map_number": 2,
       "start_time": 1797788100,
       "series_type": 1,
@@ -83,39 +83,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 2763,
+      "live_seconds": 3374,
       "live_map_number": 3,
       "start_time": 1797782400,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "hostage of perfection",
+        "overthinking.#\ud83d\udca2",
+        "\u0421\u043a\u0430\u0437\u043e\u0447\u043d\u043e\u0415 \u0411\u0430\u043b\u0438",
+        "\u0451\u043c\u0430\u0451",
+        "\u591a"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Koma",
+        "master_sprite",
+        "\u041f\u0438\u0432\u043e",
+        "\u0441\u0443\u043a\u0430 \u044f \u0431\u044b \u0436\u0438\u043b!",
+        "\u4e09\u5cf6 \u7531\u7d00\u592b"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Weaver",
+        "Pangolier",
+        "Faceless Void",
+        "Jakiro",
+        "Grimstroke"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Outworld Devourer",
+        "Timbersaw",
+        "Shadow Shaman",
+        "Tusk",
+        "Ember Spirit"
       ],
       "match_url": "https://www.twitch.tv/winlinestarseries",
       "games": [
@@ -150,39 +150,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1227,
+      "live_seconds": 1838,
       "live_map_number": 3,
       "start_time": 1797786600,
       "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
+      "known_picks": 10,
+      "lineup_available": true,
       "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Till The End",
+        "bullet",
+        "destroyed",
+        "\u0433\u043e\u043d\u043a\u0438, \u0432\u044b\u0436\u0438\u0432\u0430\u043d\u0438\u0435",
+        "\u0e47"
       ],
       "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "mvnem",
+        "whoischunga?",
+        "\u041f\u043e\u0440\u0442\u0430\u043b\u044c\u043d\u0430\u044f \u041f\u0443\u0448\u043a\u0430",
+        "\u043e\u0442\u0448\u0435\u043b\u044c\u043d\u0438\u043a",
+        "\udb40\udc73"
       ],
       "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Oracle",
+        "Tiny",
+        "Night Stalker",
+        "Techies",
+        "Storm Spirit"
       ],
       "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Batrider",
+        "Marci",
+        "Witch Doctor",
+        "Enigma",
+        "Nyx Assassin"
       ],
       "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
@@ -206,7 +206,7 @@
     {
       "match_id": 1882307,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "1win Streamers League - #4 2026",
       "league_id": 5570,
       "radiant_team": "Stariy bog Team",
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 439,
+      "live_map_number": 1,
       "start_time": 1797795000,
       "series_type": 1,
       "known_picks": 0,
@@ -255,7 +255,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -406,10 +406,10 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 4,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 190,
+    "citoapi_calls_this_month": 193,
     "errors": []
   }
 }
