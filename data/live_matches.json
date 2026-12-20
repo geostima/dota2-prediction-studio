@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797759753,
-  "generated_at_iso": "2026-12-20T09:42:33.214563+00:00",
+  "generated_at": 1797760352,
+  "generated_at_iso": "2026-12-20T09:52:32.958773+00:00",
   "matches": [
-    {
-      "match_id": 1872189,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "ESL Challenger China - Season 4 2026",
-      "league_id": 5477,
-      "radiant_team": "Cloud Rising",
-      "dire_team": "Yakult Brothers.QuestionMark",
-      "radiant_team_id": 137428,
-      "dire_team_id": 139694,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137428/219px_cloud_rising_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 3027,
-      "live_map_number": 1,
-      "start_time": 1797756600,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/kdacast2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1885044,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2245,
+      "live_seconds": 2844,
       "live_map_number": 1,
       "start_time": 1797757200,
       "series_type": 1,
@@ -137,73 +70,6 @@
       ]
     },
     {
-      "match_id": 1872190,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "ESL Challenger China - Season 4 2026",
-      "league_id": 5477,
-      "radiant_team": "Yakult Brothers",
-      "dire_team": "Team Resilience",
-      "radiant_team_id": 135697,
-      "dire_team_id": 138494,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135697/yakult_brothers_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 1870,
-      "live_map_number": 2,
-      "start_time": 1797754200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/pro_cast2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 138494
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
       "match_id": 1872342,
       "source": "pandascore",
       "status": "live",
@@ -217,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 425,
+      "live_seconds": 1024,
       "live_map_number": 2,
       "start_time": 1797754500,
       "series_type": 1,
@@ -261,6 +127,73 @@
         {
           "position": 2,
           "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872189,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "ESL Challenger China - Season 4 2026",
+      "league_id": 5477,
+      "radiant_team": "Cloud Rising",
+      "dire_team": "Yakult Brothers.QuestionMark",
+      "radiant_team_id": 137428,
+      "dire_team_id": 139694,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137428/219px_cloud_rising_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797756600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/kdacast2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 137428
+        },
+        {
+          "position": 2,
+          "status": "not_started",
           "winner_id": null
         },
         {
@@ -741,7 +674,7 @@
     }
   ],
   "meta": {
-    "running_count": 4,
+    "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 184,
