@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797758042,
-  "generated_at_iso": "2026-12-20T09:14:02.573258+00:00",
+  "generated_at": 1797758622,
+  "generated_at_iso": "2026-12-20T09:23:42.655228+00:00",
   "matches": [
-    {
-      "match_id": 1872342,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "Monaspa",
-      "dire_team": "Legends Gaming",
-      "radiant_team_id": 129880,
-      "dire_team_id": 139664,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 3583,
-      "live_map_number": 1,
-      "start_time": 1797754500,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/cisdota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1872189,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1316,
+      "live_seconds": 1896,
       "live_map_number": 1,
       "start_time": 1797756600,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 534,
+      "live_seconds": 1114,
       "live_map_number": 1,
       "start_time": 1797757200,
       "series_type": 1,
@@ -217,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 159,
+      "live_seconds": 739,
       "live_map_number": 2,
       "start_time": 1797754200,
       "series_type": 1,
@@ -261,6 +194,140 @@
         {
           "position": 2,
           "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872342,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "Monaspa",
+      "dire_team": "Legends Gaming",
+      "radiant_team_id": 129880,
+      "dire_team_id": 139664,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797754500,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/cisdota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 139664
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1885160,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "Winline Star Series - Season 5 2026",
+      "league_id": 5490,
+      "radiant_team": "Rostikfacekid Club",
+      "dire_team": "Stariy Bog Club",
+      "radiant_team_id": 138721,
+      "dire_team_id": 138727,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797760800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
           "winner_id": null
         },
         {
