@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797750940,
-  "generated_at_iso": "2026-12-20T07:15:40.100079+00:00",
+  "generated_at": 1797751448,
+  "generated_at_iso": "2026-12-20T07:24:09.505820+00:00",
   "matches": [
     {
       "match_id": 1872184,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135697/yakult_brothers_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 3302,
+      "live_seconds": 3810,
       "live_map_number": 2,
       "start_time": 1797743400,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 319,
+      "live_map_number": 3,
       "start_time": 1797742800,
       "series_type": 1,
       "known_picks": 0,
@@ -131,7 +131,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
@@ -677,7 +677,7 @@
     "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 181,
+    "citoapi_calls_this_month": 184,
     "errors": []
   }
 }
