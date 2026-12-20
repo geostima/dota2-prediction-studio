@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797773152,
-  "generated_at_iso": "2026-12-20T13:25:52.069762+00:00",
+  "generated_at": 1797773820,
+  "generated_at_iso": "2026-12-20T13:37:00.908551+00:00",
   "matches": [
     {
       "match_id": 1885160,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 2605,
+      "live_seconds": 3273,
       "live_map_number": 3,
       "start_time": 1797761700,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1073,
+      "live_seconds": 1741,
       "live_map_number": 1,
       "start_time": 1797771600,
       "series_type": 1,
@@ -150,8 +150,8 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 358,
+      "live_map_number": 2,
       "start_time": 1797768600,
       "series_type": 1,
       "known_picks": 0,
@@ -193,7 +193,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
