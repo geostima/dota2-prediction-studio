@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797740178,
-  "generated_at_iso": "2026-12-20T04:16:18.178743+00:00",
+  "generated_at": 1797740677,
+  "generated_at_iso": "2026-12-20T04:24:37.657734+00:00",
   "matches": [
     {
       "match_id": 1876440,
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 208,
+      "live_map_number": 2,
       "start_time": 1797736200,
       "series_type": 1,
       "known_picks": 0,
@@ -59,7 +59,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
