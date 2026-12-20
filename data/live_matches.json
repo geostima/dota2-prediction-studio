@@ -1,24 +1,24 @@
 {
-  "generated_at": 1797766387,
-  "generated_at_iso": "2026-12-20T11:33:08.286162+00:00",
+  "generated_at": 1797766952,
+  "generated_at_iso": "2026-12-20T11:42:32.971611+00:00",
   "matches": [
     {
-      "match_id": 1885160,
+      "match_id": 1872342,
       "source": "pandascore",
       "status": "live",
-      "league_name": "Winline Star Series - Season 5 2026",
-      "league_id": 5490,
-      "radiant_team": "Rostikfacekid Club",
-      "dire_team": "Stariy Bog Club",
-      "radiant_team_id": 138721,
-      "dire_team_id": 138727,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 4527,
-      "live_map_number": 1,
-      "start_time": 1797761700,
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "Monaspa",
+      "dire_team": "Legends Gaming",
+      "radiant_team_id": 129880,
+      "dire_team_id": 139664,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+      "radiant_score": 1,
+      "dire_score": 1,
+      "live_seconds": 1660,
+      "live_map_number": 3,
+      "start_time": 1797754500,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -49,73 +49,6 @@
         "",
         "",
         ""
-      ],
-      "match_url": "https://www.twitch.tv/winlinestarseries",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1872342,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "Monaspa",
-      "dire_team": "Legends Gaming",
-      "radiant_team_id": 129880,
-      "dire_team_id": 139664,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 1095,
-      "live_map_number": 3,
-      "start_time": 1797754500,
-      "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
-      "radiant_players": [
-        "JR TBP",
-        "Ponlo Shelby",
-        "Stormy",
-        "Yayo",
-        "jazz"
-      ],
-      "dire_players": [
-        "BUBBLE PUMP",
-        "armagegod",
-        "clownfiesta",
-        "nn_",
-        "same shackles"
-      ],
-      "radiant_heroes": [
-        "Sand King",
-        "Faceless Void",
-        "Ring Master",
-        "Centaur Warrunner",
-        "Windranger"
-      ],
-      "dire_heroes": [
-        "Techies",
-        "Shadow Demon",
-        "Void Spirit",
-        "Batrider",
-        "Sven"
       ],
       "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 374,
+      "live_seconds": 939,
       "live_map_number": 2,
       "start_time": 1797760800,
       "series_type": 1,
@@ -217,39 +150,39 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 360,
+      "live_map_number": 3,
       "start_time": 1797757200,
       "series_type": 1,
-      "known_picks": 10,
-      "lineup_available": true,
+      "known_picks": 0,
+      "lineup_available": false,
       "radiant_players": [
-        "SEA SHEPHERD",
-        "smertin",
-        "we are all trash",
-        "\u0413\u043d\u0438\u0434\u044b\u0447",
-        "\u0439\u043e\u0443"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_players": [
-        "999",
-        "Killer\u2019s Instinct",
-        "OTTO",
-        "rank 100 speedrun",
-        "\u043c\u0430\u043d\u0442\u0430 \u043f\u0430\u0446\u0430\u043d)"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "radiant_heroes": [
-        "Tiny",
-        "Rubick",
-        "Ancient Apparition",
-        "Dark Seer",
-        "Sand King"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "dire_heroes": [
-        "Luna",
-        "Dark Willow",
-        "Witch Doctor",
-        "Earthshaker",
-        "Abaddon"
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "match_url": "https://www.twitch.tv/epc_ru",
       "games": [
@@ -262,6 +195,73 @@
           "position": 2,
           "status": "finished",
           "winner_id": 139663
+        },
+        {
+          "position": 3,
+          "status": "running",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1885160,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "Winline Star Series - Season 5 2026",
+      "league_id": 5490,
+      "radiant_team": "Rostikfacekid Club",
+      "dire_team": "Stariy Bog Club",
+      "radiant_team_id": 138721,
+      "dire_team_id": 138727,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797761700,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/winlinestarseries",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 138721
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
         },
         {
           "position": 3,
