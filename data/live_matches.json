@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797798514,
-  "generated_at_iso": "2026-12-20T20:28:34.548549+00:00",
+  "generated_at": 1797799268,
+  "generated_at_iso": "2026-12-20T20:41:08.663992+00:00",
   "matches": [
     {
       "match_id": 1885171,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1384,
+      "live_seconds": 2138,
       "live_map_number": 1,
       "start_time": 1797796800,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 726,
+      "live_map_number": 3,
       "start_time": 1797788100,
       "series_type": 1,
       "known_picks": 0,
@@ -131,7 +131,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 551,
+      "live_map_number": 2,
       "start_time": 1797795000,
       "series_type": 1,
       "known_picks": 0,
@@ -193,7 +193,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
