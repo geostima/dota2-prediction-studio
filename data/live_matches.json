@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797737224,
-  "generated_at_iso": "2026-12-20T03:27:04.461880+00:00",
+  "generated_at": 1797737768,
+  "generated_at_iso": "2026-12-20T03:36:08.568391+00:00",
   "matches": [
     {
       "match_id": 1876440,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1042,
+      "live_seconds": 1586,
       "live_map_number": 1,
       "start_time": 1797736200,
       "series_type": 1,
