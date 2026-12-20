@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797803586,
-  "generated_at_iso": "2026-12-20T21:53:06.461189+00:00",
+  "generated_at": 1797804446,
+  "generated_at_iso": "2026-12-20T22:07:26.794103+00:00",
   "matches": [
-    {
-      "match_id": 1882308,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "1win Streamers League - #4 2026",
-      "league_id": 5570,
-      "radiant_team": "Avice Team",
-      "dire_team": "Gorgc Team",
-      "radiant_team_id": 139796,
-      "dire_team_id": 139424,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png",
-      "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 4869,
-      "live_map_number": 2,
-      "start_time": 1797795000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/1win_dota_ru",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139796
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1885171,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2235,
+      "live_seconds": 3095,
       "live_map_number": 2,
       "start_time": 1797796800,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1462,
+      "live_seconds": 2322,
       "live_map_number": 1,
       "start_time": 1797802200,
       "series_type": 1,
@@ -199,6 +132,73 @@
         {
           "position": 3,
           "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1882308,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "1win Streamers League - #4 2026",
+      "league_id": 5570,
+      "radiant_team": "Avice Team",
+      "dire_team": "Gorgc Team",
+      "radiant_team_id": 139796,
+      "dire_team_id": 139424,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png",
+      "radiant_score": 1,
+      "dire_score": 1,
+      "live_seconds": 50,
+      "live_map_number": 3,
+      "start_time": 1797795000,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/1win_dota_ru",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 139796
+        },
+        {
+          "position": 2,
+          "status": "finished",
+          "winner_id": 139424
+        },
+        {
+          "position": 3,
+          "status": "running",
           "winner_id": null
         }
       ]
