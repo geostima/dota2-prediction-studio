@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797756150,
-  "generated_at_iso": "2026-12-20T08:42:30.084210+00:00",
+  "generated_at": 1797756759,
+  "generated_at_iso": "2026-12-20T08:52:39.574327+00:00",
   "matches": [
     {
       "match_id": 1872190,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1756,
+      "live_seconds": 2365,
       "live_map_number": 1,
       "start_time": 1797754200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1691,
+      "live_seconds": 2300,
       "live_map_number": 1,
       "start_time": 1797754500,
       "series_type": 1,
@@ -139,7 +139,7 @@
     {
       "match_id": 1872189,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "ESL Challenger China - Season 4 2026",
       "league_id": 5477,
       "radiant_team": "Cloud Rising",
@@ -150,9 +150,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139694/86px_yakult_brothers.question_mark_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797756000,
+      "live_seconds": 33,
+      "live_map_number": 1,
+      "start_time": 1797756600,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -674,7 +674,7 @@
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 184,
