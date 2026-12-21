@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797864766,
-  "generated_at_iso": "2026-12-21T14:52:46.349545+00:00",
+  "generated_at": 1797865540,
+  "generated_at_iso": "2026-12-21T15:05:40.761359+00:00",
   "matches": [
     {
       "match_id": 1876584,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1238,
+      "live_seconds": 2012,
       "live_map_number": 2,
       "start_time": 1797858900,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1122,
+      "live_seconds": 1896,
       "live_map_number": 2,
       "start_time": 1797858600,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 871,
+      "live_seconds": 1645,
       "live_map_number": 1,
       "start_time": 1797863700,
       "series_type": 1,
@@ -217,7 +217,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 577,
+      "live_seconds": 1351,
       "live_map_number": 2,
       "start_time": 1797858600,
       "series_type": 1,
@@ -318,7 +318,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/epc_en",
+      "match_url": "https://kick.com/epc_en",
       "games": [
         {
           "position": 1,
