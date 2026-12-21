@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797865540,
-  "generated_at_iso": "2026-12-21T15:05:40.761359+00:00",
+  "generated_at": 1797866094,
+  "generated_at_iso": "2026-12-21T15:14:54.398256+00:00",
   "matches": [
     {
       "match_id": 1876584,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2012,
+      "live_seconds": 2566,
       "live_map_number": 2,
       "start_time": 1797858900,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1896,
+      "live_seconds": 2450,
       "live_map_number": 2,
       "start_time": 1797858600,
       "series_type": 1,
@@ -137,73 +137,6 @@
       ]
     },
     {
-      "match_id": 1872348,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "Yellow Submarine",
-      "dire_team": "7Hope eSports",
-      "radiant_team_id": 1931,
-      "dire_team_id": 139755,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 1645,
-      "live_map_number": 1,
-      "start_time": 1797863700,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/cisdota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
       "match_id": 1885173,
       "source": "pandascore",
       "status": "live",
@@ -217,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1351,
+      "live_seconds": 1905,
       "live_map_number": 2,
       "start_time": 1797858600,
       "series_type": 1,
@@ -271,6 +204,73 @@
       ]
     },
     {
+      "match_id": 1872348,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "Yellow Submarine",
+      "dire_team": "7Hope eSports",
+      "radiant_team_id": 1931,
+      "dire_team_id": 139755,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png",
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797863700,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/cisdota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 1931
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
       "match_id": 1885047,
       "source": "pandascore",
       "status": "upcoming",
@@ -286,7 +286,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797865200,
+      "start_time": 1797866100,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
