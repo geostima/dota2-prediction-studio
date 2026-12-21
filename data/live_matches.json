@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797882750,
-  "generated_at_iso": "2026-12-21T19:52:30.402515+00:00",
+  "generated_at": 1797883546,
+  "generated_at_iso": "2026-12-21T20:05:46.749507+00:00",
   "matches": [
-    {
-      "match_id": 1885172,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Winline Star Series - Season 5 2026",
-      "league_id": 5490,
-      "radiant_team": "Daxak Club",
-      "dire_team": "Rostik999 Club",
-      "radiant_team_id": 138719,
-      "dire_team_id": 138720,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 3137,
-      "live_map_number": 3,
-      "start_time": 1797870600,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/winlinestarseries",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 138719
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 138720
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876597,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1634,
+      "live_seconds": 2430,
       "live_map_number": 1,
       "start_time": 1797881400,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1369,
+      "live_seconds": 2165,
       "live_map_number": 3,
       "start_time": 1797874800,
       "series_type": 1,
@@ -206,19 +139,19 @@
     {
       "match_id": 1882309,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "1win Streamers League - #4 2026",
       "league_id": 5570,
-      "radiant_team": "Avice Team",
-      "dire_team": "Lizok_ssk Team",
-      "radiant_team_id": 139796,
-      "dire_team_id": 139794,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
+      "radiant_team": "Lizok_ssk Team",
+      "dire_team": "Avice Team",
+      "radiant_team_id": 139794,
+      "dire_team_id": 139796,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 132,
+      "live_map_number": 1,
       "start_time": 1797883200,
       "series_type": 1,
       "known_picks": 0,
@@ -255,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
