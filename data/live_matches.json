@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797890741,
-  "generated_at_iso": "2026-12-21T22:05:41.269163+00:00",
+  "generated_at": 1797891325,
+  "generated_at_iso": "2026-12-21T22:15:25.743761+00:00",
   "matches": [
     {
       "match_id": 1882309,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2351,
+      "live_seconds": 2935,
       "live_map_number": 2,
       "start_time": 1797883200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1069,
+      "live_seconds": 1653,
       "live_map_number": 3,
       "start_time": 1797881400,
       "series_type": 1,
