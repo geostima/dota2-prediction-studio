@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797874431,
-  "generated_at_iso": "2026-12-21T17:33:51.357874+00:00",
+  "generated_at": 1797874964,
+  "generated_at_iso": "2026-12-21T17:42:44.898566+00:00",
   "matches": [
     {
       "match_id": 1872349,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1795,
+      "live_seconds": 2328,
       "live_map_number": 1,
       "start_time": 1797872400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 676,
+      "live_seconds": 1209,
       "live_map_number": 2,
       "start_time": 1797868800,
       "series_type": 1,
@@ -127,6 +127,207 @@
         {
           "position": 2,
           "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1882307,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "1win Streamers League - #4 2026",
+      "league_id": 5570,
+      "radiant_team": "Stariy bog Team",
+      "dire_team": "Lizok_ssk Team",
+      "radiant_team_id": 136959,
+      "dire_team_id": 139794,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 521,
+      "live_map_number": 1,
+      "start_time": 1797873900,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/1win_dota_ru",
+      "games": [
+        {
+          "position": 1,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1885172,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "Winline Star Series - Season 5 2026",
+      "league_id": 5490,
+      "radiant_team": "Daxak Club",
+      "dire_team": "Rostik999 Club",
+      "radiant_team_id": 138719,
+      "dire_team_id": 138720,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 333,
+      "live_map_number": 2,
+      "start_time": 1797870600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/winlinestarseries",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 138719
+        },
+        {
+          "position": 2,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1882306,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "1win Streamers League - #4 2026",
+      "league_id": 5570,
+      "radiant_team": "Stray Team",
+      "dire_team": "gpk Team",
+      "radiant_team_id": 136962,
+      "dire_team_id": 139797,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 108,
+      "live_map_number": 1,
+      "start_time": 1797874800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/stray228",
+      "games": [
+        {
+          "position": 1,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
           "winner_id": null
         },
         {
@@ -195,207 +396,6 @@
           "position": 2,
           "status": "finished",
           "winner_id": 139662
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1885172,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Winline Star Series - Season 5 2026",
-      "league_id": 5490,
-      "radiant_team": "Daxak Club",
-      "dire_team": "Rostik999 Club",
-      "radiant_team_id": 138719,
-      "dire_team_id": 138720,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797870600,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/winlinestarseries",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 138719
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1882306,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "1win Streamers League - #4 2026",
-      "league_id": 5570,
-      "radiant_team": "Stray Team",
-      "dire_team": "gpk Team",
-      "radiant_team_id": 136962,
-      "dire_team_id": 139797,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797873600,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/stray228",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1882307,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "1win Streamers League - #4 2026",
-      "league_id": 5570,
-      "radiant_team": "Stariy bog Team",
-      "dire_team": "Lizok_ssk Team",
-      "radiant_team_id": 136959,
-      "dire_team_id": 139794,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797873900,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/1win_dota_ru",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
         },
         {
           "position": 3,
@@ -607,7 +607,7 @@
     }
   ],
   "meta": {
-    "running_count": 4,
+    "running_count": 6,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 201,
