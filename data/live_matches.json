@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797888799,
-  "generated_at_iso": "2026-12-21T21:33:19.283250+00:00",
+  "generated_at": 1797889379,
+  "generated_at_iso": "2026-12-21T21:42:59.628217+00:00",
   "matches": [
     {
       "match_id": 1882309,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 409,
+      "live_seconds": 989,
       "live_map_number": 2,
       "start_time": 1797883200,
       "series_type": 1,
