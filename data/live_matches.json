@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797866094,
-  "generated_at_iso": "2026-12-21T15:14:54.398256+00:00",
+  "generated_at": 1797866615,
+  "generated_at_iso": "2026-12-21T15:23:35.871830+00:00",
   "matches": [
     {
       "match_id": 1876584,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2566,
+      "live_seconds": 3087,
       "live_map_number": 2,
       "start_time": 1797858900,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2450,
+      "live_seconds": 2971,
       "live_map_number": 2,
       "start_time": 1797858600,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1905,
+      "live_seconds": 2426,
       "live_map_number": 2,
       "start_time": 1797858600,
       "series_type": 1,
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 400,
+      "live_map_number": 2,
       "start_time": 1797863700,
       "series_type": 1,
       "known_picks": 0,
@@ -260,7 +260,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -273,7 +273,7 @@
     {
       "match_id": 1885047,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 5 2026",
       "league_id": 5576,
       "radiant_team": "Troll Division",
@@ -284,8 +284,8 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 246,
+      "live_map_number": 1,
       "start_time": 1797866100,
       "series_type": 1,
       "known_picks": 0,
@@ -322,7 +322,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -942,7 +942,7 @@
     }
   ],
   "meta": {
-    "running_count": 4,
+    "running_count": 5,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 199,
