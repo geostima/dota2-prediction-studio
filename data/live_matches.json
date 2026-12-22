@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797950587,
-  "generated_at_iso": "2026-12-22T14:43:07.987838+00:00",
+  "generated_at": 1797951153,
+  "generated_at_iso": "2026-12-22T14:52:33.539128+00:00",
   "matches": [
     {
       "match_id": 1885174,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2257,
+      "live_seconds": 2823,
       "live_map_number": 2,
       "start_time": 1797944400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1886,
+      "live_seconds": 2452,
       "live_map_number": 2,
       "start_time": 1797942000,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1587,
+      "live_seconds": 2153,
       "live_map_number": 2,
       "start_time": 1797944400,
       "series_type": 1,
@@ -217,7 +217,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 424,
+      "live_seconds": 990,
       "live_map_number": 3,
       "start_time": 1797941400,
       "series_type": 1,
@@ -353,7 +353,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1797951600,
+      "start_time": 1797953400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -385,7 +385,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/epc_en",
+      "match_url": "https://www.kick.com/epc_en",
       "games": [
         {
           "position": 1,
