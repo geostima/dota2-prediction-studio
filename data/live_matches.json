@@ -1,74 +1,7 @@
 {
-  "generated_at": 1797967412,
-  "generated_at_iso": "2026-12-22T19:23:32.700506+00:00",
+  "generated_at": 1797968017,
+  "generated_at_iso": "2026-12-22T19:33:37.162090+00:00",
   "matches": [
-    {
-      "match_id": 1885175,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Winline Star Series - Season 5 2026",
-      "league_id": 5490,
-      "radiant_team": "NS Club",
-      "dire_team": "Rostik999 Club",
-      "radiant_team_id": 138725,
-      "dire_team_id": 138720,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 2631,
-      "live_map_number": 3,
-      "start_time": 1797955200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/winlinestarseries",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 138725
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 138720
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1885033,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2066,
+      "live_seconds": 2671,
       "live_map_number": 1,
       "start_time": 1797965400,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 745,
+      "live_seconds": 1350,
       "live_map_number": 1,
       "start_time": 1797966000,
       "series_type": 1,
@@ -272,7 +205,7 @@
     }
   ],
   "meta": {
-    "running_count": 3,
+    "running_count": 2,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 210,
