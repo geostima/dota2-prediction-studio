@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797943395,
-  "generated_at_iso": "2026-12-22T12:43:15.656073+00:00",
+  "generated_at": 1797943952,
+  "generated_at_iso": "2026-12-22T12:52:33.075746+00:00",
   "matches": [
     {
       "match_id": 1885048,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1817,
+      "live_seconds": 2374,
       "live_map_number": 1,
       "start_time": 1797941400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1319,
+      "live_seconds": 1877,
       "live_map_number": 1,
       "start_time": 1797942000,
       "series_type": 1,
