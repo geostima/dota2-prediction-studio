@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797975185,
-  "generated_at_iso": "2026-12-22T21:33:05.684630+00:00",
+  "generated_at": 1797975761,
+  "generated_at_iso": "2026-12-22T21:42:41.871968+00:00",
   "matches": [
     {
       "match_id": 1885163,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 353,
+      "live_seconds": 929,
       "live_map_number": 2,
       "start_time": 1797970200,
       "series_type": 1,
