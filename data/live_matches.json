@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797953631,
-  "generated_at_iso": "2026-12-22T15:33:51.665060+00:00",
+  "generated_at": 1797954164,
+  "generated_at_iso": "2026-12-22T15:42:44.353705+00:00",
   "matches": [
     {
       "match_id": 1885048,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 3468,
+      "live_seconds": 4001,
       "live_map_number": 3,
       "start_time": 1797941400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 2394,
+      "live_seconds": 2927,
       "live_map_number": 3,
       "start_time": 1797944400,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1632,
+      "live_seconds": 2165,
       "live_map_number": 3,
       "start_time": 1797942000,
       "series_type": 1,
@@ -204,73 +204,6 @@
       ]
     },
     {
-      "match_id": 1885049,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "Esports Pro Circuit - Season 5 2026",
-      "league_id": 5576,
-      "radiant_team": "potn9ki",
-      "dire_team": "V",
-      "radiant_team_id": 129222,
-      "dire_team_id": 139662,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797953400,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.kick.com/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
       "match_id": 1885176,
       "source": "pandascore",
       "status": "upcoming",
@@ -318,7 +251,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/winlinestarseries",
+      "match_url": "",
       "games": [
         {
           "position": 1,
@@ -405,6 +338,73 @@
       ]
     },
     {
+      "match_id": 1885049,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "Esports Pro Circuit - Season 5 2026",
+      "league_id": 5576,
+      "radiant_team": "potn9ki",
+      "dire_team": "V",
+      "radiant_team_id": 129222,
+      "dire_team_id": 139662,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1797955200,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.kick.com/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
       "match_id": 1882311,
       "source": "pandascore",
       "status": "upcoming",
@@ -452,7 +452,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/1win_sl_dota",
+      "match_url": "https://www.twitch.tv/1win_dota_ru",
       "games": [
         {
           "position": 1,
