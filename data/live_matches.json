@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797956193,
-  "generated_at_iso": "2026-12-22T16:16:33.301879+00:00",
+  "generated_at": 1797956744,
+  "generated_at_iso": "2026-12-22T16:25:45.476686+00:00",
   "matches": [
     {
       "match_id": 1885049,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 824,
+      "live_seconds": 1375,
       "live_map_number": 1,
       "start_time": 1797955200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 668,
+      "live_seconds": 1219,
       "live_map_number": 1,
       "start_time": 1797955200,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 594,
+      "live_seconds": 1145,
       "live_map_number": 1,
       "start_time": 1797955200,
       "series_type": 1,
@@ -189,73 +189,6 @@
         {
           "position": 1,
           "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1885176,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "Winline Star Series - Season 5 2026",
-      "league_id": 5490,
-      "radiant_team": "Koma Club",
-      "dire_team": "Cooman Club",
-      "radiant_team_id": 139811,
-      "dire_team_id": 139233,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1797955200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
           "winner_id": null
         },
         {
@@ -553,7 +486,7 @@
     "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
-    "citoapi_calls_this_month": 208,
+    "citoapi_calls_this_month": 210,
     "errors": []
   }
 }
