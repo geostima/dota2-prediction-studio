@@ -1,141 +1,7 @@
 {
-  "generated_at": 1798033363,
-  "generated_at_iso": "2026-12-23T13:42:43.385092+00:00",
+  "generated_at": 1798033950,
+  "generated_at_iso": "2026-12-23T13:52:30.677851+00:00",
   "matches": [
-    {
-      "match_id": 1872355,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "Level UP",
-      "dire_team": "ggsel",
-      "radiant_team_id": 1948,
-      "dire_team_id": 139808,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2551,
-      "live_map_number": 2,
-      "start_time": 1798027200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/cisdota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139808
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1876602,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "EPL Masters - Season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "Inner Circle x Insanity",
-      "dire_team": "MODUS",
-      "radiant_team_id": 137417,
-      "dire_team_id": 138442,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2236,
-      "live_map_number": 1,
-      "start_time": 1798030800,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1885164,
       "source": "pandascore",
@@ -150,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2022,
+      "live_seconds": 2609,
       "live_map_number": 1,
       "start_time": 1798031400,
       "series_type": 1,
@@ -217,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1325,
+      "live_seconds": 1912,
       "live_map_number": 2,
       "start_time": 1798027800,
       "series_type": 1,
@@ -271,22 +137,22 @@
       ]
     },
     {
-      "match_id": 1872356,
+      "match_id": 1872355,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "CIS Battle - Season 5 2026",
       "league_id": 5425,
-      "radiant_team": "Yellow Submarine",
+      "radiant_team": "Level UP",
       "dire_team": "ggsel",
-      "radiant_team_id": 1931,
+      "radiant_team_id": 1948,
       "dire_team_id": 139808,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png",
       "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
+      "radiant_score": 1,
+      "dire_score": 1,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1798034400,
+      "start_time": 1798027200,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -322,8 +188,75 @@
       "games": [
         {
           "position": 1,
+          "status": "finished",
+          "winner_id": 139808
+        },
+        {
+          "position": 2,
+          "status": "finished",
+          "winner_id": 1948
+        },
+        {
+          "position": 3,
           "status": "not_started",
           "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1876602,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "EPL Masters - Season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "Inner Circle x Insanity",
+      "dire_team": "MODUS",
+      "radiant_team_id": 137417,
+      "dire_team_id": 138442,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798030800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 138442
         },
         {
           "position": 2,
@@ -386,6 +319,73 @@
         ""
       ],
       "match_url": "https://kick.com/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872356,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "Yellow Submarine",
+      "dire_team": "ggsel",
+      "radiant_team_id": 1931,
+      "dire_team_id": 139808,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798038000,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
         {
           "position": 1,
