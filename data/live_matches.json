@@ -1,74 +1,7 @@
 {
-  "generated_at": 1798053826,
-  "generated_at_iso": "2026-12-23T19:23:46.720728+00:00",
+  "generated_at": 1798054417,
+  "generated_at_iso": "2026-12-23T19:33:37.575555+00:00",
   "matches": [
-    {
-      "match_id": 1885165,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Winline Star Series - Season 5 2026",
-      "league_id": 5490,
-      "radiant_team": "Recrent Club",
-      "dire_team": "Rostikfacekid Club",
-      "radiant_team_id": 139232,
-      "dire_team_id": 138721,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 4543,
-      "live_map_number": 3,
-      "start_time": 1798041600,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/recrent",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139232
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 138721
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1885178,
       "source": "pandascore",
@@ -117,7 +50,7 @@
         "",
         ""
       ],
-      "match_url": "",
+      "match_url": "https://www.twitch.tv/blindzonexgod",
       "games": [
         {
           "position": 1,
@@ -205,7 +138,7 @@
     }
   ],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 221,
