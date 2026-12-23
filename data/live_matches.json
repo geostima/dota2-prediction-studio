@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798026163,
-  "generated_at_iso": "2026-12-23T11:42:43.396206+00:00",
+  "generated_at": 1798026746,
+  "generated_at_iso": "2026-12-23T11:52:26.729180+00:00",
   "matches": [
     {
       "match_id": 1885177,
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 514,
+      "live_map_number": 2,
       "start_time": 1798020600,
       "series_type": 1,
       "known_picks": 0,
@@ -59,7 +59,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
