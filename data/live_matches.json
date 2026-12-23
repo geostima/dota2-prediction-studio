@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798059918,
-  "generated_at_iso": "2026-12-23T21:05:18.109969+00:00",
+  "generated_at": 1798060411,
+  "generated_at_iso": "2026-12-23T21:13:31.689589+00:00",
   "matches": [
     {
       "match_id": 1885178,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 232,
+      "live_seconds": 725,
       "live_map_number": 2,
       "start_time": 1798055100,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 230,
+      "live_seconds": 723,
       "live_map_number": 2,
       "start_time": 1798056000,
       "series_type": 1,
