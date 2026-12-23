@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798013281,
-  "generated_at_iso": "2026-12-23T08:08:02.577636+00:00",
+  "generated_at": 1798013956,
+  "generated_at_iso": "2026-12-23T08:19:17.033328+00:00",
   "matches": [
     {
       "match_id": 1872354,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 197,
+      "live_seconds": 872,
       "live_map_number": 1,
       "start_time": 1798012800,
       "series_type": 1,
