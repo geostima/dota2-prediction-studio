@@ -1,74 +1,7 @@
 {
-  "generated_at": 1798035941,
-  "generated_at_iso": "2026-12-23T14:25:41.649061+00:00",
+  "generated_at": 1798036452,
+  "generated_at_iso": "2026-12-23T14:34:12.586434+00:00",
   "matches": [
-    {
-      "match_id": 1885040,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 5 2026",
-      "league_id": 5576,
-      "radiant_team": "Team Lynx",
-      "dire_team": "Legends Gaming",
-      "radiant_team_id": 136531,
-      "dire_team_id": 139664,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-      "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 3903,
-      "live_map_number": 2,
-      "start_time": 1798027800,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 136531
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1872355,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1910,
+      "live_seconds": 2421,
       "live_map_number": 3,
       "start_time": 1798027200,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1119,
+      "live_seconds": 1630,
       "live_map_number": 2,
       "start_time": 1798030800,
       "series_type": 1,
@@ -217,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 965,
+      "live_seconds": 1476,
       "live_map_number": 2,
       "start_time": 1798031400,
       "series_type": 1,
@@ -808,7 +741,7 @@
     }
   ],
   "meta": {
-    "running_count": 4,
+    "running_count": 3,
     "upcoming_count": 50,
     "past_count": 30,
     "citoapi_calls_this_month": 218,
