@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798103172,
-  "generated_at_iso": "2026-12-24T09:06:12.389820+00:00",
+  "generated_at": 1798103756,
+  "generated_at_iso": "2026-12-24T09:15:56.088826+00:00",
   "matches": [
     {
       "match_id": 1872358,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3734,
+      "live_seconds": 4318,
       "live_map_number": 1,
       "start_time": 1798099200,
       "series_type": 1,
