@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798108954,
-  "generated_at_iso": "2026-12-24T10:42:34.072488+00:00",
+  "generated_at": 1798109559,
+  "generated_at_iso": "2026-12-24T10:52:39.528826+00:00",
   "matches": [
     {
       "match_id": 1885052,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2123,
+      "live_seconds": 2728,
       "live_map_number": 2,
       "start_time": 1798102800,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2082,
+      "live_seconds": 2687,
       "live_map_number": 1,
       "start_time": 1798106400,
       "series_type": 1,
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 345,
+      "live_map_number": 3,
       "start_time": 1798099200,
       "series_type": 1,
       "known_picks": 0,
@@ -198,7 +198,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
