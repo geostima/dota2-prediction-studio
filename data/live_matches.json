@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798129551,
-  "generated_at_iso": "2026-12-24T16:25:51.869962+00:00",
+  "generated_at": 1798130063,
+  "generated_at_iso": "2026-12-24T16:34:23.990554+00:00",
   "matches": [
     {
       "match_id": 1885168,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1300,
+      "live_seconds": 1812,
       "live_map_number": 1,
       "start_time": 1798128000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 875,
+      "live_seconds": 1387,
       "live_map_number": 1,
       "start_time": 1798128600,
       "series_type": 1,
@@ -152,7 +152,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1798129800,
+      "start_time": 1798130400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
