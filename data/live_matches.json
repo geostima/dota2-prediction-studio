@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798124731,
-  "generated_at_iso": "2026-12-24T15:05:31.969718+00:00",
+  "generated_at": 1798125341,
+  "generated_at_iso": "2026-12-24T15:15:41.326559+00:00",
   "matches": [
     {
       "match_id": 1885167,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2979,
+      "live_seconds": 3589,
       "live_map_number": 2,
       "start_time": 1798117200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2087,
+      "live_seconds": 2697,
       "live_map_number": 2,
       "start_time": 1798117200,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1813,
+      "live_seconds": 2423,
       "live_map_number": 3,
       "start_time": 1798114800,
       "series_type": 1,
@@ -217,7 +217,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 1449,
+      "live_seconds": 2059,
       "live_map_number": 2,
       "start_time": 1798117200,
       "series_type": 1,
@@ -284,8 +284,8 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 183,
+      "live_map_number": 2,
       "start_time": 1798120800,
       "series_type": 1,
       "known_picks": 0,
@@ -327,7 +327,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
