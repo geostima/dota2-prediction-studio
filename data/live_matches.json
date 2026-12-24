@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798130574,
-  "generated_at_iso": "2026-12-24T16:42:54.899503+00:00",
+  "generated_at": 1798131150,
+  "generated_at_iso": "2026-12-24T16:52:30.127339+00:00",
   "matches": [
     {
       "match_id": 1885168,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2323,
+      "live_seconds": 2899,
       "live_map_number": 1,
       "start_time": 1798128000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1898,
+      "live_seconds": 2474,
       "live_map_number": 1,
       "start_time": 1798128600,
       "series_type": 1,
@@ -139,7 +139,7 @@
     {
       "match_id": 1876605,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "EPL Masters - Season 4 2026",
       "league_id": 5544,
       "radiant_team": "Froglings",
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 487,
+      "live_map_number": 1,
       "start_time": 1798130400,
       "series_type": 1,
       "known_picks": 0,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -473,8 +473,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 40,
+    "running_count": 3,
+    "upcoming_count": 39,
     "past_count": 30,
     "citoapi_calls_this_month": 231,
     "errors": []
