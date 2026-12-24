@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798120375,
-  "generated_at_iso": "2026-12-24T13:52:55.504858+00:00",
+  "generated_at": 1798121180,
+  "generated_at_iso": "2026-12-24T14:06:20.683757+00:00",
   "matches": [
     {
       "match_id": 1876604,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2954,
+      "live_seconds": 3759,
       "live_map_number": 1,
       "start_time": 1798117200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2910,
+      "live_seconds": 3715,
       "live_map_number": 1,
       "start_time": 1798117200,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2907,
+      "live_seconds": 3712,
       "live_map_number": 1,
       "start_time": 1798117200,
       "series_type": 1,
@@ -217,7 +217,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2121,
+      "live_seconds": 2926,
       "live_map_number": 2,
       "start_time": 1798114800,
       "series_type": 1,
@@ -273,7 +273,7 @@
     {
       "match_id": 1872359,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "CIS Battle - Season 5 2026",
       "league_id": 5425,
       "radiant_team": "MODUS",
@@ -284,8 +284,8 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 9,
+      "live_map_number": 1,
       "start_time": 1798120800,
       "series_type": 1,
       "known_picks": 0,
@@ -322,7 +322,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -875,8 +875,8 @@
     }
   ],
   "meta": {
-    "running_count": 4,
-    "upcoming_count": 44,
+    "running_count": 5,
+    "upcoming_count": 43,
     "past_count": 30,
     "citoapi_calls_this_month": 228,
     "errors": []
