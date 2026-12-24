@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798132457,
-  "generated_at_iso": "2026-12-24T17:14:17.303397+00:00",
+  "generated_at": 1798132966,
+  "generated_at_iso": "2026-12-24T17:22:46.258505+00:00",
   "matches": [
     {
       "match_id": 1876605,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1794,
+      "live_seconds": 2303,
       "live_map_number": 1,
       "start_time": 1798130400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 509,
+      "live_seconds": 1018,
       "live_map_number": 1,
       "start_time": 1798131600,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 47,
+      "live_seconds": 556,
       "live_map_number": 2,
       "start_time": 1798128000,
       "series_type": 1,
@@ -217,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 252,
+      "live_map_number": 2,
       "start_time": 1798128600,
       "series_type": 1,
       "known_picks": 0,
@@ -260,7 +260,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
