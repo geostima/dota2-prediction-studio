@@ -1,7 +1,75 @@
 {
-  "generated_at": 1798077144,
-  "generated_at_iso": "2026-12-24T01:52:24.227155+00:00",
-  "matches": [],
+  "generated_at": 1798078077,
+  "generated_at_iso": "2026-12-24T02:07:57.411393+00:00",
+  "matches": [
+    {
+      "match_id": 1872358,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "Spirit Academy",
+      "dire_team": "4Pirates",
+      "radiant_team_id": 137540,
+      "dire_team_id": 135855,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798099200,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/cisdota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    }
+  ],
   "meta": {
     "running_count": 0,
     "upcoming_count": 50,
