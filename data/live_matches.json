@@ -1,74 +1,7 @@
 {
-  "generated_at": 1798233264,
-  "generated_at_iso": "2026-12-25T21:14:24.360513+00:00",
+  "generated_at": 1798233834,
+  "generated_at_iso": "2026-12-25T21:23:54.057282+00:00",
   "matches": [
-    {
-      "match_id": 1894328,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Winline Star Series - Season 5 2026",
-      "league_id": 5490,
-      "radiant_team": "Rostikfacekid Club",
-      "dire_team": "Stariy Bog Club",
-      "radiant_team_id": 138721,
-      "dire_team_id": 138727,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2487,
-      "live_map_number": 2,
-      "start_time": 1798225800,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/winlinestarseries",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 138727
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876610,
       "source": "pandascore",
@@ -128,6 +61,73 @@
           "position": 2,
           "status": "finished",
           "winner_id": 139339
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1894328,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "Winline Star Series - Season 5 2026",
+      "league_id": 5490,
+      "radiant_team": "Rostikfacekid Club",
+      "dire_team": "Stariy Bog Club",
+      "radiant_team_id": 138721,
+      "dire_team_id": 138727,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
+      "radiant_score": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798225800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/winlinestarseries",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 138727
+        },
+        {
+          "position": 2,
+          "status": "finished",
+          "winner_id": 138721
         },
         {
           "position": 3,
