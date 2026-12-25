@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798200500,
-  "generated_at_iso": "2026-12-25T12:08:20.697857+00:00",
+  "generated_at": 1798201190,
+  "generated_at_iso": "2026-12-25T12:19:50.830111+00:00",
   "matches": [
     {
       "match_id": 1876607,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 3765,
+      "live_seconds": 4455,
       "live_map_number": 2,
       "start_time": 1798192800,
       "series_type": 1,
@@ -72,7 +72,7 @@
     {
       "match_id": 1885037,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 5 2026",
       "league_id": 5576,
       "radiant_team": "Spirit Academy",
@@ -83,9 +83,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798200000,
+      "live_seconds": 421,
+      "live_map_number": 1,
+      "start_time": 1798200600,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -121,7 +121,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -741,8 +741,8 @@
     }
   ],
   "meta": {
-    "running_count": 1,
-    "upcoming_count": 40,
+    "running_count": 2,
+    "upcoming_count": 39,
     "past_count": 30,
     "citoapi_calls_this_month": 236,
     "errors": []
