@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798195963,
-  "generated_at_iso": "2026-12-25T10:52:43.623811+00:00",
+  "generated_at": 1798196720,
+  "generated_at_iso": "2026-12-25T11:05:20.836217+00:00",
   "matches": [
     {
       "match_id": 1876607,
@@ -15,9 +15,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2759,
-      "live_map_number": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1798192800,
       "series_type": 1,
       "known_picks": 0,
@@ -54,8 +54,8 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139340
         },
         {
           "position": 2,
@@ -606,22 +606,22 @@
       ]
     },
     {
-      "match_id": 1872328,
+      "match_id": 1872333,
       "source": "pandascore",
-      "status": "ended",
+      "status": "upcoming",
       "league_name": "CIS Battle - Season 5 2026",
       "league_id": 5425,
-      "radiant_team": "Yellow Submarine",
-      "dire_team": "Level UP",
-      "radiant_team_id": 1931,
-      "dire_team_id": 1948,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png",
+      "radiant_team": "Zero Tenacity",
+      "dire_team": "Monaspa",
+      "radiant_team_id": 135854,
+      "dire_team_id": 129880,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1798196400,
+      "start_time": 1798218000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -675,7 +675,7 @@
   ],
   "meta": {
     "running_count": 1,
-    "upcoming_count": 41,
+    "upcoming_count": 40,
     "past_count": 30,
     "citoapi_calls_this_month": 236,
     "errors": []
