@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798218818,
-  "generated_at_iso": "2026-12-25T17:13:38.375968+00:00",
+  "generated_at": 1798219393,
+  "generated_at_iso": "2026-12-25T17:23:13.852959+00:00",
   "matches": [
     {
       "match_id": 1894331,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 80,
+      "live_seconds": 655,
       "live_map_number": 2,
       "start_time": 1798215000,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 28,
+      "live_seconds": 603,
       "live_map_number": 2,
       "start_time": 1798214400,
       "series_type": 1,
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 397,
+      "live_map_number": 2,
       "start_time": 1798214400,
       "series_type": 1,
       "known_picks": 0,
@@ -193,7 +193,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -219,7 +219,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1798218000,
+      "start_time": 1798223400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
