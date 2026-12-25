@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798217547,
-  "generated_at_iso": "2026-12-25T16:52:27.149351+00:00",
+  "generated_at": 1798218322,
+  "generated_at_iso": "2026-12-25T17:05:22.901494+00:00",
   "matches": [
     {
       "match_id": 1872360,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3016,
+      "live_seconds": 3791,
       "live_map_number": 1,
       "start_time": 1798214400,
       "series_type": 1,
@@ -82,9 +82,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2941,
-      "live_map_number": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1798214400,
       "series_type": 1,
       "known_picks": 0,
@@ -121,8 +121,8 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 1699
         },
         {
           "position": 2,
@@ -149,9 +149,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2546,
-      "live_map_number": 1,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1798215000,
       "series_type": 1,
       "known_picks": 0,
@@ -188,8 +188,8 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 138725
         },
         {
           "position": 2,
