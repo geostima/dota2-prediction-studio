@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798193684,
-  "generated_at_iso": "2026-12-25T10:14:44.533296+00:00",
+  "generated_at": 1798194188,
+  "generated_at_iso": "2026-12-25T10:23:08.253320+00:00",
   "matches": [
     {
       "match_id": 1876607,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 480,
+      "live_seconds": 984,
       "live_map_number": 1,
       "start_time": 1798192800,
       "series_type": 1,
@@ -405,16 +405,16 @@
       ]
     },
     {
-      "match_id": 1894328,
+      "match_id": 1894331,
       "source": "pandascore",
       "status": "upcoming",
       "league_name": "Winline Star Series - Season 5 2026",
       "league_id": 5490,
-      "radiant_team": "Rostikfacekid Club",
+      "radiant_team": "Rostik999 Club",
       "dire_team": "TBD",
-      "radiant_team_id": 138721,
+      "radiant_team_id": 138720,
       "dire_team_id": null,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": null,
