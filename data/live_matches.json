@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798225485,
-  "generated_at_iso": "2026-12-25T19:04:45.584294+00:00",
+  "generated_at": 1798225984,
+  "generated_at_iso": "2026-12-25T19:13:04.971281+00:00",
   "matches": [
     {
       "match_id": 1872360,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1856,
+      "live_seconds": 2355,
       "live_map_number": 3,
       "start_time": 1798214400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 17,
+      "live_seconds": 516,
       "live_map_number": 1,
       "start_time": 1798225200,
       "series_type": 1,
@@ -139,7 +139,7 @@
     {
       "match_id": 1894328,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Winline Star Series - Season 5 2026",
       "league_id": 5490,
       "radiant_team": "Rostikfacekid Club",
@@ -150,9 +150,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798225200,
+      "live_seconds": 43,
+      "live_map_number": 1,
+      "start_time": 1798225800,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -272,8 +272,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 30,
+    "running_count": 3,
+    "upcoming_count": 29,
     "past_count": 30,
     "citoapi_calls_this_month": 241,
     "errors": []
