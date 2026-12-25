@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798221162,
-  "generated_at_iso": "2026-12-25T17:52:42.153746+00:00",
+  "generated_at": 1798222025,
+  "generated_at_iso": "2026-12-25T18:07:05.749406+00:00",
   "matches": [
     {
       "match_id": 1894331,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2424,
+      "live_seconds": 3287,
       "live_map_number": 2,
       "start_time": 1798215000,
       "series_type": 1,
@@ -70,73 +70,6 @@
       ]
     },
     {
-      "match_id": 1876608,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "EPL Masters - Season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "Kalmychata",
-      "dire_team": "Natus Vincere",
-      "radiant_team_id": 134208,
-      "dire_team_id": 1699,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2372,
-      "live_map_number": 2,
-      "start_time": 1798214400,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 1699
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
       "match_id": 1872360,
       "source": "pandascore",
       "status": "live",
@@ -150,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2166,
+      "live_seconds": 3029,
       "live_map_number": 2,
       "start_time": 1798214400,
       "series_type": 1,
@@ -403,78 +336,11 @@
           "winner_id": null
         }
       ]
-    },
-    {
-      "match_id": 1885039,
-      "source": "pandascore",
-      "status": "ended",
-      "league_name": "Esports Pro Circuit - Season 5 2026",
-      "league_id": 5576,
-      "radiant_team": "Legends Gaming",
-      "dire_team": "Pandilo Brothers",
-      "radiant_team_id": 139664,
-      "dire_team_id": 139809,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798221600,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
     }
   ],
   "meta": {
-    "running_count": 3,
-    "upcoming_count": 32,
+    "running_count": 2,
+    "upcoming_count": 31,
     "past_count": 30,
     "citoapi_calls_this_month": 241,
     "errors": []
