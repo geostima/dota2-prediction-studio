@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798214776,
-  "generated_at_iso": "2026-12-25T16:06:16.028066+00:00",
+  "generated_at": 1798215368,
+  "generated_at_iso": "2026-12-25T16:16:08.495739+00:00",
   "matches": [
     {
       "match_id": 1872360,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 245,
+      "live_seconds": 837,
       "live_map_number": 1,
       "start_time": 1798214400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 170,
+      "live_seconds": 762,
       "live_map_number": 1,
       "start_time": 1798214400,
       "series_type": 1,
@@ -139,7 +139,7 @@
     {
       "match_id": 1894331,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Winline Star Series - Season 5 2026",
       "league_id": 5490,
       "radiant_team": "Rostik999 Club",
@@ -150,9 +150,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798214400,
+      "live_seconds": 367,
+      "live_map_number": 1,
+      "start_time": 1798215000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -473,8 +473,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 33,
+    "running_count": 3,
+    "upcoming_count": 32,
     "past_count": 30,
     "citoapi_calls_this_month": 238,
     "errors": []
