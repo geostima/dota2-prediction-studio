@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798307562,
-  "generated_at_iso": "2026-12-26T17:52:42.408224+00:00",
+  "generated_at": 1798308370,
+  "generated_at_iso": "2026-12-26T18:06:10.994607+00:00",
   "matches": [
     {
       "match_id": 1894332,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2491,
+      "live_seconds": 3299,
       "live_map_number": 2,
       "start_time": 1798300800,
       "series_type": 1,
@@ -70,6 +70,73 @@
       ]
     },
     {
+      "match_id": 1872370,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "MODUS",
+      "dire_team": "ggsel",
+      "radiant_team_id": 138442,
+      "dire_team_id": 139808,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 461,
+      "live_map_number": 1,
+      "start_time": 1798308000,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/cisdota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
       "match_id": 1876611,
       "source": "pandascore",
       "status": "live",
@@ -82,9 +149,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 1,
-      "dire_score": 0,
-      "live_seconds": 2278,
-      "live_map_number": 2,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1798301400,
       "series_type": 1,
       "known_picks": 0,
@@ -126,75 +193,8 @@
         },
         {
           "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1872370,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "MODUS",
-      "dire_team": "ggsel",
-      "radiant_team_id": 138442,
-      "dire_team_id": 139808,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798308000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/cisdota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 1931
         },
         {
           "position": 3,
@@ -205,8 +205,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 26,
+    "running_count": 3,
+    "upcoming_count": 25,
     "past_count": 30,
     "citoapi_calls_this_month": 253,
     "errors": []
