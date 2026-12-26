@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798270412,
-  "generated_at_iso": "2026-12-26T07:33:32.786706+00:00",
+  "generated_at": 1798270964,
+  "generated_at_iso": "2026-12-26T07:42:44.053238+00:00",
   "matches": [
     {
       "match_id": 1872191,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 745,
+      "live_seconds": 1297,
       "live_map_number": 3,
       "start_time": 1798261200,
       "series_type": 1,
@@ -184,7 +184,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.douyu.com/30",
+      "match_url": "https://www.twitch.tv/bkop",
       "games": [
         {
           "position": 1,
