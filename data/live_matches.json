@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798277612,
-  "generated_at_iso": "2026-12-26T09:33:32.566349+00:00",
+  "generated_at": 1798278170,
+  "generated_at_iso": "2026-12-26T09:42:50.977228+00:00",
   "matches": [
     {
       "match_id": 1872186,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2569,
+      "live_seconds": 3127,
       "live_map_number": 1,
       "start_time": 1798274700,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 711,
+      "live_seconds": 1269,
       "live_map_number": 1,
       "start_time": 1798276800,
       "series_type": 1,
@@ -150,8 +150,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 235,
+      "live_map_number": 2,
       "start_time": 1798272000,
       "series_type": 1,
       "known_picks": 0,
@@ -193,7 +193,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
