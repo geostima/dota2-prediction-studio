@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798297487,
-  "generated_at_iso": "2026-12-26T15:04:47.771243+00:00",
+  "generated_at": 1798297962,
+  "generated_at_iso": "2026-12-26T15:12:42.661679+00:00",
   "matches": [
     {
       "match_id": 1872369,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2748,
+      "live_seconds": 3223,
       "live_map_number": 1,
       "start_time": 1798295400,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 385,
+      "live_map_number": 2,
       "start_time": 1798293600,
       "series_type": 1,
       "known_picks": 0,
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
