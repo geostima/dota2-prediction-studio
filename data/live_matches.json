@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798278750,
-  "generated_at_iso": "2026-12-26T09:52:30.657716+00:00",
+  "generated_at": 1798279518,
+  "generated_at_iso": "2026-12-26T10:05:18.218373+00:00",
   "matches": [
     {
       "match_id": 1896203,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1849,
+      "live_seconds": 2617,
       "live_map_number": 1,
       "start_time": 1798276800,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 815,
+      "live_seconds": 1583,
       "live_map_number": 2,
       "start_time": 1798272000,
       "series_type": 1,
@@ -137,6 +137,73 @@
       ]
     },
     {
+      "match_id": 1876612,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "EPL Masters - Season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "RISE",
+      "dire_team": "Froglings",
+      "radiant_team_id": 139671,
+      "dire_team_id": 139517,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 273,
+      "live_map_number": 1,
+      "start_time": 1798279200,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
       "match_id": 1872186,
       "source": "pandascore",
       "status": "live",
@@ -150,8 +217,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 220,
+      "live_map_number": 2,
       "start_time": 1798274700,
       "series_type": 1,
       "known_picks": 0,
@@ -193,74 +260,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1876612,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "EPL Masters - Season 4 2026",
-      "league_id": 5544,
-      "radiant_team": "RISE",
-      "dire_team": "Froglings",
-      "radiant_team_id": 139671,
-      "dire_team_id": 139517,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798279200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epldota_en2",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -671,11 +671,145 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1894333,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "Winline Star Series - Season 5 2026",
+      "league_id": 5490,
+      "radiant_team": "NS Club",
+      "dire_team": "Stariy Bog Club",
+      "radiant_team_id": 138725,
+      "dire_team_id": 138727,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798300800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/winlinestarseries",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1876611,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "EPL Masters - Season 4 2026",
+      "league_id": 5544,
+      "radiant_team": "Kalmychata",
+      "dire_team": "Yellow Submarine",
+      "radiant_team_id": 134208,
+      "dire_team_id": 1931,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798300800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epldota_en2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
-    "running_count": 3,
-    "upcoming_count": 36,
+    "running_count": 4,
+    "upcoming_count": 35,
     "past_count": 30,
     "citoapi_calls_this_month": 249,
     "errors": []
