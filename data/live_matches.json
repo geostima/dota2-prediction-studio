@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798298559,
-  "generated_at_iso": "2026-12-26T15:22:39.642665+00:00",
+  "generated_at": 1798299197,
+  "generated_at_iso": "2026-12-26T15:33:17.122564+00:00",
   "matches": [
     {
       "match_id": 1876614,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 982,
+      "live_seconds": 1620,
       "live_map_number": 2,
       "start_time": 1798293600,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 303,
+      "live_map_number": 2,
       "start_time": 1798295400,
       "series_type": 1,
       "known_picks": 0,
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -139,7 +139,7 @@
     {
       "match_id": 1896212,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 5 2026",
       "league_id": 5576,
       "radiant_team": "V",
@@ -150,9 +150,9 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798298100,
+      "live_seconds": 198,
+      "live_map_number": 1,
+      "start_time": 1798299000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -406,8 +406,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 29,
+    "running_count": 3,
+    "upcoming_count": 28,
     "past_count": 30,
     "citoapi_calls_this_month": 251,
     "errors": []
