@@ -1,141 +1,7 @@
 {
-  "generated_at": 1798294963,
-  "generated_at_iso": "2026-12-26T14:22:43.390455+00:00",
+  "generated_at": 1798295583,
+  "generated_at_iso": "2026-12-26T14:33:03.099320+00:00",
   "matches": [
-    {
-      "match_id": 1896204,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 5 2026",
-      "league_id": 5576,
-      "radiant_team": "Eclipse",
-      "dire_team": "Team Synapse",
-      "radiant_team_id": 139814,
-      "dire_team_id": 139124,
-      "radiant_logo_url": "",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2854,
-      "live_map_number": 2,
-      "start_time": 1798288200,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139124
-        },
-        {
-          "position": 2,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1872192,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "ESL Challenger China - Season 4 2026",
-      "league_id": 5477,
-      "radiant_team": "Team Resilience",
-      "dire_team": "Team Tidebound",
-      "radiant_team_id": 138494,
-      "dire_team_id": 136140,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 2730,
-      "live_map_number": 3,
-      "start_time": 1798284900,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/bkop",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 136140
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 138494
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1876614,
       "source": "pandascore",
@@ -150,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1529,
+      "live_seconds": 2149,
       "live_map_number": 1,
       "start_time": 1798293600,
       "series_type": 1,
@@ -217,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1056,
+      "live_seconds": 1676,
       "live_map_number": 2,
       "start_time": 1798293300,
       "series_type": 1,
@@ -284,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 224,
+      "live_seconds": 844,
       "live_map_number": 1,
       "start_time": 1798295400,
       "series_type": 1,
@@ -607,7 +473,7 @@
     }
   ],
   "meta": {
-    "running_count": 5,
+    "running_count": 3,
     "upcoming_count": 29,
     "past_count": 30,
     "citoapi_calls_this_month": 251,
