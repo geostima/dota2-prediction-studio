@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798311151,
-  "generated_at_iso": "2026-12-26T18:52:31.367470+00:00",
+  "generated_at": 1798311865,
+  "generated_at_iso": "2026-12-26T19:04:25.862833+00:00",
   "matches": [
     {
       "match_id": 1876611,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1710,
+      "live_seconds": 2424,
       "live_map_number": 3,
       "start_time": 1798301400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 541,
+      "live_seconds": 1255,
       "live_map_number": 2,
       "start_time": 1798308000,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 422,
+      "live_seconds": 1136,
       "live_map_number": 3,
       "start_time": 1798300800,
       "series_type": 1,
