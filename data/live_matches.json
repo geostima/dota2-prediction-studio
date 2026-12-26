@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798295583,
-  "generated_at_iso": "2026-12-26T14:33:03.099320+00:00",
+  "generated_at": 1798296161,
+  "generated_at_iso": "2026-12-26T14:42:41.599684+00:00",
   "matches": [
     {
       "match_id": 1876614,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2149,
+      "live_seconds": 2727,
       "live_map_number": 1,
       "start_time": 1798293600,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1676,
+      "live_seconds": 2254,
       "live_map_number": 2,
       "start_time": 1798293300,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 844,
+      "live_seconds": 1422,
       "live_map_number": 1,
       "start_time": 1798295400,
       "series_type": 1,
@@ -251,7 +251,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/epc_en",
+      "match_url": "https://kick.com/epc_en",
       "games": [
         {
           "position": 1,
