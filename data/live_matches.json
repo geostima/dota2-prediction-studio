@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798272428,
-  "generated_at_iso": "2026-12-26T08:07:08.386883+00:00",
+  "generated_at": 1798273016,
+  "generated_at_iso": "2026-12-26T08:16:57.056301+00:00",
   "matches": [
     {
       "match_id": 1872367,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 76,
+      "live_seconds": 664,
       "live_map_number": 1,
       "start_time": 1798272000,
       "series_type": 1,
@@ -85,7 +85,7 @@
       "dire_score": 0,
       "live_seconds": 0,
       "live_map_number": 0,
-      "start_time": 1798272000,
+      "start_time": 1798273800,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -117,7 +117,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/bkop",
+      "match_url": "https://www.twitch.tv/kdacast",
       "games": [
         {
           "position": 1,
