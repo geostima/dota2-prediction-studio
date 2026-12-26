@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798294409,
-  "generated_at_iso": "2026-12-26T14:13:29.732745+00:00",
+  "generated_at": 1798294963,
+  "generated_at_iso": "2026-12-26T14:22:43.390455+00:00",
   "matches": [
     {
       "match_id": 1896204,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 2300,
+      "live_seconds": 2854,
       "live_map_number": 2,
       "start_time": 1798288200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 2176,
+      "live_seconds": 2730,
       "live_map_number": 3,
       "start_time": 1798284900,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 975,
+      "live_seconds": 1529,
       "live_map_number": 1,
       "start_time": 1798293600,
       "series_type": 1,
@@ -217,7 +217,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 502,
+      "live_seconds": 1056,
       "live_map_number": 2,
       "start_time": 1798293300,
       "series_type": 1,
@@ -251,7 +251,7 @@
         "",
         ""
       ],
-      "match_url": "",
+      "match_url": "https://www.twitch.tv/winlinestarseries",
       "games": [
         {
           "position": 1,
@@ -273,7 +273,7 @@
     {
       "match_id": 1872369,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "CIS Battle - Season 5 2026",
       "league_id": 5425,
       "radiant_team": "Zero Tenacity",
@@ -284,8 +284,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 224,
+      "live_map_number": 1,
       "start_time": 1798295400,
       "series_type": 1,
       "known_picks": 0,
@@ -322,7 +322,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -607,8 +607,8 @@
     }
   ],
   "meta": {
-    "running_count": 4,
-    "upcoming_count": 30,
+    "running_count": 5,
+    "upcoming_count": 29,
     "past_count": 30,
     "citoapi_calls_this_month": 251,
     "errors": []
