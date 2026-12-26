@@ -1,74 +1,7 @@
 {
-  "generated_at": 1798284793,
-  "generated_at_iso": "2026-12-26T11:33:13.604029+00:00",
+  "generated_at": 1798285355,
+  "generated_at_iso": "2026-12-26T11:42:35.088963+00:00",
   "matches": [
-    {
-      "match_id": 1872367,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "Legends Gaming",
-      "dire_team": "Monaspa",
-      "radiant_team_id": 139664,
-      "dire_team_id": 129880,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
-      "radiant_score": 1,
-      "dire_score": 1,
-      "live_seconds": 2799,
-      "live_map_number": 3,
-      "start_time": 1798272000,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/cisdota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 139664
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 129880
-        },
-        {
-          "position": 3,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1896203,
       "source": "pandascore",
@@ -83,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 1992,
+      "live_seconds": 2554,
       "live_map_number": 2,
       "start_time": 1798276800,
       "series_type": 1,
@@ -150,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 358,
+      "live_seconds": 920,
       "live_map_number": 2,
       "start_time": 1798279200,
       "series_type": 1,
@@ -206,7 +139,7 @@
     {
       "match_id": 1872192,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "ESL Challenger China - Season 4 2026",
       "league_id": 5477,
       "radiant_team": "Team Resilience",
@@ -217,9 +150,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798284600,
+      "live_seconds": 344,
+      "live_map_number": 1,
+      "start_time": 1798284900,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -251,11 +184,11 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/pro_cast2",
+      "match_url": "https://kick.com/bkop",
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -385,7 +318,7 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/epc_en",
+      "match_url": "https://kick.com/epc_en",
       "games": [
         {
           "position": 1,
@@ -876,7 +809,7 @@
   ],
   "meta": {
     "running_count": 3,
-    "upcoming_count": 35,
+    "upcoming_count": 34,
     "past_count": 30,
     "citoapi_calls_this_month": 249,
     "errors": []
