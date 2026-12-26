@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798310565,
-  "generated_at_iso": "2026-12-26T18:42:45.251307+00:00",
+  "generated_at": 1798311151,
+  "generated_at_iso": "2026-12-26T18:52:31.367470+00:00",
   "matches": [
     {
       "match_id": 1876611,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 1124,
+      "live_seconds": 1710,
       "live_map_number": 3,
       "start_time": 1798301400,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 541,
+      "live_map_number": 2,
       "start_time": 1798308000,
       "series_type": 1,
       "known_picks": 0,
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -135,10 +135,77 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1894332,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "Winline Star Series - Season 5 2026",
+      "league_id": 5490,
+      "radiant_team": "Daxak Club",
+      "dire_team": "GPK Club",
+      "radiant_team_id": 138719,
+      "dire_team_id": 139810,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
+      "radiant_score": 1,
+      "dire_score": 1,
+      "live_seconds": 422,
+      "live_map_number": 3,
+      "start_time": 1798300800,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/winlinestarseries",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 139810
+        },
+        {
+          "position": 2,
+          "status": "finished",
+          "winner_id": 138719
+        },
+        {
+          "position": 3,
+          "status": "running",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
-    "running_count": 2,
+    "running_count": 3,
     "upcoming_count": 25,
     "past_count": 30,
     "citoapi_calls_this_month": 253,
