@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798268784,
-  "generated_at_iso": "2026-12-26T07:06:24.534687+00:00",
+  "generated_at": 1798269320,
+  "generated_at_iso": "2026-12-26T07:15:20.591824+00:00",
   "matches": [
     {
       "match_id": 1872191,
@@ -14,10 +14,10 @@
       "dire_team_id": 138494,
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137428/219px_cloud_rising_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
-      "radiant_score": 0,
+      "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 3498,
-      "live_map_number": 2,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1798261200,
       "series_type": 1,
       "known_picks": 0,
@@ -59,8 +59,8 @@
         },
         {
           "position": 2,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 137428
         },
         {
           "position": 3,
