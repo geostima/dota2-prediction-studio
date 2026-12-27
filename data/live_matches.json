@@ -1,87 +1,9 @@
 {
-  "generated_at": 1798403584,
-  "generated_at_iso": "2026-12-27T20:33:04.810007+00:00",
-  "matches": [
-    {
-      "match_id": 1894335,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Winline Star Series - Season 5 2026",
-      "league_id": 5490,
-      "radiant_team": "GPK Club",
-      "dire_team": "Daxak Club",
-      "radiant_team_id": 139810,
-      "dire_team_id": 138719,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
-      "radiant_score": 2,
-      "dire_score": 1,
-      "live_seconds": 3476,
-      "live_map_number": 4,
-      "start_time": 1798387200,
-      "series_type": 2,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/winlinestarseries",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 138719
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 139810
-        },
-        {
-          "position": 3,
-          "status": "finished",
-          "winner_id": 139810
-        },
-        {
-          "position": 4,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 5,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    }
-  ],
+  "generated_at": 1798404156,
+  "generated_at_iso": "2026-12-27T20:42:36.399215+00:00",
+  "matches": [],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 12,
     "past_count": 30,
     "citoapi_calls_this_month": 260,
