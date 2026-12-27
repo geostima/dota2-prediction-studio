@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798402474,
-  "generated_at_iso": "2026-12-27T20:14:34.357954+00:00",
+  "generated_at": 1798403015,
+  "generated_at_iso": "2026-12-27T20:23:36.724752+00:00",
   "matches": [
     {
       "match_id": 1896214,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2407,
+      "live_seconds": 2948,
       "live_map_number": 2,
       "start_time": 1798394400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 2,
       "dire_score": 1,
-      "live_seconds": 2366,
+      "live_seconds": 2907,
       "live_map_number": 4,
       "start_time": 1798387200,
       "series_type": 2,
@@ -151,7 +151,7 @@
     "running_count": 2,
     "upcoming_count": 12,
     "past_count": 30,
-    "citoapi_calls_this_month": 258,
+    "citoapi_calls_this_month": 260,
     "errors": []
   }
 }
