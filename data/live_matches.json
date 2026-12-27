@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798377816,
-  "generated_at_iso": "2026-12-27T13:23:36.931428+00:00",
+  "generated_at": 1798378385,
+  "generated_at_iso": "2026-12-27T13:33:05.946996+00:00",
   "matches": [
     {
       "match_id": 1872193,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 2,
       "dire_score": 1,
-      "live_seconds": 1917,
+      "live_seconds": 2486,
       "live_map_number": 4,
       "start_time": 1798362000,
       "series_type": 2,
@@ -93,7 +93,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1284,
+      "live_seconds": 1853,
       "live_map_number": 1,
       "start_time": 1798376400,
       "series_type": 1,
@@ -160,7 +160,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1078,
+      "live_seconds": 1647,
       "live_map_number": 1,
       "start_time": 1798376400,
       "series_type": 1,
@@ -227,7 +227,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 315,
+      "live_seconds": 884,
       "live_map_number": 2,
       "start_time": 1798373700,
       "series_type": 1,
@@ -294,8 +294,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 251,
+      "live_map_number": 3,
       "start_time": 1798369200,
       "series_type": 1,
       "known_picks": 0,
@@ -342,7 +342,7 @@
         },
         {
           "position": 3,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         }
       ]
