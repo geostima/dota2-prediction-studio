@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798373954,
-  "generated_at_iso": "2026-12-27T12:19:14.062655+00:00",
+  "generated_at": 1798374655,
+  "generated_at_iso": "2026-12-27T12:30:55.029252+00:00",
   "matches": [
     {
       "match_id": 1872193,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 2,
       "dire_score": 0,
-      "live_seconds": 2554,
+      "live_seconds": 3255,
       "live_map_number": 3,
       "start_time": 1798362000,
       "series_type": 2,
@@ -93,7 +93,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 338,
+      "live_seconds": 1039,
       "live_map_number": 2,
       "start_time": 1798369200,
       "series_type": 1,
@@ -160,7 +160,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 53,
+      "live_seconds": 754,
       "live_map_number": 1,
       "start_time": 1798373700,
       "series_type": 1,
