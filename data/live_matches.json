@@ -1,74 +1,7 @@
 {
-  "generated_at": 1798386768,
-  "generated_at_iso": "2026-12-27T15:52:48.067035+00:00",
+  "generated_at": 1798387573,
+  "generated_at_iso": "2026-12-27T16:06:13.364020+00:00",
   "matches": [
-    {
-      "match_id": 1896213,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "Esports Pro Circuit - Season 5 2026",
-      "league_id": 5576,
-      "radiant_team": "Pandilo Brothers",
-      "dire_team": "Troll Division",
-      "radiant_team_id": 139809,
-      "dire_team_id": 139663,
-      "radiant_logo_url": "",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2270,
-      "live_map_number": 1,
-      "start_time": 1798384500,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://kick.com/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "running",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
     {
       "match_id": 1872371,
       "source": "pandascore",
@@ -83,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 665,
+      "live_map_number": 2,
       "start_time": 1798382100,
       "series_type": 1,
       "known_picks": 0,
@@ -126,7 +59,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -139,7 +72,7 @@
     {
       "match_id": 1894335,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Winline Star Series - Season 5 2026",
       "league_id": 5490,
       "radiant_team": "GPK Club",
@@ -150,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 243,
+      "live_map_number": 1,
       "start_time": 1798387200,
       "series_type": 2,
       "known_picks": 0,
@@ -188,7 +121,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -216,7 +149,7 @@
     {
       "match_id": 1876615,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "EPL Masters - Season 4 2026",
       "league_id": 5544,
       "radiant_team": "LEGION",
@@ -227,8 +160,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 62,
+      "live_map_number": 1,
       "start_time": 1798387200,
       "series_type": 1,
       "known_picks": 0,
@@ -265,8 +198,75 @@
       "games": [
         {
           "position": 1,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 2,
           "status": "not_started",
           "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1896213,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "Esports Pro Circuit - Season 5 2026",
+      "league_id": 5576,
+      "radiant_team": "Pandilo Brothers",
+      "dire_team": "Troll Division",
+      "radiant_team_id": 139809,
+      "dire_team_id": 139663,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798384500,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "finished",
+          "winner_id": 139663
         },
         {
           "position": 2,
@@ -416,8 +416,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 16,
+    "running_count": 4,
+    "upcoming_count": 14,
     "past_count": 30,
     "citoapi_calls_this_month": 256,
     "errors": []
