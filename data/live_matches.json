@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798385581,
-  "generated_at_iso": "2026-12-27T15:33:01.127704+00:00",
+  "generated_at": 1798386152,
+  "generated_at_iso": "2026-12-27T15:42:32.527192+00:00",
   "matches": [
     {
       "match_id": 1872371,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 3421,
+      "live_seconds": 3992,
       "live_map_number": 1,
       "start_time": 1798382100,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1083,
+      "live_seconds": 1654,
       "live_map_number": 1,
       "start_time": 1798384500,
       "series_type": 1,
