@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798358835,
-  "generated_at_iso": "2026-12-27T08:07:16.354279+00:00",
+  "generated_at": 1798359467,
+  "generated_at_iso": "2026-12-27T08:17:47.872865+00:00",
   "matches": [
     {
       "match_id": 1872373,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 186,
+      "live_seconds": 818,
       "live_map_number": 1,
       "start_time": 1798358400,
       "series_type": 1,
