@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798389750,
-  "generated_at_iso": "2026-12-27T16:42:30.819785+00:00",
+  "generated_at": 1798390349,
+  "generated_at_iso": "2026-12-27T16:52:29.877426+00:00",
   "matches": [
     {
       "match_id": 1872371,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2842,
+      "live_seconds": 3441,
       "live_map_number": 2,
       "start_time": 1798382100,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2420,
+      "live_seconds": 3019,
       "live_map_number": 1,
       "start_time": 1798387200,
       "series_type": 2,
@@ -158,10 +158,10 @@
       "dire_team_id": 1931,
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
-      "radiant_score": 0,
+      "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2239,
-      "live_map_number": 1,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1798387200,
       "series_type": 1,
       "known_picks": 0,
@@ -198,8 +198,8 @@
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139340
         },
         {
           "position": 2,
