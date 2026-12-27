@@ -1,24 +1,24 @@
 {
-  "generated_at": 1798399388,
-  "generated_at_iso": "2026-12-27T19:23:08.024221+00:00",
+  "generated_at": 1798399989,
+  "generated_at_iso": "2026-12-27T19:33:09.508708+00:00",
   "matches": [
     {
-      "match_id": 1896214,
+      "match_id": 1872372,
       "source": "pandascore",
       "status": "live",
-      "league_name": "Esports Pro Circuit - Season 5 2026",
-      "league_id": 5576,
-      "radiant_team": "Legends Gaming",
-      "dire_team": "V",
-      "radiant_team_id": 139664,
-      "dire_team_id": 139662,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+      "league_name": "CIS Battle - Season 5 2026",
+      "league_id": 5425,
+      "radiant_team": "Spirit Academy",
+      "dire_team": "ggsel",
+      "radiant_team_id": 137540,
+      "dire_team_id": 139808,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
       "dire_logo_url": "",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 4704,
-      "live_map_number": 1,
-      "start_time": 1798394400,
+      "dire_score": 1,
+      "live_seconds": 3086,
+      "live_map_number": 2,
+      "start_time": 1798392000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -50,16 +50,16 @@
         "",
         ""
       ],
-      "match_url": "https://kick.com/epc_en",
+      "match_url": "https://www.twitch.tv/cisdota2",
       "games": [
         {
           "position": 1,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139808
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -81,10 +81,10 @@
       "dire_team_id": 138719,
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
-      "radiant_score": 1,
+      "radiant_score": 2,
       "dire_score": 1,
-      "live_seconds": 3293,
-      "live_map_number": 3,
+      "live_seconds": 0,
+      "live_map_number": 0,
       "start_time": 1798387200,
       "series_type": 2,
       "known_picks": 0,
@@ -131,8 +131,8 @@
         },
         {
           "position": 3,
-          "status": "running",
-          "winner_id": null
+          "status": "finished",
+          "winner_id": 139810
         },
         {
           "position": 4,
@@ -147,22 +147,22 @@
       ]
     },
     {
-      "match_id": 1872372,
+      "match_id": 1896214,
       "source": "pandascore",
       "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "Spirit Academy",
-      "dire_team": "ggsel",
-      "radiant_team_id": 137540,
-      "dire_team_id": 139808,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+      "league_name": "Esports Pro Circuit - Season 5 2026",
+      "league_id": 5576,
+      "radiant_team": "Legends Gaming",
+      "dire_team": "V",
+      "radiant_team_id": 139664,
+      "dire_team_id": 139662,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 1,
-      "live_seconds": 2485,
-      "live_map_number": 2,
-      "start_time": 1798392000,
+      "radiant_score": 1,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798394400,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -194,16 +194,16 @@
         "",
         ""
       ],
-      "match_url": "https://www.twitch.tv/cisdota2",
+      "match_url": "https://kick.com/epc_en",
       "games": [
         {
           "position": 1,
           "status": "finished",
-          "winner_id": 139808
+          "winner_id": 139664
         },
         {
           "position": 2,
-          "status": "running",
+          "status": "not_started",
           "winner_id": null
         },
         {
