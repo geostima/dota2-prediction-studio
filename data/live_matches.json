@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798391573,
-  "generated_at_iso": "2026-12-27T17:12:53.350776+00:00",
+  "generated_at": 1798392151,
+  "generated_at_iso": "2026-12-27T17:22:31.451501+00:00",
   "matches": [
     {
       "match_id": 1876615,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 620,
+      "live_seconds": 1198,
       "live_map_number": 2,
       "start_time": 1798387200,
       "series_type": 1,
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 323,
+      "live_map_number": 2,
       "start_time": 1798387200,
       "series_type": 2,
       "known_picks": 0,
@@ -126,7 +126,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -149,7 +149,7 @@
     {
       "match_id": 1872372,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "CIS Battle - Season 5 2026",
       "league_id": 5425,
       "radiant_team": "Spirit Academy",
@@ -160,9 +160,9 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798393500,
+      "live_seconds": 34,
+      "live_map_number": 1,
+      "start_time": 1798392000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -198,7 +198,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -282,8 +282,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 14,
+    "running_count": 3,
+    "upcoming_count": 13,
     "past_count": 30,
     "citoapi_calls_this_month": 258,
     "errors": []
