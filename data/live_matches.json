@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798400559,
-  "generated_at_iso": "2026-12-27T19:42:39.479407+00:00",
+  "generated_at": 1798401147,
+  "generated_at_iso": "2026-12-27T19:52:27.365422+00:00",
   "matches": [
     {
       "match_id": 1896214,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 492,
+      "live_seconds": 1080,
       "live_map_number": 2,
       "start_time": 1798394400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 2,
       "dire_score": 1,
-      "live_seconds": 451,
+      "live_seconds": 1039,
       "live_map_number": 4,
       "start_time": 1798387200,
       "series_type": 2,
