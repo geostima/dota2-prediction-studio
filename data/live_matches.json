@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798384353,
-  "generated_at_iso": "2026-12-27T15:12:33.863178+00:00",
+  "generated_at": 1798384957,
+  "generated_at_iso": "2026-12-27T15:22:37.076673+00:00",
   "matches": [
     {
       "match_id": 1876613,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2940,
+      "live_seconds": 3544,
       "live_map_number": 2,
       "start_time": 1798376400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 2193,
+      "live_seconds": 2797,
       "live_map_number": 1,
       "start_time": 1798382100,
       "series_type": 1,
@@ -139,7 +139,7 @@
     {
       "match_id": 1896213,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 5 2026",
       "league_id": 5576,
       "radiant_team": "Pandilo Brothers",
@@ -150,9 +150,9 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798383600,
+      "live_seconds": 459,
+      "live_map_number": 1,
+      "start_time": 1798384500,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -188,7 +188,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -483,8 +483,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 17,
+    "running_count": 3,
+    "upcoming_count": 16,
     "past_count": 30,
     "citoapi_calls_this_month": 256,
     "errors": []
