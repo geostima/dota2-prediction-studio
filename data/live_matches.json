@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798361551,
-  "generated_at_iso": "2026-12-27T08:52:31.257756+00:00",
+  "generated_at": 1798362353,
+  "generated_at_iso": "2026-12-27T09:05:53.540830+00:00",
   "matches": [
     {
       "match_id": 1872373,
@@ -15,9 +15,9 @@
       "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 2902,
-      "live_map_number": 1,
+      "dire_score": 1,
+      "live_seconds": 306,
+      "live_map_number": 2,
       "start_time": 1798358400,
       "series_type": 1,
       "known_picks": 0,
@@ -54,6 +54,73 @@
       "games": [
         {
           "position": 1,
+          "status": "finished",
+          "winner_id": 1931
+        },
+        {
+          "position": 2,
+          "status": "running",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1872193,
+      "source": "pandascore",
+      "status": "live",
+      "league_name": "ESL Challenger China - Season 4 2026",
+      "league_id": 5477,
+      "radiant_team": "Xtreme Gaming",
+      "dire_team": "Team Tidebound",
+      "radiant_team_id": 128329,
+      "dire_team_id": 136140,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
+      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 217,
+      "live_map_number": 1,
+      "start_time": 1798362000,
+      "series_type": 2,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/bkop",
+      "games": [
+        {
+          "position": 1,
           "status": "running",
           "winner_id": null
         },
@@ -64,6 +131,16 @@
         },
         {
           "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 4,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 5,
           "status": "not_started",
           "winner_id": null
         }
@@ -131,83 +208,6 @@
         },
         {
           "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1872193,
-      "source": "pandascore",
-      "status": "upcoming",
-      "league_name": "ESL Challenger China - Season 4 2026",
-      "league_id": 5477,
-      "radiant_team": "Xtreme Gaming",
-      "dire_team": "Team Tidebound",
-      "radiant_team_id": 128329,
-      "dire_team_id": 136140,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798362000,
-      "series_type": 2,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/bkop",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 4,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 5,
           "status": "not_started",
           "winner_id": null
         }
@@ -547,11 +547,78 @@
           "winner_id": null
         }
       ]
+    },
+    {
+      "match_id": 1896213,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "Esports Pro Circuit - Season 5 2026",
+      "league_id": 5576,
+      "radiant_team": "Pandilo Brothers",
+      "dire_team": "Troll Division",
+      "radiant_team_id": 139809,
+      "dire_team_id": 139663,
+      "radiant_logo_url": "",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798383600,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://www.twitch.tv/epc_en",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
     }
   ],
   "meta": {
-    "running_count": 1,
-    "upcoming_count": 24,
+    "running_count": 2,
+    "upcoming_count": 23,
     "past_count": 30,
     "citoapi_calls_this_month": 254,
     "errors": []
