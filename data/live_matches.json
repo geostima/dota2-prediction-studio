@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798396420,
-  "generated_at_iso": "2026-12-27T18:33:40.346079+00:00",
+  "generated_at": 1798396953,
+  "generated_at_iso": "2026-12-27T18:42:33.997807+00:00",
   "matches": [
     {
       "match_id": 1896214,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1736,
+      "live_seconds": 2269,
       "live_map_number": 1,
       "start_time": 1798394400,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 898,
+      "live_seconds": 1431,
       "live_map_number": 3,
       "start_time": 1798387200,
       "series_type": 1,
@@ -150,7 +150,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
       "radiant_score": 1,
       "dire_score": 1,
-      "live_seconds": 325,
+      "live_seconds": 858,
       "live_map_number": 3,
       "start_time": 1798387200,
       "series_type": 2,
@@ -227,8 +227,8 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 50,
+      "live_map_number": 2,
       "start_time": 1798392000,
       "series_type": 1,
       "known_picks": 0,
@@ -270,7 +270,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
