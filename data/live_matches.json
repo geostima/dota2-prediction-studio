@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798373286,
-  "generated_at_iso": "2026-12-27T12:08:07.844137+00:00",
+  "generated_at": 1798373954,
+  "generated_at_iso": "2026-12-27T12:19:14.062655+00:00",
   "matches": [
     {
       "match_id": 1872193,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
       "radiant_score": 2,
       "dire_score": 0,
-      "live_seconds": 1886,
+      "live_seconds": 2554,
       "live_map_number": 3,
       "start_time": 1798362000,
       "series_type": 2,
@@ -93,8 +93,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 338,
+      "live_map_number": 2,
       "start_time": 1798369200,
       "series_type": 1,
       "known_picks": 0,
@@ -136,7 +136,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -149,7 +149,7 @@
     {
       "match_id": 1896207,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 5 2026",
       "league_id": 5576,
       "radiant_team": "potn9ki",
@@ -160,9 +160,9 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798372800,
+      "live_seconds": 53,
+      "live_map_number": 1,
+      "start_time": 1798373700,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -198,7 +198,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -761,8 +761,8 @@
     }
   ],
   "meta": {
-    "running_count": 2,
-    "upcoming_count": 21,
+    "running_count": 3,
+    "upcoming_count": 20,
     "past_count": 30,
     "citoapi_calls_this_month": 256,
     "errors": []
