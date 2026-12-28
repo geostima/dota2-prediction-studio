@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798460570,
-  "generated_at_iso": "2026-12-28T12:22:50.162318+00:00",
+  "generated_at": 1798461419,
+  "generated_at_iso": "2026-12-28T12:36:59.895345+00:00",
   "matches": [
     {
       "match_id": 1872376,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 1214,
+      "live_seconds": 2063,
       "live_map_number": 1,
       "start_time": 1798459200,
       "series_type": 1,
@@ -83,7 +83,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 531,
+      "live_seconds": 1380,
       "live_map_number": 1,
       "start_time": 1798459800,
       "series_type": 1,
