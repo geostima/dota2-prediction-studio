@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798474627,
-  "generated_at_iso": "2026-12-28T16:17:07.311890+00:00",
+  "generated_at": 1798475165,
+  "generated_at_iso": "2026-12-28T16:26:05.698273+00:00",
   "matches": [
     {
       "match_id": 1876616,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 936,
+      "live_seconds": 1474,
       "live_map_number": 1,
       "start_time": 1798473600,
       "series_type": 2,
@@ -93,7 +93,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 1,
-      "live_seconds": 486,
+      "live_seconds": 1024,
       "live_map_number": 2,
       "start_time": 1798470000,
       "series_type": 1,
@@ -160,8 +160,8 @@
       "dire_logo_url": "",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 230,
+      "live_map_number": 2,
       "start_time": 1798470900,
       "series_type": 1,
       "known_picks": 0,
@@ -203,7 +203,7 @@
         },
         {
           "position": 2,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
