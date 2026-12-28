@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798448918,
-  "generated_at_iso": "2026-12-28T09:08:39.008384+00:00",
+  "generated_at": 1798449648,
+  "generated_at_iso": "2026-12-28T09:20:48.568492+00:00",
   "matches": [
     {
       "match_id": 1872378,
@@ -16,7 +16,7 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 213,
+      "live_seconds": 943,
       "live_map_number": 1,
       "start_time": 1798448400,
       "series_type": 1,
@@ -72,7 +72,7 @@
     {
       "match_id": 1896210,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 5 2026",
       "league_id": 5576,
       "radiant_team": "potn9ki",
@@ -83,9 +83,9 @@
       "dire_logo_url": "",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798448400,
+      "live_seconds": 664,
+      "live_map_number": 1,
+      "start_time": 1798449000,
       "series_type": 1,
       "known_picks": 0,
       "lineup_available": false,
@@ -121,7 +121,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -406,8 +406,8 @@
     }
   ],
   "meta": {
-    "running_count": 1,
-    "upcoming_count": 11,
+    "running_count": 2,
+    "upcoming_count": 10,
     "past_count": 30,
     "citoapi_calls_this_month": 261,
     "errors": []
