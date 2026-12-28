@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798480350,
-  "generated_at_iso": "2026-12-28T17:52:30.220366+00:00",
+  "generated_at": 1798481241,
+  "generated_at_iso": "2026-12-28T18:07:21.468715+00:00",
   "matches": [
     {
       "match_id": 1876616,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 2548,
+      "live_seconds": 3439,
       "live_map_number": 2,
       "start_time": 1798473600,
       "series_type": 2,
@@ -82,7 +82,7 @@
     {
       "match_id": 1872381,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "CIS Battle - Season 5 2026",
       "league_id": 5425,
       "radiant_team": "Yellow Submarine",
@@ -93,8 +93,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 197,
+      "live_map_number": 1,
       "start_time": 1798480800,
       "series_type": 1,
       "known_picks": 0,
@@ -131,74 +131,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 2,
-          "status": "not_started",
-          "winner_id": null
-        },
-        {
-          "position": 3,
-          "status": "not_started",
-          "winner_id": null
-        }
-      ]
-    },
-    {
-      "match_id": 1896216,
-      "source": "pandascore",
-      "status": "ended",
-      "league_name": "Esports Pro Circuit - Season 5 2026",
-      "league_id": 5576,
-      "radiant_team": "Legends Gaming",
-      "dire_team": "Pandilo Brothers",
-      "radiant_team_id": 139664,
-      "dire_team_id": 139809,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-      "dire_logo_url": "",
-      "radiant_score": 0,
-      "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
-      "start_time": 1798480800,
-      "series_type": 1,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/epc_en",
-      "games": [
-        {
-          "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -215,8 +148,8 @@
     }
   ],
   "meta": {
-    "running_count": 1,
-    "upcoming_count": 5,
+    "running_count": 2,
+    "upcoming_count": 3,
     "past_count": 30,
     "citoapi_calls_this_month": 265,
     "errors": []
