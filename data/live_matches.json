@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798484692,
-  "generated_at_iso": "2026-12-28T19:04:52.441139+00:00",
+  "generated_at": 1798485213,
+  "generated_at_iso": "2026-12-28T19:13:33.288174+00:00",
   "matches": [
     {
       "match_id": 1876616,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
       "radiant_score": 2,
       "dire_score": 0,
-      "live_seconds": 2228,
+      "live_seconds": 2749,
       "live_map_number": 3,
       "start_time": 1798473600,
       "series_type": 2,
@@ -93,7 +93,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 1,
       "dire_score": 0,
-      "live_seconds": 42,
+      "live_seconds": 563,
       "live_map_number": 2,
       "start_time": 1798480800,
       "series_type": 1,
