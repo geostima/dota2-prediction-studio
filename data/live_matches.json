@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798459733,
-  "generated_at_iso": "2026-12-28T12:08:53.114713+00:00",
+  "generated_at": 1798460570,
+  "generated_at_iso": "2026-12-28T12:22:50.162318+00:00",
   "matches": [
     {
       "match_id": 1872376,
@@ -16,7 +16,7 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 377,
+      "live_seconds": 1214,
       "live_map_number": 1,
       "start_time": 1798459200,
       "series_type": 1,
@@ -72,7 +72,7 @@
     {
       "match_id": 1896211,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "Esports Pro Circuit - Season 5 2026",
       "league_id": 5576,
       "radiant_team": "Spirit Academy",
@@ -83,8 +83,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 531,
+      "live_map_number": 1,
       "start_time": 1798459800,
       "series_type": 1,
       "known_picks": 0,
@@ -121,7 +121,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -483,8 +483,8 @@
     }
   ],
   "meta": {
-    "running_count": 1,
-    "upcoming_count": 9,
+    "running_count": 2,
+    "upcoming_count": 8,
     "past_count": 30,
     "citoapi_calls_this_month": 261,
     "errors": []
