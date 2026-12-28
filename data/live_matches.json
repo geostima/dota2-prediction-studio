@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798426355,
-  "generated_at_iso": "2026-12-28T02:52:35.763315+00:00",
+  "generated_at": 1798427281,
+  "generated_at_iso": "2026-12-28T03:08:01.553152+00:00",
   "matches": [
     {
       "match_id": 1872376,
@@ -51,6 +51,73 @@
         ""
       ],
       "match_url": "https://www.twitch.tv/cisdota2",
+      "games": [
+        {
+          "position": 1,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 2,
+          "status": "not_started",
+          "winner_id": null
+        },
+        {
+          "position": 3,
+          "status": "not_started",
+          "winner_id": null
+        }
+      ]
+    },
+    {
+      "match_id": 1896210,
+      "source": "pandascore",
+      "status": "upcoming",
+      "league_name": "Esports Pro Circuit - Season 5 2026",
+      "league_id": 5576,
+      "radiant_team": "potn9ki",
+      "dire_team": "Eclipse",
+      "radiant_team_id": 129222,
+      "dire_team_id": 139814,
+      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
+      "dire_logo_url": "",
+      "radiant_score": 0,
+      "dire_score": 0,
+      "live_seconds": 0,
+      "live_map_number": 0,
+      "start_time": 1798448400,
+      "series_type": 1,
+      "known_picks": 0,
+      "lineup_available": false,
+      "radiant_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_players": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "radiant_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "dire_heroes": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "match_url": "https://kick.com/epc_en",
       "games": [
         {
           "position": 1,
