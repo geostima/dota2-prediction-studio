@@ -1,87 +1,9 @@
 {
-  "generated_at": 1798581163,
-  "generated_at_iso": "2026-12-29T21:52:43.967152+00:00",
-  "matches": [
-    {
-      "match_id": 1872384,
-      "source": "pandascore",
-      "status": "live",
-      "league_name": "CIS Battle - Season 5 2026",
-      "league_id": 5425,
-      "radiant_team": "Yellow Submarine",
-      "dire_team": "Zero Tenacity",
-      "radiant_team_id": 1931,
-      "dire_team_id": 135854,
-      "radiant_logo_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
-      "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
-      "radiant_score": 2,
-      "dire_score": 2,
-      "live_seconds": 3200,
-      "live_map_number": 5,
-      "start_time": 1798560000,
-      "series_type": 2,
-      "known_picks": 0,
-      "lineup_available": false,
-      "radiant_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_players": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "radiant_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "dire_heroes": [
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "match_url": "https://www.twitch.tv/cisdota2",
-      "games": [
-        {
-          "position": 1,
-          "status": "finished",
-          "winner_id": 135854
-        },
-        {
-          "position": 2,
-          "status": "finished",
-          "winner_id": 1931
-        },
-        {
-          "position": 3,
-          "status": "finished",
-          "winner_id": 1931
-        },
-        {
-          "position": 4,
-          "status": "finished",
-          "winner_id": 135854
-        },
-        {
-          "position": 5,
-          "status": "running",
-          "winner_id": null
-        }
-      ]
-    }
-  ],
+  "generated_at": 1798581918,
+  "generated_at_iso": "2026-12-29T22:05:18.608508+00:00",
+  "matches": [],
   "meta": {
-    "running_count": 1,
+    "running_count": 0,
     "upcoming_count": 10,
     "past_count": 30,
     "citoapi_calls_this_month": 272,
