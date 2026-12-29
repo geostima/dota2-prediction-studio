@@ -1,11 +1,11 @@
 {
-  "generated_at": 1798559545,
-  "generated_at_iso": "2026-12-29T15:52:25.094941+00:00",
+  "generated_at": 1798560395,
+  "generated_at_iso": "2026-12-29T16:06:35.403211+00:00",
   "matches": [
     {
       "match_id": 1872384,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "CIS Battle - Season 5 2026",
       "league_id": 5425,
       "radiant_team": "Yellow Submarine",
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 268,
+      "live_map_number": 1,
       "start_time": 1798560000,
       "series_type": 2,
       "known_picks": 0,
@@ -54,7 +54,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -81,8 +81,8 @@
     }
   ],
   "meta": {
-    "running_count": 0,
-    "upcoming_count": 11,
+    "running_count": 1,
+    "upcoming_count": 10,
     "past_count": 30,
     "citoapi_calls_this_month": 269,
     "errors": []
