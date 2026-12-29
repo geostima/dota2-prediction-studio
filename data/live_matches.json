@@ -1,11 +1,11 @@
 {
-  "generated_at": 1798545151,
-  "generated_at_iso": "2026-12-29T11:52:31.337415+00:00",
+  "generated_at": 1798546107,
+  "generated_at_iso": "2026-12-29T12:08:27.943740+00:00",
   "matches": [
     {
       "match_id": 1872383,
       "source": "pandascore",
-      "status": "upcoming",
+      "status": "live",
       "league_name": "CIS Battle - Season 5 2026",
       "league_id": 5425,
       "radiant_team": "Zero Tenacity",
@@ -16,8 +16,8 @@
       "dire_logo_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
       "radiant_score": 0,
       "dire_score": 0,
-      "live_seconds": 0,
-      "live_map_number": 0,
+      "live_seconds": 386,
+      "live_map_number": 1,
       "start_time": 1798545600,
       "series_type": 1,
       "known_picks": 0,
@@ -54,7 +54,7 @@
       "games": [
         {
           "position": 1,
-          "status": "not_started",
+          "status": "running",
           "winner_id": null
         },
         {
@@ -148,8 +148,8 @@
     }
   ],
   "meta": {
-    "running_count": 0,
-    "upcoming_count": 2,
+    "running_count": 1,
+    "upcoming_count": 1,
     "past_count": 30,
     "citoapi_calls_this_month": 267,
     "errors": []
