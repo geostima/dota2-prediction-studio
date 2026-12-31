@@ -1,6 +1,6 @@
 {
-  "generated_at": 1798760032,
-  "generated_at_iso": "2026-12-31T23:33:52.054285+00:00",
+  "generated_at": 1798760591,
+  "generated_at_iso": "2026-12-31T23:43:11.824304+00:00",
   "matches": [],
   "meta": {
     "running_count": 0,
@@ -8,9 +8,9 @@
     "past_count": 0,
     "citoapi_calls_this_month": 272,
     "errors": [
-      "running: 508 Server Error: Loop Detected for url: https://api.pandascore.co/dota2/matches/running?per_page=50",
-      "upcoming: 508 Server Error: Loop Detected for url: https://api.pandascore.co/dota2/matches/upcoming?per_page=50&sort=begin_at",
-      "past: 508 Server Error: Loop Detected for url: https://api.pandascore.co/dota2/matches/past?per_page=30&sort=-end_at"
+      "running: 401 Client Error: Unauthorized for url: https://api.pandascore.co/dota2/matches/running?per_page=50",
+      "upcoming: 401 Client Error: Unauthorized for url: https://api.pandascore.co/dota2/matches/upcoming?per_page=50&sort=begin_at",
+      "past: 401 Client Error: Unauthorized for url: https://api.pandascore.co/dota2/matches/past?per_page=30&sort=-end_at"
     ]
   }
 }
