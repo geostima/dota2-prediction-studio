@@ -1,12 +1,15 @@
 {
-  "generated_at": 1798758834,
-  "generated_at_iso": "2026-12-31T23:13:54.478184+00:00",
+  "generated_at": 1798759402,
+  "generated_at_iso": "2026-12-31T23:23:22.191823+00:00",
   "matches": [],
   "meta": {
     "running_count": 0,
-    "upcoming_count": 10,
-    "past_count": 30,
+    "upcoming_count": 0,
+    "past_count": 0,
     "citoapi_calls_this_month": 272,
-    "errors": []
+    "errors": [
+      "upcoming: 401 Client Error: Unauthorized for url: https://api.pandascore.co/dota2/matches/upcoming?per_page=50&sort=begin_at",
+      "past: 401 Client Error: Unauthorized for url: https://api.pandascore.co/dota2/matches/past?per_page=30&sort=-end_at"
+    ]
   }
 }
